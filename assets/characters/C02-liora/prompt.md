@@ -1,11 +1,13 @@
 # C02 — Liora (A)
 
-Use the mandatory [shared V2 style prefix](../../style.md) before this prompt. Approved references lock identity/design; V2 governs rendering.
+Use the mandatory [shared V3 style prefix](../../style.md) before this prompt. Approved references lock identity/design; V3 governs rendering.**Animation-style override:** This must look like a character from a high-end animated production, not a realistic painted portrait. Use designed geometry, graphic expression, controlled hand-painted finish and scene-specific vibrant color.
+
+
 
 Beats: S01–03, S06–08. References: existing Liora sheet, C01 for family resemblance, P03 and P04.
 Prompt: Character reference of Liora, approximately 30, ordinary civilian woman of the garden city, recognizable subtle family resemblance to Mara but distinct face and silhouette. Match attached approved hair, face and civilian costume; practical layered natural fabrics, approachable warmth and intelligence. Full-body front and three-quarter view, close portrait, relaxed hands, neutral background. Her wrist bears exactly the shared mark from P03. No ceremonial priestess outfit, halo or vacant artificial smile.
 
-**Rendering correction:** Match the reviewed C01 V2 painting language, not Mara's identity. Sculpt Liora's distinct adult facial planes with expressive eyes, natural asymmetry, realistic age and selective painted skin texture; preserve the subtle family resemblance. Directional key, colored bounce and defined shadows make her three-dimensional, not a smooth flat illustration. Paint civilian cloth with grouped folds and tactile color variation. Warmth is sincere; no permanent fixed grin. Establish and review one original C02 portrait before making expression variants. A legacy sheet, if supplied, locks design only; never copy its rendering.
+**Rendering correction:** Use the same V3 stylized 3D animated character construction as Mara, not her identity. Liora must feel designed for animation rather than a realistic painted portrait: distinct eye shape, slightly heightened expressive eyes, graphic brows/lids, simplified mouth shapes, sculpted cheek and jaw planes, readable silhouette and natural asymmetry. Keep adult age and family resemblance, not identical faces. Use controlled painted skin colors, sculpted hair masses and designed civilian fabric folds. Allow luminous rose, cyan, teal, gold and other saturated lighting accents where motivated; preserve costume base colors. Warmth is genuine, not a fixed grin. Establish and review one original V3 base before expression variants. If an identity reference is missing, mark REVIEW.
 
 Variants: sincere warm affection; attentive concern without emotional suffering; determined uncertain choice; devastated tearful expression after becoming keeper. Use modest clothing variations in S03 only. Final costume unchanged across transfer.
 Acceptance: same identity and mark throughout; her earlier concern is genuine, not robotic; final grief is readable without changing face or costume.
