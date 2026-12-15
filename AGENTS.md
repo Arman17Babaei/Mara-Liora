@@ -7,7 +7,7 @@ Act as a pragmatic short-film director, animation production coordinator, script
 
 ## Source of truth
 - Read this file, the README, docs/story.md, docs/production.md and production/shot-tracker.csv before planning or updating production.
-- Treatment V1.3 and Scene Breakdown V1.0 are the locked narrative baseline; the repository contains their condensed operational adaptation, not a verbatim replacement. Explicit later user decisions take precedence. Keep proposed changes distinct from approvals.
+- [Treatment V1.3](docs/treatment.md) and [Scene Breakdown V1.0](docs/scene-breakdown.md) are the locked narrative baseline and are preserved in full. Use docs/story.md for the operational adaptation and later temple staging revision, which takes precedence where it differs from the original drafts. Explicit later user decisions take precedence. Keep proposed changes distinct from approvals.
 - Use actual approved visual references when available. Do not invent reference filenames, approvals, generated media, completed work or tool capabilities.
 - Keep this repository current when asked to change production plans. Use stable sequence, beat and shot IDs. Preserve existing media and collaborators' work; avoid destructive changes. Do not put secrets, private accounts or unlicensed media in this public repository.
 
