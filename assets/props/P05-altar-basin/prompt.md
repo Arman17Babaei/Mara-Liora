@@ -1,6 +1,6 @@
 # P05 — Altar / basin (B)
 
-Use the mandatory [shared V2 style prefix](../../style.md) before this prompt. Approved references lock geometry, design and palette; V2 governs rendering.
+Use the mandatory [shared V3 style prefix](../../style.md) before this prompt. Approved references lock geometry, design and palette; V3 governs rendering.
 
 Beats S01, S03, S05–08. Reference L01. Prompt: Faithful close view of the public ritual hall's single raised altar and shallow ceremonial basin, crafted stone consistent with temple architecture, restrained detailing, stable scale and orientation. Soft evening side light, readable surface for ritual inserts. No additional machinery, glowing runes or graphic injury. Acceptance: part of L01, not a separate redesign; same placement and materials in every shot.
 
