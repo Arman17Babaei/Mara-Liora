@@ -1,0 +1,24 @@
+# The First Promise
+
+Three-minute painterly animated short about Mara, the founder of a happiness system, and Liora, the daughter who inherits its cost.
+
+**Status:** Narrative locked; production underway as a planned workflow (no footage status assumed).
+**Hard runtime:** 180 seconds including titles/credits/fade.
+**Deadline:** Thursday night, 17 December 2026; internal target 21:00, timezone to be confirmed by the team.
+
+## Start here
+
+- [Project and AI collaborator instructions](AGENTS.md)
+- [Locked story baseline and scene timing](docs/story.md)
+- [Production plan, assets and schedule](docs/production.md)
+- [Shot/beat tracker](production/shot-tracker.csv)
+
+## Workflow
+
+1. Approve the shared character, location and prop references.
+2. Build a timed placeholder edit from the 29 beats.
+3. Produce essential performance clips and environmental footage in parallel.
+4. Replace placeholders, validate continuity, finish sound and export.
+5. Keep the film below the runtime limit. Protect the ending; simplify expendable shots.
+
+The tracker starts with TODO entries, not claims of completed production. Reference artwork and rendered footage have not been uploaded here. This is a public repository: use approved public assets only, and keep bulky or private source media in shared storage with appropriate access. Both people should agree on the master edit location and actual submission specifications before final delivery.
