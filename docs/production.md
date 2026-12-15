@@ -44,9 +44,9 @@ A: character references, main performances, master edit. B: environments, suppor
 | Sound/music | 0 | 3 |
 | Review/export | 1.5 | 2 |
 | Contingency | 0 | 2 |
-| **Total** | **18.5** | **19** |
+| **Total** | **20** | **20** |
 
-Scene work totals 22.5h across both (A 12.25h, B 10.25h; the table rounds totals to practical estimates). Budget up to 40 combined person-hours, approximately 20 each. Estimates are active work, not guarantees; generation queues, tools, credits and retries unverified. A can use remaining capacity for high-priority performance corrections. B assists with simple inserts if A is blocked.
+Scene work totals 22.5h across both (A 12.5h, B 10h). Budget up to 40 combined person-hours, approximately 20 each. Estimates are active work, not guarantees; generation queues, tools, credits and retries unverified. A can use remaining capacity for high-priority performance corrections. B assists with simple inserts if A is blocked.
 
 ## Calendar (internal targets)
 
