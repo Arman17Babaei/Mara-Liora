@@ -1,4 +1,4 @@
-# L01 — Public ritual hall and connected recovery chamber (B)
+# L01 — Public ritual hall and connected recovery chamber
 
 Status: REVIEW — existing proof/concept pending human review; this prompt does not approve it.
 

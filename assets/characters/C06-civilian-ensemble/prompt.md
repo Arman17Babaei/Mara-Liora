@@ -1,4 +1,4 @@
-# C06 — Civilian ensemble (B)
+# C06 — Civilian ensemble
 
 Status: TODO — required production design or shot variant not yet delivered.
 
@@ -10,7 +10,7 @@ Beats S01, S02 courtyard, S03-B02 recurring ceremonies, S04, S05, S06-B01/B04, S
 
 Variants: genuine celebration; respectful funeral; calm assertive worker disputing unfair payment; distress during interruption; calm restored without erasing physical consequences. S06-B04 reuses congregation identities for argument, shove and restored celebration. S04 funeral includes parent/child affection without grief; worker remains assertive and seeks another remedy. Use recurring faces across days, but retain the exact outfits through each uninterrupted crisis/restoration. Track positions as people react or flee; restoration must continue from those resulting positions rather than reset the crowd to its original arrangement. Acceptance: reuse identifiable faces and outfits in crowd states; no separate hero sheets for every extra.
 
-Reference handoff: record actual selected image paths, provenance and human review status in the [reference register](../../references.md). Do not treat proposed designs as approved.
+Reference record: record actual selected image paths, provenance and human review status in the [reference register](../../references.md). Do not treat proposed designs as approved.
 
 ## Reuse and consequence controls
 

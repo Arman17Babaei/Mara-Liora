@@ -1,4 +1,4 @@
-# C02 — Liora (A)
+# C02 — Liora
 
 Status: REVIEW — existing proof/concept pending human review; this prompt does not approve it.
 
@@ -14,7 +14,7 @@ Prompt: Character reference of Liora, approximately 30, ordinary civilian woman 
 Variants: sincere warm affection; attentive concern without painful emotion while the Promise is active; distress when a missed renewal removes protection (S05, S06-B04 and S07-B01 where visible); determined uncertain choice; physical pain during her offering; sustained grief, love, anger and compassion after becoming keeper. Restoration before her own offering restores her emotional protection without erasing memories or physical pain. Use modest civilian clothing variations between days in S03 and later time-passage beats; preserve one outfit across each continuous encounter and S07–08 transfer/embrace.
 Acceptance: same identity and mark throughout; her earlier concern is genuine, not robotic; final grief is readable without changing face or costume.
 
-Reference handoff: record actual selected image paths, provenance and human review status in the [reference register](../../references.md). Do not treat proposed designs as approved.
+Reference record: record actual selected image paths, provenance and human review status in the [reference register](../../references.md). Do not treat proposed designs as approved.
 
 Temple blocking: S01 front-side congregation, wrist glow visible to camera but not Mara; S02 recognition at entrance; after reunion side landing near recovery-room door, then caregiver in L01B (S06). S07 helps Mara from recovery chamber to the seat at the altar-platform edge, then crosses to the public altar voluntarily despite Mara’s weak objection. The attempt is uncertain, not a knowingly accepted or guaranteed succession. No separate home or priestess costume; the burgundy-clad figure in the hall concept is a blocking placeholder only, not an approved Liora design. Final embrace at altar; no costume change across transfer.
 

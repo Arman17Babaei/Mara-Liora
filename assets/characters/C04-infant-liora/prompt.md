@@ -1,4 +1,4 @@
-# C04 — Infant Liora (A)
+# C04 — Infant Liora
 
 Status: TODO — required production design or shot variant not yet delivered.
 
@@ -10,6 +10,6 @@ Beat S02-B03. References C02 proposed identity, P03/P04 designs once selected; n
 
 Acceptance: cloth and mark readable; generate within C03 shot, not as a separate asset sheet.
 
-Reference handoff: record actual selected image paths, provenance and human review status in the [reference register](../../references.md). Do not treat proposed designs as approved.
+Reference record: record actual selected image paths, provenance and human review status in the [reference register](../../references.md). Do not treat proposed designs as approved.
 
 Continuity economy: C04 is Liora at infancy, not another independently developed character. Recognition rests on the identical P03 mark and P04 embroidery; do not force the adult portrait’s face onto infant anatomy. Use the shared C03/C04/L04 frame and its crops. No infant turnaround, accessories or extra blanket design.

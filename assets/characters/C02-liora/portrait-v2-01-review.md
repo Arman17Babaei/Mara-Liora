@@ -2,7 +2,6 @@
 
 - Status: REVIEW; historical design input. V2 rendering is superseded by [V3 proof 01](portrait-v3-01-review.md); neither image is approved.
 - Date: 2026-12-15.
-- Owner: Person A (character design); name unassigned.
 - Image: [portrait-v2-01-review.png](portrait-v2-01-review.png).
 - Tool: built-in image_gen; model and seed not exposed.
 - Inputs: [C02 prompt](prompt.md), [shared visual style](../../style.md) (V2 at generation time; current direction is V3), [reference register](../../references.md), and [Mara design reference](../C01-mara-vale/sheet.png), used only for family resemblance.

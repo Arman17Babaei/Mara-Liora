@@ -2,7 +2,6 @@
 
 - Status: REVIEW; human approval pending.
 - Date: 2026-12-15.
-- Owner: Person A; name unassigned.
 - Image: [relic-v3-01-review.png](relic-v3-01-review.png).
 - Design/geometry reference: `assets/props/P01-mercy-thorn/sheet.png`; source preserved.
 - Rendering-only reference: `assets/characters/C02-liora/portrait-v3-01-review.png`, requested by user as style target; no broader approval inferred.
@@ -10,7 +9,7 @@
 - Tool: built-in image_gen. Model/version and seed: not provided.
 - Duration: still image; no editorial duration assigned.
 - Review notes: Full prop silhouette, dark curved thorn, ivory branch, white blossoms/buds, green leaves and crimson binding are readable. Human review must check exact curvature, proportions and flower placement against the original sheet before adopting this as geometry authority.
-- Next action: owner reviews design fidelity and V3 consistency before adopting the reference or using it in shots. No original file overwritten.
+- Next action: review design fidelity and V3 consistency before adopting the reference or using it in shots. No original file overwritten.
 
 ## Exact generation prompt
 

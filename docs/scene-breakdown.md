@@ -779,7 +779,7 @@ The supernatural transfer changes who experiences emotional suffering. The activ
 
 L01A is the public ritual hall; L01B is the directly connected private recovery chamber, not a second altar or separate home. Liora wears ordinary civilian clothing. Preserve Mara's scarred left hand and healthy right hand.
 
-Scene numbers map to the existing tracker: Scene 6.3 is S06-B03, for example. Beat IDs, owners and all 29 time budgets remain as recorded in the tracker. Target 30–35 editorial shots and approximately 16–20 motion clips, subject to the animatic; these beats are not separate generation requests.
+Scene numbers map to the existing tracker: Scene 6.3 is S06-B03, for example. Beat IDs and all 29 time budgets remain as recorded in the tracker. Target 30–35 editorial shots and approximately 16–20 motion clips, subject to the animatic; these beats are not separate generation requests.
 
 ## 5. Sound and music
 
@@ -826,7 +826,7 @@ We should specifically test whether the audience understands:
 | 8. The Unfinished Embrace | 17s |
 | **Total** | **180s** |
 
-The schedule has no spare time. Any opening titles, production logo, or credits required within the three-minute delivery must be accommodated by reducing scene durations.
+The 180-second runtime has no spare screen time. Any opening titles, production logo, or credits required within the three-minute delivery must be accommodated by reducing scene durations.
 
 Sequence 2 (Recognition), Sequence 6 (The Prison), and Sequence 7 (The Inheritance) are the highest pacing risks.
 

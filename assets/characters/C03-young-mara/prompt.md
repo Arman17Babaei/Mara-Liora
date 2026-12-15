@@ -1,4 +1,4 @@
-# C03 — Young Mara (A)
+# C03 — Young Mara
 
 Status: TODO — required production design or shot variant not yet delivered.
 
@@ -10,6 +10,6 @@ Beat S02-B03. Reference C01 and P04. Prompt: Single intimate flashback still of 
 
 Acceptance: recognizably Mara; one shot-ready image, no separate turnaround.
 
-Reference handoff: record actual selected image paths, provenance and human review status in the [reference register](../../references.md). Do not treat proposed designs as approved.
+Reference record: record actual selected image paths, provenance and human review status in the [reference register](../../references.md). Do not treat proposed designs as approved.
 
 Continuity economy: C03 is an age state of C01, not a third lead identity. Use Mara’s recognizable eye/brow, nose and smile structure at 23–25, with younger facial volumes and simpler clothing. One shared C03/C04/L04 flashback frame covers this asset; no separate portrait, full-body turnaround or extra flashback setting. Keep unknown early hand history obscured rather than inventing fresh scars or perfect unmarked wrists.

@@ -1,4 +1,4 @@
-# P04 — Embroidered infant cloth (A)
+# P04 — Embroidered infant cloth
 
 Use the mandatory [shared V3 style prefix](../../style.md). Status: TODO — new design to establish; no original cloth reference exists. Motif and colors require human selection.
 
@@ -10,4 +10,4 @@ Create one proposed original infant wrapping cloth for The First Promise: soft w
 ## Scene continuity
 Use the selected cloth in the doorstep memory, safely wrapping the infant with face and marked wrist visible. In the present it is the same aged, worn keepsake, not an infant-size scrap substituted in the flashback. Liora produces it in S02; Mara holds it during the S03 apology and gestures toward it in B04. S08: Liora places it in Mara’s healthy right hand before their embrace. Preserve motif, weave and recognizable color across time; folds change naturally with handling. Do not reset the present-day wear at the ending.
 
-Acceptance: Person A records the selected motif/colors and image in the [reference register](../../references.md) before recognition frames; motif readable in memory and present; one coherent size/material and clear possession at each cut. No separate costume or extra prop variants.
+Acceptance: record the selected motif/colors and image in the [reference register](../../references.md) before recognition frames; motif readable in memory and present; one coherent size/material and clear possession at each cut. No separate costume or extra prop variants.

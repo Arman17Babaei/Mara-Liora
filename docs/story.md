@@ -57,6 +57,10 @@ The nightly offering is public: Mara stands at the raised altar in L01A, citizen
 
 Total 180 seconds. These are beat budgets, not individual shot lengths. Target 175–178 seconds of film if mandatory titles/credits require additional time; recalculate once submission rules are known. Recognition, deterioration and inheritance are pacing risks.
 
+## Shot implementation
+
+The [working shot board](../production/shot-board.md) and [shot tracker](../production/shot-tracker.csv) map these 29 unchanged beat budgets to 35 proposed editorial shots. Shot splits, screen directions and motion/still methods are reviewable production choices, not changes to this narrative baseline. [Cross-shot continuity](../production/continuity.md) records the unresolved design and geography selections. Timing changes must update this beat table and the shot records together; titles/credits cannot be added beyond the 180-second total.
+
 ## Comprehension checks
 
 A viewer unfamiliar with lore should be able to identify the relationship, repeated deadline, emotional cost, why stopping fails, why Mara keeps going, why the substitute fails, why Liora attempts it and what the final smile means. Moral interpretations may differ. Test a rough edit before polishing if time permits.

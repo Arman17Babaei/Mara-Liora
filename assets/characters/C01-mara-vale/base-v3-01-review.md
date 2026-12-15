@@ -2,7 +2,6 @@
 
 - Status: REVIEW; human approval pending.
 - Date: 2026-12-15.
-- Owner: Person A; name unassigned.
 - Image: [base-v3-01-review.png](base-v3-01-review.png).
 - Design/geometry reference: `assets/characters/C01-mara-vale/sheet.png`; source preserved.
 - Rendering-only reference: `assets/characters/C02-liora/portrait-v3-01-review.png`, requested by user as style target; no broader approval inferred.
@@ -10,7 +9,7 @@
 - Tool: built-in image_gen. Model/version and seed: not provided.
 - Duration: still image; no editorial duration assigned.
 - Review notes: Full-body and close portrait retain burgundy/ivory costume, braided hair, selected age lines and left-hand wrapping (viewer right in the front view). The generated full-body retains the source right-hip relic despite the prompt requesting omission; its small prop details are unverified. Human review must check age 53–55, identity, hand anatomy and costume asymmetry before performance generation.
-- Next action: owner reviews design fidelity and V3 consistency before adopting the reference or using it in shots. No original file overwritten.
+- Next action: review design fidelity and V3 consistency before adopting the reference or using it in shots. No original file overwritten.
 
 ## Exact generation prompt
 

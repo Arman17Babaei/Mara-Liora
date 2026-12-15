@@ -45,6 +45,6 @@ No photoreal faces, pores, photographic anatomy, excessive coarse brushwork, oil
 ## Generation and QA
 - Paste the prefix, relevant asset prompt and shot-specific framing/action/state/color direction into Nano Banana. Label attached references IDENTITY/DESIGN, STYLE ONLY or SHOT/GEOMETRY. For video, maintain geometry and rendering, with one primary action.
 - First test: C01 and C02 close portraits plus one shared L01A animated keyframe. Check animated facial shape, expressive eyes/brows, controlled texture, vibrant color headroom and identity. Test a saturated lighting variant as well as neutral light from the same character design. Do not approve on painterliness alone.
-- Keep existing reference budget; do not regenerate every sheet. Prioritize lead faces and late/final pair, then reuse approved V3 anchors as available.
+- Reuse existing references; do not regenerate every sheet. Prioritize lead faces and late/final pair, then reuse approved V3 anchors as available.
 - Shot backgrounds 16:9; reference sheets sufficient resolution for cropping. Do not mirror asymmetric designs. Nano Banana generates stills.
 - Acceptance: unmistakably stylized animation, stable original identity, graphic readable expressions, deliberate color, coherent material/lighting treatment and exact story continuity. Reject realistic painterly portraits even if technically attractive. After two unsuccessful attempts simplify the frame or use reviewed fallback.

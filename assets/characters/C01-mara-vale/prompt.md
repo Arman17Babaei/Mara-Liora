@@ -1,4 +1,4 @@
-# C01 — Mara Vale (A)
+# C01 — Mara Vale
 
 Status: REVIEW — existing proof/concept pending human review; this prompt does not approve it.
 
@@ -16,7 +16,7 @@ Blocking and action: right hand lifts P01; injured left hand supplies Mara's off
 
 Acceptance: left hand remains injured; final before/after differs emotionally, not physically; all portraits recognizable. Deliver base plus early, middle, late and final facial states; prioritize late/final pair.
 
-Reference handoff: record actual selected image paths, provenance and human review status in the [reference register](../../references.md). Do not treat proposed designs as approved.
+Reference record: record actual selected image paths, provenance and human review status in the [reference register](../../references.md). Do not treat proposed designs as approved.
 
 ## Identity and state controls
 

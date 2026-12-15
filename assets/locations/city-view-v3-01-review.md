@@ -2,7 +2,6 @@
 
 - Status: REVIEW; human approval pending.
 - Date: 2026-12-15.
-- Owner: Person B; name unassigned.
 - Image: [city-view-v3-01-review.png](city-view-v3-01-review.png).
 - Design/geometry reference: `assets/locations/city-view.png`; source preserved.
 - Rendering-only reference: `assets/characters/C02-liora/portrait-v3-01-review.png`, requested by user as style target; no broader approval inferred.
@@ -10,7 +9,7 @@
 - Tool: built-in image_gen. Model/version and seed: not provided.
 - Duration: still image; no editorial duration assigned.
 - Review notes: Garden-city panorama has a single ring-crowned temple, canals, bridges, analog trams, lush planting and luminous warm/cool color. Exact architectural/geographic alignment still requires human comparison with the source.
-- Next action: owner reviews design fidelity and V3 consistency before adopting the reference or using it in shots. No original file overwritten.
+- Next action: review design fidelity and V3 consistency before adopting the reference or using it in shots. No original file overwritten.
 
 ## Exact generation prompt
 

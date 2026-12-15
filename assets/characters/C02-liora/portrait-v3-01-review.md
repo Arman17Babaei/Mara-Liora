@@ -2,7 +2,6 @@
 
 - Status: REVIEW; human approval pending.
 - Date: 2026-12-15.
-- Owner: Person A; name unassigned.
 - Image: [portrait-v3-01-review.png](portrait-v3-01-review.png).
 - Tool: built-in image_gen; model and seed not exposed.
 - Design input: [V2 proposed portrait](portrait-v2-01-review.png), identity/hair/costume/framing only; rendering superseded.
@@ -10,7 +9,7 @@
 - Duration: still; no timeline assignment.
 - Review: stronger graphic eyes/lids and simplified facial planes, reduced coarse skin brushwork, warm coral/amber light with cyan rim and violet/teal separation. Original civilian costume, ponytail, warm expression and framing retained. Human review must establish whether animation stylization meets V3; this is not an approved rendering anchor.
 - Current dependencies (corrected 15 December 2026): no original C02 sheet or P03 mark reference exists. This portrait is the proposed original identity, pending approval. P03 is a new design to establish; wrists remain outside frame. The exact generation prompt below is retained unchanged as provenance.
-- Next action: Person A reviews identity, adult age, animation geometry, controlled texture and color before expression variants.
+- Next action: Review identity, adult age, animation geometry, controlled texture and color before expression variants.
 
 ## Exact generation prompt
 
