@@ -23,7 +23,7 @@ Three reusable environment groups plus one flashback background. L01 includes a 
 | P05 | Altar / basin | B | Part of L01 |
 | P06 | Flowers and coffin | B | Generate as scene assets |
 
-Reference estimates: A 3h, B 3h, using existing approvals and minimal new views. Original sheets supplied in chat; revised interiors generated for review. See assets/references.md for status; binaries not yet committed. Reuse the recovery master and public crowd plates within existing budget.
+Reference estimates: A 3h, B 3h, using existing approvals and minimal new views. Selected original sheets and V3 review stills are stored in the asset library; revised interior concepts remain unavailable as repository files. See [the reference register](../assets/references.md) for file links, review status and missing dependencies. Reuse the recovery master and public crowd plates within existing budget.
 
 ## Team ownership and estimates
 

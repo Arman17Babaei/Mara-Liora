@@ -1,6 +1,6 @@
 # Story baseline
 
-Operational adaptation of approved [Treatment V1.3](treatment.md) and [Scene Breakdown V1.0](scene-breakdown.md). The linked documents preserve the full original drafts; the 15 December temple staging revision below takes precedence over their earlier sanctum staging. Narrative locked; shot design and provisional timings may be revised for readability. No new lore or locations without production justification.
+Operational adaptation of approved [Treatment V1.3](archive/treatment-v1.3.md) and [Scene Breakdown V1.0](archive/scene-breakdown-v1.0.md). The linked archives preserve the full original drafts; the working [treatment](treatment.md) and [scene breakdown](scene-breakdown.md) contain editorial revisions for review, not new narrative approvals; the 15 December temple staging revision below takes precedence over their earlier sanctum staging. Narrative locked; shot design and provisional timings may be revised for readability. No new lore or locations without production justification.
 
 ## Premise
 
@@ -45,7 +45,7 @@ The nightly offering is public: Mara stands at the raised altar in L01A, citizen
 | S06-B01 | 01:47–01:55 | Repeated offerings, escalating dread and deterioration. | L01 |
 | S06-B02 | 01:55–02:01 | Mara mistreats attendant privately; he protects himself without resentment. | L01B |
 | S06-B03 | 02:01–02:11 | Mara unwilling to risk Liora; injures attendant in failed substitute ritual; Liora helps in recovery chamber. | L01B |
-| S06-B04 | 02:11–02:16 | Clock at eight; Mara must perform her own offering. | L01 |
+| S06-B04 | 02:11–02:16 | Eight chimes; crowd violence confirms substitute failure; Mara renews late and violence subsides. | L01 |
 | S06-B05 | 02:16–02:22 | More time passes; Liora cares for Mara, now unable to continue in recovery chamber. | L01B |
 | S07-B01 | 02:22–02:28 | Eight strikes; crowd begins to unravel. | L01/L02 |
 | S07-B02 | 02:28–02:33 | Liora considers her mark, chooses uncertain offering; Mara weakly objects. | L01 |

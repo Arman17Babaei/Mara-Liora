@@ -1,6 +1,6 @@
 # Visual asset library
 
-All 16 production assets, organized by category. Prompts are specifications, not approvals. Use mandatory [Visual Style V3](style.md) (Arcane-adjacent original stylized 3D animation, hand-painted finish and vibrant color scripting) and [reference register](references.md). Legacy sheets are identity/design references, not rendering anchors. Use the user-supplied Arcane frames for STYLE ONLY; reject realistic painted portraits. Test neutral and saturated lighting on the same animated face. Prioritize C01/C02 proof portraits and one shared L01A frame for human review; no new artwork is implied. All 16 prompts inherit V3.
+All 16 production assets, organized by category. Prompts are specifications, not approvals. Use mandatory [Visual Style V3](style.md) (Arcane-adjacent original stylized 3D animation, hand-painted finish and vibrant color scripting) and [reference register](references.md). Legacy sheets are identity/design references, not rendering anchors. Use the user-supplied Arcane frames for STYLE ONLY; reject realistic painted portraits. Test neutral and saturated lighting on the same animated face. Prioritize C01/C02 proof portraits and one shared L01A frame for human review. Current generated review stills and original design images are linked in the [reference register](references.md); none of the generated proofs is approved. All 16 prompts inherit V3.
 
 - [C01 — Mara Vale (A)](characters/C01-mara-vale/prompt.md)
 - [C02 — Liora (A)](characters/C02-liora/prompt.md)

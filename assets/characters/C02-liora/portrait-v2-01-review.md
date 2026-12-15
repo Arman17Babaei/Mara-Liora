@@ -1,0 +1,21 @@
+# C02 Liora — V2 proof portrait 01
+
+- Status: REVIEW; historical design input. V2 rendering is superseded by [V3 proof 01](portrait-v3-01-review.md); neither image is approved.
+- Date: 2026-12-15.
+- Owner: Person A (character design); name unassigned.
+- Image: [portrait-v2-01-review.png](portrait-v2-01-review.png).
+- Tool: built-in image_gen; model and seed not exposed.
+- Inputs: [C02 prompt](prompt.md), [shared visual style](../../style.md) (V2 at generation time; current direction is V3), [reference register](../../references.md), and [Mara design reference](../C01-mara-vale/sheet.png), used only for family resemblance.
+- Missing dependencies: verified original C02 identity/costume reference and P03 wrist-mark reference. Hair and civilian garments are proposed design choices, not established approvals. Wrists are cropped out to avoid inventing mark geometry.
+- Duration: still image; no timeline assignment.
+- Visual review: adult face, restrained warm expression, civilian natural fabrics, directional dimensional lighting and visible painted texture. Exact identity match remains unverified; no reviewed C01 V2 rendering anchor was available.
+- Next action: review the V3 proof before expression variants or shot use. Retain this file for generation provenance; wrist continuity still needs P03.
+
+## Exact generation prompt
+
+Use case: stylized-concept. Create ONE original C02 Liora V2 character proof portrait for the short film The First Promise, pending human review.
+REFERENCE ROLE: The attached Founder character sheet depicts MARA, Liora's mother, NOT Liora. Use it ONLY for subtle family resemblance: related warm brown eyes, brow architecture, cheekbones and mouth. Do not reproduce Mara's face, braided crown bun, age, burgundy ceremonial robes, ivory stole, relic, scars, sheet layout, parchment, text or flat illustrated rendering.
+SUBJECT: Liora, an ordinary intelligent civilian woman approximately 30, warm and approachable with distinct adult facial proportions, naturally asymmetrical features, sculpted cheekbones, expressive brows and eyes, believable slightly stylized anatomy, natural skin texture. Proposed design where originals are unavailable: dark chestnut hair loosely gathered in a practical low ponytail with a few soft stray locks, warm brown eyes, warm natural skin; simple muted sage woven outer layer over an unadorned natural linen blouse. Practical layered natural fabrics, no ceremonial ornament. This is a proposed Liora identity, not an already approved sheet.
+COMPOSITION: Single three-quarter chest-up character portrait, eye-level, relaxed shoulders, gently turned toward camera, attentive gaze just beside lens, sincere restrained warmth with only a slight relaxed closed-mouth smile, no vacant fixed grin. Crop above wrists because the shared wrist mark reference is not available; do not invent a mark. Clean muted cool-gray neutral studio background with subtle atmospheric separation, no scenery, no other characters, no titles, labels, panels or borders.
+MANDATORY VISUAL STYLE V2: original premium mature cinematic painted animation, Arcane-inspired broad art direction without copying any series character or shot. Dimensional sculpted 3D-like volumes finished with clearly visible hand-painted 2D brushwork. Angular carefully simplified facial planes, deep dimensional eye sockets, sculpted nose and jaw, broad opaque color strokes, broken edges, subtle hatching and selective fine details. Strong grouped values, warm directional key from upper camera left, soft cool colored bounce, substantial sculpted shadow on opposite face, selective rim. Warm/cool color relationships, tactile linen weave and broad painted cloth folds. Focused eye highlights, subtle cheek and under-eye color shifts. Controlled sharp accents on eyes and softened peripheral edges. The face should read sculpted and painted at thumbnail scale; painterly does not mean flat.
+AVOID: flat outlined illustration, comic line art, uniform black contours, cel fills, anime, chibi, giant eyes, smooth airbrushing, photorealism, photographic portrait, glossy plastic CGI, porcelain skin, beauty filters, teenage face, elderly face, generic fantasy priestess, halo, jewelry, modern electronics, Mara costume or copied Mara identity, watermarks, typography. Preserve sincere human warmth and intelligence.

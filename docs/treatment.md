@@ -1,8 +1,10 @@
 # THE FIRST PROMISE
 
-## Short Film Treatment — Version 1.3
+## Short Film Treatment — Version 1.4 (review draft)
 
-**Runtime:** 3 minutes maximum (180 seconds, hard limit)  
+Minimal staging and continuity revision of [V1.3](archive/treatment-v1.3.md), following [the current temple staging](story.md#temple-staging-15-december-revision). Pending human review.
+
+**Runtime:** 3 minutes maximum (180 seconds, hard limit, including titles, credits and fade)\
 **Format:** Animated short; primarily visual storytelling with minimal dialogue  
 **Genre:** Psychological tragedy / dark fantasy  
 **Structure:** Eight sequences, spanning several weeks
@@ -13,17 +15,17 @@
 
 A magnificent garden city glows in the evening light. Trams glide past flowering terraces, children play beside fountains, and families gather at a monumental temple.
 
-The people are celebrating their beloved high priestess, Mara Vale.
+Inside the public ceremonial hall, the people are celebrating their beloved high priestess, Mara Vale.
 
 A great clock approaches eight.
 
-Above the festivities, Mara prepares for the nightly ritual. Her left hand is covered in old scars. She takes an exquisite flowering relic, the Mercy Thorn, and presses its dark point into her palm as the clock strikes eight.
+On the raised altar platform, Mara prepares for the nightly ritual before the congregation. Her left hand is covered in old scars. With her healthy right hand, she takes an exquisite flowering relic, the Mercy Thorn, and makes the offering as the clock strikes eight.
 
 The pain is excruciating. She struggles to remain composed as blood reaches the altar.
 
 A distinctive mark on her wrist glows softly.
 
-Far below, among the celebrating citizens, the same mark glows on a young woman's wrist. Neither woman notices the connection.
+Among the celebrating congregation, the same mark glows on a young woman's wrist, outside Mara's sight. Neither woman notices the connection.
 
 The city rejoices. Mara looks down at the people with quiet satisfaction. Her suffering has been worthwhile.
 
@@ -51,7 +53,7 @@ Days become weeks.
 
 Mara and Liora walk through gardens, share meals, and spend afternoons together. At first Mara is delighted, almost youthful in her affection.
 
-Every evening at eight, she returns to the temple. Every evening, the Mercy Thorn reopens her wounds.
+Every evening at eight, she returns to the public altar. Every evening, the Mercy Thorn reopens her wounds. Liora now waits on the side landing beside the connected private recovery chamber; her answering wrist glow remains outside Mara's sight.
 
 Gradually, their relationship becomes painful for Mara.
 
@@ -65,7 +67,7 @@ Liora understands what happened and responds with genuine affection. Yet there i
 
 Mara tries again, visibly distressed. She raises her voice, demands a reaction, and finally breaks into tears.
 
-Liora gently comforts her, still smiling.
+Liora gently comforts her, attentive and affectionate, but unable to share her grief.
 
 Time passes. Their encounters become strained. Mara's hands tremble more severely during the nightly ritual. She looks at her daughter with increasing frustration, while Liora continues trying to care for her.
 
@@ -93,7 +95,7 @@ Evening comes. As always, the people gather at the temple to celebrate the Promi
 
 The great clock approaches eight.
 
-High above the crowd, Mara stands before the altar, holding the Mercy Thorn over her wounded hand.
+On the raised platform before the congregation, Mara stands before the altar, holding the Mercy Thorn over her wounded hand.
 
 She hesitates.
 
@@ -101,7 +103,7 @@ Then she lays it down.
 
 The clock strikes eight.
 
-Mara turns toward the city below.
+Mara turns toward the congregation.
 
 The celebration abruptly changes.
 
@@ -109,13 +111,13 @@ Among the gathered citizens, smiles vanish. Some collapse into grief. Others con
 
 The disorder spreads through the crowd and into the surrounding streets.
 
-From the sanctum, Mara watches in horror. She sees people turning against those they had embraced only moments earlier.
+From the public altar platform, Mara watches in horror. She sees people turning against those they had embraced only moments earlier.
 
 Years of suppressed suffering are returning all at once.
 
 She rushes back to the altar, seizes the Thorn, and renews the sacrifice.
 
-Peace returns, even though eight o'clock has passed.
+Both wrist marks glow, Liora's unseen by Mara. Peace returns, even though eight o'clock has passed.
 
 But amid the beautiful streets, the injured remain, and someone lies dead.
 
@@ -133,19 +135,17 @@ Her old composure disappears. She winces before touching the relic. Her hands sh
 
 Her frustration spills onto those around her.
 
-She overturns ceremonial flowers. She shouts at attendants. She angrily grabs people who try to comfort her.
+In the connected private recovery chamber, she overturns ceremonial flowers. She shouts at the attendant and angrily grabs his arm when he tries to comfort her.
 
-They recoil and protect themselves, but respond without resentment.
+He recoils and protects himself, but responds without resentment.
 
 Mara grows desperate to escape the sacrifice. She looks at Liora's uninjured hand, then turns away. The matching marks are suggestive, but Mara has no proof that Liora could perform the miracle. More importantly, she cannot bear the thought of inflicting this pain upon her daughter.
 
-One evening, before the ritual deadline, Mara seizes an attendant's hand and forces it over the altar.
+One evening in the recovery chamber, before the ritual deadline, Mara seizes the attendant's hand.
 
 The attendant tries to pull away.
 
-Mara takes the Mercy Thorn and cuts deeply into his palm, inflicting a severe wound.
-
-His blood falls into the basin.
+Mara takes the Mercy Thorn. The injury stays out of frame: his cry, Liora's reaction, then his severely wounded hand.
 
 Nothing happens.
 
@@ -157,19 +157,19 @@ The attendant withdraws his injured hand, visibly suffering physical pain but sh
 
 Liora rushes forward to help him.
 
-Mara looks from the wounded attendant to the celebrating crowd below.
+Mara looks from the wounded attendant toward the open door and the celebrating congregation beyond.
 
 She has become capable of the cruelty she once wanted to abolish.
 
 And even this cruelty cannot make anyone confront her with anger.
 
-The clock approaches eight.
+The clock chimes eight. Through the open doorway, Mara sees an argument in the congregation turn into a shove. The returning violence confirms that the substitute offering has failed.
 
-With shaking hands, she performs the ritual herself.
+She returns to the public altar. With shaking hands, she performs the ritual herself.
 
-The Promise responds.
+The Promise responds. The violence subsides, and the crowd resumes celebrating.
 
-More nights pass. Mara's condition deteriorates. She sleeps beside the altar, flinching from the Mercy Thorn. Liora tends her wounds, helps her dress, and stays beside her through increasingly difficult evenings.
+More nights pass. Mara's condition deteriorates. She rests in the connected recovery chamber, flinching from the Mercy Thorn. Liora tends her wounds, helps her dress, and stays beside her through increasingly difficult evenings.
 
 At last, another night arrives.
 
@@ -181,7 +181,7 @@ She cannot make herself touch it.
 
 She recoils, trembling uncontrollably.
 
-The celebration continues below, unaware that its protector can no longer continue.
+Through the open recovery door, the celebration continues, unaware that its protector can no longer continue.
 
 ### 7. The Inheritance (2:22–2:43)
 
@@ -189,7 +189,7 @@ The clock strikes eight.
 
 With the ritual unfinished, distress begins returning to the city.
 
-Liora sees the first signs of panic among the crowd below. She looks at Mara, curled beside the altar, frightened and unable to move.
+Liora sees the first signs of panic through the open recovery door. She helps Mara onto the side landing to a seat at the edge of the altar platform. Mara is frightened and unable to perform the offering.
 
 She has watched her mother perform the sacrifice many times. She has also witnessed another person's blood fail to activate the relic.
 
@@ -199,11 +199,11 @@ She does not know whether her blood will work. She knows that trying will hurt.
 
 But she also understands what will happen if nobody performs the offering.
 
-Liora approaches the Mercy Thorn.
+Liora steps from the side landing to the public altar and approaches the Mercy Thorn.
 
 Mara tries weakly to stop her.
 
-Liora takes the relic and presses it into her own hand.
+Liora takes the relic and makes the offering.
 
 Pain overwhelms her. She nearly drops it, but completes the offering.
 
@@ -221,21 +221,21 @@ Liora, still holding the relic, begins to weep.
 
 ### 8. The Unfinished Embrace (2:43–3:00)
 
-Liora kneels beside her mother.
+Liora sets the Mercy Thorn on the altar and kneels beside her mother at the edge of the platform.
 
 For the first time, she feels the full weight of their history: abandonment, longing, anger, compassion, and forgiveness.
 
-She takes the embroidered cloth and places it in Mara's hand.
+She takes the embroidered cloth and places it in Mara's healthy right hand.
 
 With tears running down her face, she embraces her mother.
 
 Mara recognizes her daughter. She returns the embrace, smiling with the same gentle contentment Liora once offered her.
 
-Liora searches her face, desperate for the shared emotional recognition that has eluded them for years.
+Liora searches her face, desperate for the shared emotional recognition that has eluded them since their reunion.
 
 Mara remains peacefully happy.
 
-Beyond the sanctum, the magnificent city celebrates another successful Promise.
+Around them, the congregation celebrates another successful Promise. Beyond the temple, the city remains magnificent.
 
 Liora holds her mother close, unable to stop crying.
 
@@ -243,7 +243,7 @@ Liora holds her mother close, unable to stop crying.
 
 ---
 
-*End of Treatment V1.3 — Target runtime: 3:00*
+*End of Treatment V1.4 (review draft) — Target runtime: 3:00*
 
 ## Development Notes
 
@@ -263,7 +263,7 @@ Liora holds her mother close, unable to stop crying.
 - Mara notices Liora's matching birthmark but never witnesses Liora's mark glowing during an offering.
 - Mara has no certainty that Liora possesses the same ability. She also refuses to risk subjecting her daughter to the pain of the ritual.
 - Mara's attempt to use the attendant's blood fails because the supernatural connection is inherited.
-- The Promise suppresses painful emotions, not physical injuries, intelligence, memories, or rational judgment.
+- The Promise suppresses painful emotions, not physical injuries, intelligence, memories, or rational judgment. The active keeper is not emotionally protected.
 - The Promise does not heal physical damage. After Liora assumes responsibility, Mara is happy but remains physically as she was.
 
 ### Character and visual continuity
@@ -276,6 +276,8 @@ Liora holds her mother close, unable to stop crying.
 - Liora voluntarily assumes the ritual despite uncertainty about whether it will work.
 - Mara survives, retains her memories, and loves Liora. Her happiness prevents her from fully sharing her daughter's emotional suffering.
 - The city remains visually beautiful throughout the film.
+- The public hall (L01A) and private recovery chamber (L01B) are directly connected by the side landing. The recovery chamber has no second ritual altar.
+- Reuse the existing garden/promenade for shared meals, the memorial and the service counter; no additional venues are needed.
 
 ### Unexplained mythology
 

@@ -1,0 +1,20 @@
+# C02 Liora — V3 proof portrait 01
+
+- Status: REVIEW; human approval pending.
+- Date: 2026-12-15.
+- Owner: Person A; name unassigned.
+- Image: [portrait-v3-01-review.png](portrait-v3-01-review.png).
+- Tool: built-in image_gen; model and seed not exposed.
+- Design input: [V2 proposed portrait](portrait-v2-01-review.png), identity/hair/costume/framing only; rendering superseded.
+- Direction: [Visual Style V3](../../style.md) and [C02 prompt](prompt.md). Three externally supplied style examples were unavailable as local files; this generation uses the written V3 direction.
+- Duration: still; no timeline assignment.
+- Review: stronger graphic eyes/lids and simplified facial planes, reduced coarse skin brushwork, warm coral/amber light with cyan rim and violet/teal separation. Original civilian costume, ponytail, warm expression and framing retained. Human review must establish whether animation stylization meets V3; this is not an approved rendering anchor.
+- Dependencies: original C02 sheet and exact P03 mark remain unavailable. Wrists remain outside frame. Proposed identity remains pending approval.
+- Next action: Person A reviews identity, adult age, animation geometry, controlled texture and color before expression variants.
+
+## Exact generation prompt
+
+Restyle the attached Liora portrait into the mandatory V3 art direction for The First Promise. Produce ONE chest-up three-quarter portrait, matching the input framing, gaze, relaxed shoulders and sincere restrained closed-mouth smile. REFERENCE ROLE: attached image is IDENTITY / HAIR / COSTUME / COMPOSITION ONLY, and a NEGATIVE EXAMPLE for rendering. Preserve recognizability, warm brown eyes, chestnut low ponytail with loose face-framing locks, adult age approximately 30, subtle facial asymmetry, sage woven civilian outer garment over plain natural linen blouse. No redesign, no added jewelry, no priestess clothing. Retain crop above wrists; do not invent a shared mark.
+CRITICAL STYLE TRANSFORMATION: this must unmistakably look like a finished frame from a high-end STYLIZED 3D ANIMATED SERIES with controlled hand-painted 2D finish, not a realistic digital portrait or an oil-painted photograph. Translate the reference face into designed animation geometry while retaining identity: slightly heightened expressive eyes, graphic shaped upper eyelids and brows, simplified sculpted nose, clear expressive mouth silhouette, deliberate cheek and jaw shapes. Strongly reduce realistic anatomy rendering and skin microtexture. Skin consists of broad coherent designed color planes and selectively softened edges; no pores, no heavy impasto or all-over rough brush strokes. Hair must be sculpted into intentional graphic clumps with selective painted highlights. Clothes use designed folds, subtle controlled material texture, clear appealing silhouettes.
+V3 LIGHTING AND COLOR: cinematic dimensional shading with distinct warm coral/amber key, luminous rose accents, complementary cool teal/cyan bounce and selective violet shadow. Rich saturated color separation, readable face, selective bloom and rim, controlled specular accents. Preserve sage/linen base garment colors while expressing colored lighting. Neutral simple studio background can be a smooth deep teal-to-violet gradient with atmospheric separation; no scenery or new narrative elements. The result should be emotionally luminous and warm. Use vibrant accents and quieter skin passages; no blanket brown/beige grading.
+Arcane-adjacent original animation direction only: no copied franchise characters, costumes or scene composition. No photo-realistic face, realistic portrait painting, oil painting, static fantasy concept-art rendering, photographic proportions literally reproduced, excessive canvas texture, coarse brush noise, plastic CGI, flat line art, uniform outlines, cel-flat fills, low-poly facets, giant anime eyes, chibi, modern objects, lettering, borders or watermark. Preserve this original woman's recognizable identity while making the animation design substantially clearer than the source.

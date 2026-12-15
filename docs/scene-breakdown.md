@@ -1,11 +1,13 @@
 # THE FIRST PROMISE
-## Scene Breakdown and Visual Screenplay — V1.0
+## Scene Breakdown and Visual Screenplay — V1.1 (review draft)
 
-**Source:** Locked Treatment V1.3  
-**Runtime:** 3:00 maximum  
+Minimal staging and continuity revision of [V1.0](archive/scene-breakdown-v1.0.md), following [the current temple staging](story.md#temple-staging-15-december-revision). Pending human review.
+
+**Source:** [Treatment V1.4 review draft](treatment.md); narrative baseline remains V1.3.\
+**Runtime:** 3:00 maximum, including titles, credits and fade.\
 **Format:** Painterly animated short  
 **Dialogue:** Minimal; visual storytelling takes priority  
-**Story time:** Several weeks or months  
+**Story time:** Several weeks.\
 **Narrative structure:** Eight sequences, 29 visual beats
 
 ---
@@ -35,13 +37,13 @@ Crowds gather at its base. The atmosphere is celebratory, not solemn.
 ### Scene 1.2 — The Beloved Mother
 **00:06–00:11 | 5 seconds**
 
-**Location:** Temple exterior and elevated sanctum.
+**Location:** L01A public ceremonial hall, raised altar platform.
 
-White flowers are raised toward the temple.
+White flowers are raised toward the altar.
 
 The people look upward in affection and gratitude.
 
-High above, Mara stands near the ritual altar, looking down at them.
+On the raised platform, Mara stands near the ritual altar, looking down at the congregation. The side landing and connected recovery door are visible.
 
 She smiles with warmth and pride.
 
@@ -54,19 +56,19 @@ A monumental clock approaches eight.
 ### Scene 1.3 — Blood for Happiness
 **00:11–00:18 | 7 seconds**
 
-**Location:** Sanctum and crowd.
+**Location:** L01A public altar and congregation.
 
 Close on Mara's left hand. It is covered in old scars.
 
 She lifts the delicate, flowering Mercy Thorn with her right hand.
 
-As eight strikes, she wounds her left hand. Her body contracts in terrible pain.
+As eight strikes, she makes the offering. Her body contracts in terrible pain; the injury itself remains out of frame.
 
 Blood reaches the basin.
 
 The distinctive mark on her wrist glows.
 
-In the crowd far below, the identical mark briefly glows on a young woman's wrist. She remains absorbed in the celebration. Mara does not see her.
+Among the congregation, the identical mark briefly glows on a young woman's wrist. She remains absorbed in the celebration. Mara does not see her.
 
 The music rises into a jubilant ceremonial refrain.
 
@@ -154,7 +156,7 @@ Mara closes her eyes, struggling to contain her emotion.
 ### Scene 3.1 — A New Beginning
 **00:35–00:43 | 8 seconds**
 
-**Locations:** Gardens, café or dining space, city walkways.
+**Locations:** L03 public garden and promenade; shared food at the existing bench.
 
 A short montage of Mara and Liora spending time together.
 
@@ -175,7 +177,7 @@ Their clothing changes between encounters, signaling different days.
 ### Scene 3.2 — Every Evening
 **00:43–00:50 | 7 seconds**
 
-**Location:** Sanctum, across several evenings.
+**Location:** L01A public altar and side landing, across several evenings.
 
 The clock reaches eight.
 
@@ -189,7 +191,7 @@ Another evening.
 
 The hand is increasingly damaged.
 
-We return briefly to Liora, perhaps waiting for Mara after a ceremony.
+Liora waits on the side landing beside the recovery door. Her answering wrist glow remains outside Mara's sight.
 
 She watches her mother with concern, but cannot experience the emotional anguish associated with what Mara endures.
 
@@ -200,7 +202,7 @@ She watches her mother with concern, but cannot experience the emotional anguish
 ### Scene 3.3 — The Apology
 **00:50–00:57 | 7 seconds**
 
-**Location:** Quiet garden or private room.
+**Location:** L03 quiet garden bench.
 
 Mara and Liora sit together.
 
@@ -210,7 +212,7 @@ She looks at it, then at her daughter.
 
 **MARA:** "I'm sorry."
 
-Liora takes Mara's hand.
+Liora takes Mara's healthy right hand.
 
 **LIORA:** "I know."
 
@@ -257,7 +259,7 @@ A transition shows another evening approaching. Mara's expression has changed.
 ### Scene 4.1 — The Funeral
 **01:03–01:10 | 7 seconds**
 
-**Location:** Public memorial garden.
+**Location:** L03 promenade memorial corner.
 
 Mara passes a funeral gathering.
 
@@ -284,7 +286,7 @@ Mara's expression tightens.
 ### Scene 4.2 — The Injustice
 **01:10–01:17 | 7 seconds**
 
-**Location:** Civic marketplace or administrative counter.
+**Location:** L03 service counter beside the promenade.
 
 A worker discovers he has been denied his rightful payment.
 
@@ -321,7 +323,7 @@ Her gaze moves toward the temple.
 
 **Sound:** The joyful theme becomes distant, leaving a troubling silence underneath.
 
-**Audience takeaway:** Mara recognizes that she has removed something essential from all humanity, not merely from her daughter's life.
+**Audience takeaway:** Mara sees the emotional limitation beyond her daughter's life. The citizens' love, happiness and agency remain real.
 
 ---
 
@@ -333,9 +335,9 @@ Her gaze moves toward the temple.
 ### Scene 5.1 — The First Refusal
 **01:22–01:29 | 7 seconds**
 
-**Location:** Temple sanctum, evening.
+**Location:** L01A public altar, evening.
 
-The crowd gathers below.
+The congregation gathers before the raised altar.
 
 The clock approaches eight.
 
@@ -356,7 +358,7 @@ She has decided not to continue.
 ### Scene 5.2 — Eight O'Clock
 **01:29–01:36 | 7 seconds**
 
-**Location:** Sanctum overlooking the temple square.
+**Location:** L01A public hall and connected L02 temple square.
 
 The clock strikes eight.
 
@@ -383,26 +385,26 @@ A mourner falls to the ground in grief.
 
 An argument erupts into violence.
 
-People flee. Someone is struck down.
+People flee. Someone falls out of frame; an impact and the aftermath establish the attack.
 
 The camera retains enough of the square's original composition for the audience to recognize the same people and location.
 
 The architecture and flowers remain beautiful.
 
-From above, Mara watches in horror.
+From the public altar platform, Mara watches in horror.
 
 **Audience takeaway:** The release is not a gentle return to normal emotion. Years of accumulated suffering erupt simultaneously.
 
 ### Scene 5.4 — Restoration
 **01:42–01:47 | 5 seconds**
 
-**Location:** Sanctum, then temple square.
+**Location:** L01A public altar, then L02 temple square.
 
 Mara rushes to the altar.
 
-She takes the Mercy Thorn and cuts her hand.
+She takes the Mercy Thorn and makes the offering, with the injury out of frame.
 
-The mark glows.
+Both marks glow, Liora's outside Mara's sight.
 
 The emotional violence stops.
 
@@ -426,11 +428,11 @@ Her relief turns to horror.
 ### Scene 6.1 — The Endless Ritual
 **01:47–01:55 | 8 seconds**
 
-**Location:** Sanctum, across many evenings.
+**Location:** L01A public altar, across many evenings.
 
 A sequence of repeated ceremonies.
 
-Eight o'clock. Mara cuts her hand.
+Eight o'clock. Mara makes the offering.
 
 Another night. She hesitates longer.
 
@@ -449,13 +451,13 @@ Her expression shifts from duty to resentment and dread.
 ### Scene 6.2 — Cruelty
 **01:55–02:01 | 6 seconds**
 
-**Location:** Temple hall.
+**Location:** L01B private recovery chamber, directly connected to the side landing.
 
 An attendant approaches Mara with ceremonial flowers.
 
 She angrily knocks them away.
 
-Another attendant attempts to comfort her.
+The same attendant attempts to comfort her.
 
 She grabs his arm and shouts.
 
@@ -472,7 +474,7 @@ Mara turns away.
 ### Scene 6.3 — Someone Else's Blood
 **02:01–02:11 | 10 seconds**
 
-**Location:** Sanctum, shortly before eight.
+**Location:** L01B recovery chamber, shortly before eight; no second ritual altar.
 
 Mara looks toward Liora, then toward the Mercy Thorn.
 
@@ -480,13 +482,11 @@ Her gaze briefly settles on Liora's uninjured hand.
 
 She cannot bear to subject her daughter to the ritual. Nor does she know whether it would work.
 
-Instead, she seizes an attendant's hand and forces it over the altar.
+Instead, she seizes the attendant's hand.
 
 He struggles to withdraw.
 
-Mara uses the Mercy Thorn to inflict a severe wound.
-
-His blood falls into the basin.
+Mara takes the Mercy Thorn. The injury remains out of frame: his cry, Liora's reaction, then his severely wounded hand.
 
 Nothing happens.
 
@@ -505,30 +505,24 @@ Mara stares at the unresponsive relic.
 ### Scene 6.4 — No Escape
 **02:11–02:16 | 5 seconds**
 
-**Location:** Sanctum.
+**Location:** L01B recovery doorway, then L01A public altar and congregation.
 
-The clock is nearly at eight.
+The clock chimes eight as Liora helps the wounded attendant.
 
-The wounded attendant receives help from Liora.
+Through the open doorway, Mara sees an argument in the congregation turn into a shove. The returning violence confirms that the substitute offering has failed.
 
-Mara looks toward the celebrating crowd.
+She turns back to the public altar and immediately performs the ritual herself. Cut directly to the familiar offering insert rather than covering the walk.
 
-Then at her own destroyed hand.
+Both marks glow, Liora's outside Mara's sight.
 
-With visible dread, she performs the ritual herself.
+The violence subsides; the crowd resumes celebrating. Mara receives no relief from what she has done.
 
-The mark glows.
-
-The crowd celebrates.
-
-Mara receives no relief from what she has done.
-
-**Audience takeaway:** Even her cruel attempt to escape fails. She must continue.
+**Audience takeaway:** The crowd's returning violence forces Mara to confront the failure. She must renew the Promise herself, now after the deadline.
 
 ### Scene 6.5 — Incapacity
 **02:16–02:22 | 6 seconds**
 
-**Location:** Sanctum, after further passage of time.
+**Location:** L01B recovery chamber, after further passage of time.
 
 More evenings have passed.
 
@@ -538,7 +532,7 @@ Liora has begun assisting her with ordinary tasks and tending her hand.
 
 Another evening approaches.
 
-Mara sits before the altar.
+Mara rests in the recovery chamber, the public hall visible through the open door.
 
 She reaches toward the Mercy Thorn.
 
@@ -560,17 +554,17 @@ Liora looks toward the clock.
 ### Scene 7.1 — The Deadline
 **02:22–02:28 | 6 seconds**
 
-**Location:** Sanctum overlooking the city.
+**Location:** L01B doorway to L01A side landing and altar platform.
 
 The clock strikes eight.
 
 The ritual remains unfinished.
 
-Below, celebration begins transforming into distress.
+Beyond the recovery door, celebration begins transforming into distress.
 
 Liora sees the crowd changing.
 
-She looks at Mara, curled beside the altar, unable to move toward the relic.
+She helps Mara onto the side landing to a seat at the edge of the altar platform. Mara cannot perform the offering.
 
 Mara is frightened and overwhelmed.
 
@@ -579,7 +573,7 @@ Mara is frightened and overwhelmed.
 ### Scene 7.2 — Liora's Decision
 **02:28–02:33 | 5 seconds**
 
-**Location:** Sanctum.
+**Location:** L01A side landing beside the public altar.
 
 Liora looks toward the Mercy Thorn.
 
@@ -589,7 +583,7 @@ She studies her own marked wrist.
 
 She cannot know whether her blood will succeed.
 
-She approaches the altar.
+She steps from the side landing toward the public altar.
 
 Mara reaches toward her, weakly trying to stop her.
 
@@ -600,11 +594,11 @@ Liora takes the relic anyway.
 ### Scene 7.3 — The New Sacrifice
 **02:33–02:39 | 6 seconds**
 
-**Location:** Sanctum.
+**Location:** L01A public altar.
 
 Liora places her hand over the basin.
 
-She wounds herself with the Mercy Thorn.
+She makes the offering with the Mercy Thorn; the injury remains out of frame.
 
 Her body contracts in excruciating pain.
 
@@ -623,9 +617,9 @@ The ritual responds.
 ### Scene 7.4 — The Exchange
 **02:39–02:43 | 4 seconds**
 
-**Location:** Sanctum and temple square.
+**Location:** L01A public hall and L02 temple square.
 
-The people below become peaceful again.
+The congregation and people in the square become peaceful again.
 
 Mara's frightened expression softens.
 
@@ -649,13 +643,13 @@ Tears begin to form.
 ### Scene 8.1 — The Cloth
 **02:43–02:48 | 5 seconds**
 
-**Location:** Sanctum.
+**Location:** L01A edge of the altar platform.
 
-Liora kneels beside Mara.
+Liora sets the Mercy Thorn on the altar and kneels beside Mara.
 
 She reaches for the embroidered cloth from her infancy.
 
-She places it in Mara's hand.
+She places it in Mara's healthy right hand.
 
 Mara recognizes the keepsake and looks lovingly toward her daughter.
 
@@ -668,7 +662,7 @@ For the first time, she is capable of feeling the painful history between them.
 ### Scene 8.2 — The Reversed Embrace
 **02:48–02:56 | 8 seconds**
 
-**Location:** Sanctum.
+**Location:** L01A edge of the altar platform.
 
 Liora embraces Mara, crying.
 
@@ -695,7 +689,7 @@ She holds her mother again.
 ### Scene 8.3 — Paradise Continues
 **02:56–03:00 | 4 seconds**
 
-**Location:** Wide view of the sanctum and the city beyond.
+**Location:** Wide view of L01A public hall and the established city view beyond.
 
 Mother and daughter remain together.
 
@@ -705,9 +699,9 @@ Liora is crying.
 
 The magnificent garden city stretches beyond the temple, peaceful and beautiful.
 
-The distant crowd celebrates another successful Promise.
+The congregation celebrates another successful Promise.
 
-Liora now holds the Mercy Thorn.
+The Mercy Thorn rests on the altar within Liora's reach.
 
 **Fade to black by 03:00.**
 
@@ -777,11 +771,15 @@ Mara's deterioration should be visible through expression, posture, movement, ex
 
 The shared birthmark is present throughout. Both marks glow when either woman successfully activates the ritual.
 
-During the initial ceremony, the audience sees Liora's glow, but Mara does not.
+During Mara's offerings, the audience may see Liora's answering glow, but Mara never does. Liora starts among the congregation, then waits on the side landing after the reunion.
 
 During Liora's final offering, both marks glow again.
 
-The supernatural transfer changes who experiences emotional suffering. It does not repair injuries, erase memories, or remove intelligence.
+The supernatural transfer changes who experiences emotional suffering. The active keeper is not emotionally protected. It does not repair injuries, erase memories, or remove intelligence.
+
+L01A is the public ritual hall; L01B is the directly connected private recovery chamber, not a second altar or separate home. Liora wears ordinary civilian clothing. Preserve Mara's scarred left hand and healthy right hand.
+
+Scene numbers map to the existing tracker: Scene 6.3 is S06-B03, for example. Beat IDs, owners and all 29 time budgets remain as recorded in the tracker. Target 30–35 editorial shots and approximately 16–20 motion clips, subject to the animatic; these beats are not separate generation requests.
 
 ## 5. Sound and music
 
@@ -834,4 +832,4 @@ Sequence 2 (Recognition), Sequence 6 (The Prison), and Sequence 7 (The Inheritan
 
 ---
 
-**End of Scene Breakdown V1.0**
+**End of Scene Breakdown V1.1 (review draft)**
