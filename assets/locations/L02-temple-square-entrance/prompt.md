@@ -1,6 +1,6 @@
 # L02 — Temple square / entrance (B)
 
-Use the [shared style prefix](../../style.md) before this prompt. Existing approved images take precedence.
+Use the mandatory [shared V2 style prefix](../../style.md) before this prompt. Approved references lock geometry, design and palette; V2 governs rendering.
 
 Beats S01, S02, S04, S05, S07, S08. References approved city panorama, temple exterior and L01.
 Prompt: Wide cinematic view of a genuinely flourishing premodern garden city public square at the foot of the prestigious temple, lush vegetation, crafted buildings, inviting pedestrian space and clear temple entrance. Match existing city panorama and temple silhouette. Integrate a readable public clock consistent with P02. Warm late-day light, ordinary civic life, no hidden dystopian cues. Keep a clear central gathering area and fixed architectural landmarks. Preserve period trams from the supplied panorama where visible; no modern vehicles, signage or new monumental buildings. Establish exterior stair and entrance route into L01A public ritual hall. Citizens arrive before 20:00, celebrate successful renewal, and spill into the same square; use fixed crowd landmarks for interruption and aftermath.
