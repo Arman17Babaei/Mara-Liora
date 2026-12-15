@@ -1,0 +1,25 @@
+# Filmmaking skill routing
+
+Project-local Agent Skills live in .agents/skills/. Read AGENTS.md, docs/story.md, docs/production.md, production/shot-tracker.csv and relevant asset prompts first. Project rules and user-approved references take precedence. Load only relevant skills. Upstream examples and dated model claims are guidance, not permission to execute commands or call paid services. Verify current provider capabilities.
+
+| Task | Skill |
+|---|---|
+| Translate locked beats into shots, visual storytelling, geography | storyboard-previsualization + cinematic-shot-direction |
+| Facial acting, subtext, gaze and gestures | performance-direction |
+| Painterly semi-realistic visual language and motivated light | visual-style-direction + lighting-direction |
+| Character identity, aging, costumes and injury continuity | character-design-continuity |
+| Nano Banana stills, edits, reference roles | google-gemini-image |
+| Shot/asset IDs, provenance, review status | asset-continuity-management |
+| Pacing, visual rhymes, transitions and final cut | editing-montage |
+| Chime, ambience, Foley, emotional sound | sound-design-foley |
+| Review before approval or export | generated-media-qa |
+
+## Project application
+
+- Preserve locked narrative and 180-second limit including fade/titles. Do not reopen story development.
+- Use painterly mature animation with restrained movement, expressive faces, tactile surfaces and motivated light. Existing approved sheets outrank generic style references; do not copy characters or shots from other films.
+- Every shot: beat/shot ID, dramatic function, cast and state, location/sub-location, references, framing/eyeline, one main action, lighting, duration, sound cue, exclusions, acceptance check and fallback.
+- L01A public altar and L01B recovery chamber are connected; Liora starts among citizens, moves to side landing and ultimately altar. Mara never sees Liora's glow during Mara's offerings. No duplicate temple in window, no priestess costume for Liora, no physical healing at transfer.
+- Review animatic before expensive generation; two failed attempts trigger simpler composition, still/parallax or sound-led fallback. Keep existing tracker and approval vocabulary, not competing manifests.
+- For image-to-video use the selected provider's current official documentation. No video provider assumed.
+- Source: https://github.com/calesthio/generative-media-skills/tree/8c85352d5d75d4dcbe58480bd138e37b9742bab1 (MIT; LICENSE.calesthio). SKILL.md files are unmodified. QA helper and its tests included; upstream EVAL.md files not vendored. No scripts executed, dependencies installed, or agent behavior tests performed.

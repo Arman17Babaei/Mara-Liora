@@ -12,6 +12,7 @@ Three-minute painterly animated short about Mara, the founder of a happiness sys
 - [Locked story baseline and scene timing](docs/story.md)
 - [Production plan, assets and schedule](docs/production.md)
 - [Visual asset library and Nano Banana prompts](assets/README.md)
+- [Filmmaking Agent Skills and routing](.agents/skills/README.md)
 - [Shot/beat tracker](production/shot-tracker.csv)
 
 ## Workflow

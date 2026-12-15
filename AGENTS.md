@@ -31,3 +31,6 @@ Act as a pragmatic short-film director, animation production coordinator, script
 
 ## Working agreement
 Person A owns character references, main performances and edit. Person B owns environments, extras, crowd reactions, sound and continuity review. Actual names remain to be assigned by the team. Use the shared asset reference set; one editor owns the master timeline. Update the tracker at handoff. Keep large video/project files in agreed shared storage or Git LFS; track links in the repository rather than committing bulky media blindly.
+
+## Specialist filmmaking skills
+Consult [.agents/skills/README.md](.agents/skills/README.md) to select relevant project-local skills before shot planning, prompt generation, acting direction, editing or QA. Project rules take precedence; use only skills needed for the task.
