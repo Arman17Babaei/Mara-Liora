@@ -1,6 +1,6 @@
 # Visual asset library
 
-All 16 production assets, organized by category. Prompts are specifications, not approvals. Use [shared style](style.md) and [reference register](references.md).
+All 16 production assets, organized by category. Prompts are specifications, not approvals. Use mandatory [Visual Style V2](style.md) (Arcane-inspired original cinematic painted animation) and [reference register](references.md). Legacy sheets are identity/design references, not rendering anchors. Prioritize C01/C02 proof portraits and one shared L01A frame for human review; no new artwork is implied. All 16 prompts inherit V2.
 
 - [C01 — Mara Vale (A)](characters/C01-mara-vale/prompt.md)
 - [C02 — Liora (A)](characters/C02-liora/prompt.md)
