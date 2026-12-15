@@ -17,7 +17,7 @@ Project-local Agent Skills live in .agents/skills/. Read AGENTS.md, docs/story.m
 ## Project application
 
 - Preserve locked narrative and 180-second limit including fade/titles. Do not reopen story development.
-- Use painterly mature animation with restrained movement, expressive faces, tactile surfaces and motivated light. Existing approved sheets outrank generic style references; do not copy characters or shots from other films.
+- Use mandatory [Visual Style V2](../../assets/style.md): Arcane-inspired original painterly dimensional animation, sculpted facial planes, controlled edges, tactile brushwork, restrained movement and motivated light. Existing approved sheets outrank generic references for identity/design only, not rendering; V2 supersedes their flat illustration style. Do not copy characters or shots from other films.
 - Every shot: beat/shot ID, dramatic function, cast and state, location/sub-location, references, framing/eyeline, one main action, lighting, duration, sound cue, exclusions, acceptance check and fallback.
 - L01A public altar and L01B recovery chamber are connected; Liora starts among citizens, moves to side landing and ultimately altar. Mara never sees Liora's glow during Mara's offerings. No duplicate temple in window, no priestess costume for Liora, no physical healing at transfer.
 - Review animatic before expensive generation; two failed attempts trigger simpler composition, still/parallax or sound-led fallback. Keep existing tracker and approval vocabulary, not competing manifests.
