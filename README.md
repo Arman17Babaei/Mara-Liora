@@ -14,7 +14,7 @@ Three-minute painterly animated short about Mara, the founder of a happiness sys
 - [Full Scene Breakdown V1.0](docs/scene-breakdown.md)
 - [Production plan, assets and schedule](docs/production.md)
 - [Visual asset library and Nano Banana prompts](assets/README.md)
-- [Visual Style V2 — Arcane-inspired cinematic painted animation](assets/style.md)
+- [Visual Style V3 — stylized 3D animation, painted finish and vibrant color scripting](assets/style.md)
 - [Filmmaking Agent Skills and routing](.agents/skills/README.md)
 - [Shot/beat tracker](production/shot-tracker.csv)
 
