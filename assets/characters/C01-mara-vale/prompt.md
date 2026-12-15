@@ -1,8 +1,8 @@
 # C01 — Mara Vale (A)
 
-Use the mandatory [shared V3 style prefix](../../style.md) before this prompt. Approved references lock identity/design; V3 governs rendering.**Animation-style override:** This must look like a character from a high-end animated production, not a realistic painted portrait. Use designed geometry, graphic expression, controlled hand-painted finish and scene-specific vibrant color.
+Use the mandatory [shared V3 style prefix](../../style.md) before this prompt. Approved references lock identity/design; V3 governs rendering.
 
-
+**Animation-style override:** This must look like a character from a high-end animated production, not a realistic painted portrait. Use designed geometry, graphic expression, controlled hand-painted finish and scene-specific vibrant color.
 
 Beats: S01–S08. References: existing Mara sheet, P01, P03; use the accepted C01 image for every subsequent variant.
 Prompt: Create a character reference of Mara Vale, 53–55, small-framed mature woman, gentle innocent-looking face and distinctive beautiful smile, intelligent observant eyes, dignified burgundy and ivory ceremonial garments. Preserve recognizable facial landmarks, hair and clothing; translate the facial geometry into V3 animation design. Her left hand is visibly scarred and injured, right hand healthy. Show full-body front and three-quarter views and a close portrait, neutral stance, sculpting directional studio key and soft colored bounce. Preserve recognizable age and believable stylized animated proportions. No glamour retouching, villain styling, extra jewelry or changed handedness.
