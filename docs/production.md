@@ -57,7 +57,7 @@ Scene work totals 22.5h across both (A 12.5h, B 10h). Budget up to 40 combined p
 ## Shot generation rules
 
 - 30–35 editorial shots and 16–20 moving AI clips are targets, not obligations. Use held frames with camera moves, parallax, sound and composited glow for the rest.
-- Work from approved reference images for identity and geometry; apply mandatory [Visual Style V2](../assets/style.md) for rendering. Review C01/C02 proof portraits and one L01A frame within the existing reference budget; do not regenerate every sheet or a whole setting for every angle. Generate a single readable action per clip. Maintain aspect ratio, geography, eyeline, direction, age, costume, scarred left hand and relic.
+- Work from approved reference images for identity and geometry; apply mandatory [Visual Style V3](../assets/style.md) for rendering. Review C01/C02 animated proof portraits and one L01A keyframe within the existing reference budget. Test a saturated lighting variant of the same face; reject realistic portrait paintings even if painterly; do not regenerate every sheet or a whole setting for every angle. Generate a single readable action per clip. Maintain aspect ratio, geography, eyeline, direction, age, costume, scarred left hand and relic.
 - Prioritize genuine facial acting and final embrace; use sound/reaction cuts for violence. Reuse clock inserts and ritual framing with changed costume/appearance.
 - Track every deliverable with ID, owner, actual path/link, planned and actual duration, status, reference versions and blocker. Where a beat has split ownership, assign individual shots to A or B.
 - After two unsuccessful generation attempts (suggested cap), consider a simpler shot or still fallback before consuming additional time.
