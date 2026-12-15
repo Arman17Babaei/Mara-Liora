@@ -1,6 +1,6 @@
 # P02 — Public clock (B)
 
-Use the [shared style prefix](../../style.md) before this prompt. Existing approved images take precedence.
+Use the mandatory [shared V2 style prefix](../../style.md) before this prompt. Approved references lock geometry, design and palette; V2 governs rendering.
 
 Beats S01-B02, S05-B02, S06-B04, S07-B01. Reference L02. Prompt: Close insert of a crafted analog public clock matching the temple square's architectural materials, clear readable face, minute and hour hands, no modern digital display. Evening light, stable straight-on framing. Generate approaching eight (e.g. 7:59) and exact eight (8:00, minute hand at 12, hour hand at 8) using identical plate. No extra hands or incorrect numerals. Acceptance: manually verify hand positions; composite hands if generation fails. Reuse same insert and chime.
 
