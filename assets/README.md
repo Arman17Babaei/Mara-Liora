@@ -1,6 +1,12 @@
 # Visual asset library
 
-All 16 production assets, organized by category. Prompts are specifications, not approvals. Use mandatory [Visual Style V3](style.md) (Arcane-adjacent original stylized 3D animation, hand-painted finish and vibrant color scripting) and [reference register](references.md). Legacy sheets are identity/design references, not rendering anchors. Use the user-supplied Arcane frames for STYLE ONLY; reject realistic painted portraits. Test neutral and saturated lighting on the same animated face. Prioritize C01/C02 proof portraits and one shared L01A frame for human review. Current generated review stills and original design images are linked in the [reference register](references.md); none of the generated proofs is approved. All 16 prompts inherit V3.
+Superseded and rejected/revised takes, with their original notes, are indexed in the [visual archive](archive/README.md). Active source designs and current proposals remain here.
+
+Start with the [complete asset preparation packet](preparation.md): all 16 IDs, actual input roles, proposed mark/cloth/costume/supporting-cast selections, temple layout tests, generation order and acceptance criteria. Each linked asset prompt now includes a prepared copy-ready production brief. New choices remain proposals pending human selection; no approval is implied.
+
+Open the [visual review board](review-board.md) for the generated/reference coverage of every character, location and prop, with design-only inputs separated from current animated rendering proposals. Exact executed prompts, provenance and QA live beside each generated image. All new outputs remain REVIEW.
+
+All 16 production assets, organized by category. Prompts are specifications, not approvals. Use mandatory [Visual Style V3](style.md) (original mature stylized 3D animation, controlled painted finish and scene-specific color) and [reference register](references.md). Preserve this film's personality and dignity; do not use franchise imitation as a rendering target. Legacy sheets are identity/design references, not rendering anchors. Reject realistic painted portraits and generic youthful fantasy styling. Test neutral and motivated saturated lighting on the same animated face. Prioritize C01/C02 proof portraits and one shared L01A frame for human review. Current generated review stills and original design images are linked in the [reference register](references.md); none of the generated proofs is approved. All 16 prompts inherit V3.
 
 - [C01 — Mara Vale](characters/C01-mara-vale/prompt.md)
 - [C02 — Liora](characters/C02-liora/prompt.md)

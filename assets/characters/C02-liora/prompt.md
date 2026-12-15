@@ -30,3 +30,21 @@ Preserve the proposed portrait’s eye spacing, brow/eye shapes, nose, mouth, ja
 | Offering/final | S07-B03–S08 | Record anatomical offering hand and restrained injury at B03; carry it through cloth handling and embrace | Physical recoil, then sustained painful emotion and love; performance never becomes a generic villain expression |
 
 Minimum reference work: existing portrait plus one full-body proposal and a shot-ready final-state frame. Choose framing for the final cloth handoff and embrace that preserves Liora’s new injury; do not silently heal or switch hands to make posing easier. No ceremonial costume transformation at succession.
+
+## Current review coverage — 16 December 2026
+
+[body-v3-01-review](body-v3-01-review.png) · [final-v3-01-review](final-v3-01-review.png)
+
+See the [visual review board](../../review-board.md) and adjacent take notes for input roles, exact prompts and QA. Generated proposals are not approvals or selected shot takes. C05/C06 full-body images supply design only; their animated proofs supply rendering proposals. Required final-shot states and geometry tests remain separate.
+
+## Prepared production brief — 16 December 2026
+
+Use the mandatory [V3 prefix](../../style.md) with the request below. [Preparation decisions D01–D08](../../preparation.md#proposed-selections-d01d08) are concrete review proposals, not approved designs. Existing status remains in force.
+
+**Inputs:** `portrait-v3-01-review.png` is proposed identity/upper costume; C01 supplies family resemblance only. P03/P04 remain unselected designs.
+
+**Copy-ready request:** Extend attached Liora into one three-quarter full-body reference, approximately 30, same brown eyes, face geometry, chestnut low ponytail, linen split-neck blouse and sage outer layer. Proposed extension: sleeveless hip-length sage vest, narrow brown belt, dark-teal ankle-length skirt, low brown leather shoes, average adult build. Relaxed upright stance, warm intelligent attention, distinct hands; wrists turned away while P03 is pending. Neutral sculpting key/fill, V3 animated facial geometry and controlled painted detail. No priestess clothes, stole, halo, copied Mara face or photographic skin. New lower costume/body are review proposals.
+
+**Final state after selection:** Same civilian costume/face, restrained left-hand aftermath under D05, right free after relic is set down; wet eyes and held trembling mouth convey painful love. Preserve injury through cloth handoff and kneeling embrace. No magical transformation.
+
+**Acceptance / next action:** Match face/neckline against portrait; record full-body selection, mark placement and offering-hand approval before final shots.

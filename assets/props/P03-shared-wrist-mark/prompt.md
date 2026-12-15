@@ -1,6 +1,6 @@
 # P03 — Shared wrist mark
 
-Use the mandatory [shared V3 style prefix](../../style.md). Status: TODO — new design to establish; no original mark reference exists. Geometry, color and anatomical wrist placement are not yet approved.
+Use the mandatory [shared V3 style prefix](../../style.md). Status: REVIEW — generated design proposals available; no original mark reference exists. Geometry, color and anatomical wrist placement are not yet approved.
 
 Beats: S01-B03; S02-B01–03; S03-B02; S05-B04; S06-B01/B03–04; S07-B02–03. The same unlit mark persists wherever exposed, including infancy and the ending.
 
@@ -13,3 +13,19 @@ Select and record the shape, scale, base color, glow color, anatomical wrist and
 Both women’s marks glow simultaneously during every successful offering, whether Mara or Liora performs it. During Mara’s offerings, Liora’s glow is visible to the audience where required but always outside Mara’s sight. S02 recognition and the S07 decision show the unlit mark. The attendant has no shared mark and produces no glow in S06-B03. Missed offerings produce no renewal glow. Do not use continuous emission or imply that a glow heals wounds.
 
 Acceptance: human-selected design and placement recorded in the [reference register](../../references.md); identical readable geometry across all three ages/identities; glow timed only to success. Identity portraits may crop wrists while design is pending; recognition and ritual shots require the selected design.
+
+## Current review coverage — 16 December 2026
+
+[mark-v3-02-review](mark-v3-02-review.png)
+
+See the [visual review board](../../review-board.md) and adjacent take notes for input roles, exact prompts and QA. Generated proposals are not approvals or selected shot takes. C05/C06 full-body images supply design only; their animated proofs supply rendering proposals. Required final-shot states and geometry tests remain separate.
+
+## Prepared production brief — 16 December 2026
+
+Use the mandatory [V3 prefix](../../style.md) with the request below. [Preparation decisions D01–D08](../../preparation.md#proposed-selections-d01d08) are concrete review proposals, not approved designs. Existing status remains in force.
+
+**Inputs:** New original design, no user-supplied source image; generated proposal linked above. D01/D02 are review proposals.
+
+**Copy-ready request:** One asymmetrical filled curved-seed birthmark, one small rounded notch on outer edge, no internal line. Exactly same shape side by side: rose-brown unlit, pale amber-white core/restrained gold halo active. Neutral animated skin patch, even light, V3 controlled planes. Proposed location: inner anatomical left wrist, about 18 mm adult length just proximal to crease; long axis forearm, narrow tip toward elbow, notch toward thumb. Infant comparison scales proportionally, never a different motif. No lettering, rune, tattoo border, costume emblem or tendrils. Geometry/color/placement require human selection.
+
+**Acceptance / next action:** After selection use one mask, perspective/skin adjusted without mirroring. Both women glow on success; none for missed/failed/C05 attempts or continuous emission/healing. Mara's hand wrap leaves wrist revealable. Liora's pose hides glow from Mara while audience sees it. Test actual insert size; record image/mask/placement selection.

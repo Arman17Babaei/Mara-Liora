@@ -1,5 +1,7 @@
 # The First Promise
 
+Archived material: [visual takes and prompt history](assets/archive/README.md) · [document archive](docs/archive/README.md).
+
 Three-minute painterly animated short about Mara, the founder of a happiness system, and Liora, the daughter who inherits its cost.
 
 **Status:** Narrative locked; production underway as a planned workflow (no footage status assumed).
@@ -13,6 +15,8 @@ Three-minute painterly animated short about Mara, the founder of a happiness sys
 - [Scene Breakdown V1.1 — review draft](docs/scene-breakdown.md)
 - [Production plan and assets](docs/production.md)
 - [Visual asset library and Nano Banana prompts](assets/README.md)
+- [Complete character, location and prop preparation](assets/preparation.md)
+- [Character, location and prop visual review board](assets/review-board.md)
 - [Visual Style V3 — stylized 3D animation, painted finish and vibrant color scripting](assets/style.md)
 - [Filmmaking Agent Skills and routing](.agents/skills/README.md)
 - [Production workspace and record hierarchy](production/README.md)

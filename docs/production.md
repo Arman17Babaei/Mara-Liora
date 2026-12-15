@@ -8,6 +8,8 @@ Use the [production workspace](../production/README.md) for record authority and
 
 ## Asset scope
 
+The [complete asset preparation packet](../assets/preparation.md) and prepared briefs within all 16 asset prompts define input roles, proposed missing designs, state variants, generation order and acceptance checks. Concrete proposals remain subject to human design selection; reference generation does not establish shot completion.
+
 Three reusable environment groups plus one flashback background. L01 includes a public ritual hall (L01A) and connected recovery chamber (L01B); no separate cafe, cemetery, office, cave, home or orphanage. Use the approved city panorama as an establishing asset.
 
 | ID | Asset | Required variants |

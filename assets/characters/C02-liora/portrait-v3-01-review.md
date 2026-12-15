@@ -4,7 +4,7 @@
 - Date: 2026-12-15.
 - Image: [portrait-v3-01-review.png](portrait-v3-01-review.png).
 - Tool: built-in image_gen; model and seed not exposed.
-- Design input: [V2 proposed portrait](portrait-v2-01-review.png), identity/hair/costume/framing only; rendering superseded.
+- Design input: [V2 proposed portrait](../../archive/characters/C02-liora/portrait-v2-01-review.png), identity/hair/costume/framing only; rendering superseded.
 - Direction: [Visual Style V3](../../style.md) and [C02 prompt](prompt.md). Three externally supplied style examples were unavailable as local files; this generation uses the written V3 direction.
 - Duration: still; no timeline assignment.
 - Review: stronger graphic eyes/lids and simplified facial planes, reduced coarse skin brushwork, warm coral/amber light with cyan rim and violet/teal separation. Original civilian costume, ponytail, warm expression and framing retained. Human review must establish whether animation stylization meets V3; this is not an approved rendering anchor.

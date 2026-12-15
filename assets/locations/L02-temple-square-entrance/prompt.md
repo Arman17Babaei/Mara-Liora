@@ -11,3 +11,19 @@ Prompt: Wide cinematic view of a genuinely flourishing premodern garden city pub
 Variants: empty master plate, crowd wide, eye-level recognition background, elevated view from L01; celebration, distress and aftermath using same geography. Acceptance: altar-platform viewpoint can see the square’s catastrophe and motionless casualty; recognition stays in the courtyard/entrance; opening and ending match; restoration does not remove damage or casualties. Reuse existing panorama for S01-B01.
 
 Reference record: record actual selected image paths, provenance and human review status in the [reference register](../../references.md). Do not treat proposed designs as approved.
+
+## Current review coverage — 16 December 2026
+
+[square-v3-02-review](square-v3-02-review.png)
+
+See the [visual review board](../../review-board.md) and adjacent take notes for input roles, exact prompts and QA. Generated proposals are not approvals or selected shot takes. C05/C06 full-body images supply design only; their animated proofs supply rendering proposals. Required final-shot states and geometry tests remain separate.
+
+## Prepared production brief — 16 December 2026
+
+Use the mandatory [V3 prefix](../../style.md) with the request below. [Preparation decisions D01–D08](../../preparation.md#proposed-selections-d01d08) are concrete review proposals, not approved designs. Existing status remains in force.
+
+**Inputs:** `../city-view.png` for geography; `../city-view-v3-01-review.png` for REVIEW rendering proposal; selected L01 when available.
+
+**Copy-ready request:** One empty eye-level 16:9 entrance-square master derived from attached city, preserving ring-crowned temple outline, ivory/gold material language, luminous canals, emerald/teal planting, analog trams where natural. Clear stairs into L01A and open gathering zone; proposed fixed low flower planter and stair balustrade. Under D08 one outward-facing facade clock above entrance. Radiant amber/coral evening, jewel water, dimensional V3 painted materials, sincere civic beauty. No dystopian recolor, new monument or modern traffic. New local arrangements are review proposals.
+
+**Acceptance / next action:** Derive recognition crop and elevated catastrophe/aftermath pair from same geography. Match entrance/clock with L01. Casualty/flowers stay at same landmark across renewal; no crowd-position reset. Reuse panorama for opening/ending.

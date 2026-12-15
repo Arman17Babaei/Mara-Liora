@@ -1,6 +1,6 @@
 # C06 — Civilian ensemble
 
-Status: TODO — required production design or shot variant not yet delivered.
+Status: REVIEW — generated reference coverage is linked below; human approval and any shot-specific states remain pending.
 
 Use the mandatory [shared V3 style prefix](../../style.md) before this prompt. Approved references lock identity/design; V3 governs rendering.
 
@@ -17,3 +17,19 @@ Reference record: record actual selected image paths, provenance and human revie
 Assign worker, official, parent and child to distinguishable figures in the single ensemble reference; use selected shot crops to retain their face, hair and costume anchors. No additional hero-character IDs or individual turnarounds. Select one existing adult extra as the S05 motionless casualty and establish that person in the preceding crowd framing. Preserve their clothing, position, nearby flowers and motionlessness across restoration. Do not create a new casualty design, imply resurrection or require a visible injury. Do not assume the casualty is the funeral’s deceased person; the funeral occurs earlier.
 
 The parent/child pair supplies the funeral interaction; the worker/official pair supplies the payment dispute. Additional citizens remain simple reusable silhouettes, with varied behavior rather than synchronized smiles. Crowd animation can be a few foreground reactions over a held plate.
+
+## Current review coverage — 16 December 2026
+
+[ensemble-v3-02-review](ensemble-v3-02-review.png) · [animation-v3-03-review](animation-v3-03-review.png)
+
+See the [visual review board](../../review-board.md) and adjacent take notes for input roles, exact prompts and QA. Generated proposals are not approvals or selected shot takes. C05/C06 full-body images supply design only; their animated proofs supply rendering proposals. Required final-shot states and geometry tests remain separate.
+
+## Prepared production brief — 16 December 2026
+
+Use the mandatory [V3 prefix](../../style.md) with the request below. [Preparation decisions D01–D08](../../preparation.md#proposed-selections-d01d08) are concrete review proposals, not approved designs. Existing status remains in force.
+
+**Inputs:** City panorama for world; V3 for rendering. No original ensemble source was supplied; generated body/rendering proposals are linked above.
+
+**Copy-ready request:** One separated full-body lineup of five residents, coherent relative scale: square-faced worker, copper curls, cobalt rolled sleeves, ochre apron; slender older official, long face, silver cropped hair, plum jacket; rounded-faced parent, dark coiled bun, coral wrap jacket, indigo skirt; child, dark curls, mustard tunic, teal trousers; tall narrow adult extra, dark bob, turquoise short coat over cream. Practical premodern clothes, varied natural attentive warmth. Neutral sculpting light, V3 geometry/painted finish, age-appropriate child proportions. No labels, duplicate faces, synchronized grins or modern objects. Review proposals.
+
+**Acceptance / next action:** Worker/official recur at counter, parent/child at funeral. Turquoise-coat adult appears alive before S05 casualty; preserve identity, outfit, final position and nearby flowers across renewal. Not the earlier funeral's deceased. Use crops/state edits, not individual sheets. No new asset IDs.

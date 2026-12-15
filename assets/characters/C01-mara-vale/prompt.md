@@ -30,3 +30,21 @@ Keep the Founder sheet’s facial landmarks, characteristic smile, small frame, 
 | Final | S07-B04–S08 | Copy Mara’s immediately pre-transfer S07-B03 physical state, including seated support, fatigue and injury | Brows and mouth soften into sincere happiness; no straightened healthy posture or renewed strength |
 
 Minimum reference work: review the existing base, then prioritize a late frame and a matching final-expression edit. S06 still progresses across evenings; the exact physical match applies to the S07-B03/B04 transfer, not every earlier deterioration shot. Other expressions can be selected shot crops rather than new model sheets. Check the late/final pair side by side at identical scale and light before accepting an emotion-only change.
+
+## Current review coverage — 16 December 2026
+
+[late-v3-01-review](late-v3-01-review.png) · [final-v3-01-review](final-v3-01-review.png)
+
+See the [visual review board](../../review-board.md) and adjacent take notes for input roles, exact prompts and QA. Generated proposals are not approvals or selected shot takes. C05/C06 full-body images supply design only; their animated proofs supply rendering proposals. Required final-shot states and geometry tests remain separate.
+
+## Prepared production brief — 16 December 2026
+
+Use the mandatory [V3 prefix](../../style.md) with the request below. [Preparation decisions D01–D08](../../preparation.md#proposed-selections-d01d08) are concrete review proposals, not approved designs. Existing status remains in force.
+
+**Inputs:** `sheet.png` locks identity/costume/handedness; `base-v3-01-review.png` is a REVIEW translation. Late/final review candidates are linked above; neither is approved.
+
+**Copy-ready request:** Derive one late-state Mara, 53–55, from the attached identity design, seated with support at L01A platform edge, three-quarter medium frame with face and both hands readable. Preserve small frame, face landmarks, brown braided bun, burgundy robe, asymmetric ivory stole, scarred/dressed left and healthy right hand. Selected age lines, drooped shoulders, loosened bun and rumpled garments show exhaustion; weak objection toward Liora. V3 sculpted animated facial shapes, controlled painted finish, amber key and cool city bounce. No de-aging, new jewelry, villain redesign or graphic wound detail. Review proposal.
+
+**Matching edit:** Change only brows, eyelids and mouth to sincere relieved happiness; preserve every physical feature, pose/support, costume, dressing, camera and light. No healing or restored strength.
+
+**Acceptance / next action:** Compare same-scale late/final pair for emotion-only change. Record actual versions and human approval scope; derive other acting in shots.

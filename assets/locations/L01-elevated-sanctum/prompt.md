@@ -19,3 +19,21 @@ Prompt: Adapt former small sanctum into a modest private recovery room directly 
 Use for S06-B02/B03 private mistreatment and failed substitute (no public audience; do not imply a second successful ritual site), S06-B04 doorway view during failure, S06-B05 care and S07-B01 assisted exit to landing. Successful offerings and final transfer remain at L01A altar. Liora can wait and care here; no separate residence needed.
 
 Acceptance: test congregation-to-altar visibility, recovery-door-to-congregation visibility and Mara-to-Liora wrist occlusion in one consistent layout; seat supports S07–08 without moving the altar; geography readable, public altar visible to crowd, landing connected to retreat, no duplicated temple in view, civilian Liora visually distinct. Generated concepts require these corrections before approval. Keep both rooms under L01 asset ID.
+
+## Current review coverage — 16 December 2026
+
+[hall-v3-02-review](hall-v3-02-review.png) · [recovery-v3-02-review](recovery-v3-02-review.png)
+
+See the [visual review board](../../review-board.md) and adjacent take notes for input roles, exact prompts and QA. Generated proposals are not approvals or selected shot takes. C05/C06 full-body images supply design only; their animated proofs supply rendering proposals. Required final-shot states and geometry tests remain separate.
+
+## Prepared production brief — 16 December 2026
+
+Use the mandatory [V3 prefix](../../style.md) with the request below. [Preparation decisions D01–D08](../../preparation.md#proposed-selections-d01d08) are concrete review proposals, not approved designs. Existing status remains in force.
+
+**Inputs:** Actual city panorama for architecture; C01/P01 sources for scale. Revised hall images are unavailable, not attachments. D08 and [layout proposal](../../preparation.md#temple-layout-proposal-and-test) remain unapproved geometry.
+
+**Copy-ready L01A request:** Empty 16:9 master from congregation end toward raised ivory-stone platform, single shallow-basin altar, clear aisle/floor. Service-side steps connect landing and closable L01B door; supported seat at same platform edge beside altar. Side opening overlooks adjacent square/canals, no duplicate temple. Gold open-ring vocabulary, white blossoms, burgundy accents; V3 dimensional animated materials, amber evening key and cool sky bounce from visible sources. No pond, second clock/altar, modern objects or sinister cult design.
+
+**Copy-ready L01B request:** Derive directly connected room from selected hall geometry. Daybed, chair, cabinet, practical wash basin/linens; oblique open-door view through landing reaches front-side congregation. Door closes for privacy without moving furniture. Matching stone/wood and evening window/door spill. No ritual altar or duplicate relic.
+
+**Acceptance / next action:** Empty masters first; stand-ins test all five layout sightlines, both Liora positions, door view and final route. Then derive crowds/angles. Text does not establish a visual pass.

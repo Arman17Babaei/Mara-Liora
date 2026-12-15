@@ -1,6 +1,6 @@
 # P05 — Altar / basin
 
-Status: TODO — required production design or shot variant not yet delivered.
+Status: REVIEW — generated reference coverage is linked below; human approval and any shot-specific states remain pending.
 
 Use the mandatory [shared V3 style prefix](../../style.md) before this prompt. Approved references lock geometry, design and palette; V3 governs rendering.
 
@@ -11,3 +11,19 @@ Beats S01, S03, S05–08. Reference L01. Prompt: Faithful close view of the publ
 Reference record: record actual selected image paths, provenance and human review status in the [reference register](../../references.md). Do not treat proposed designs as approved.
 
 Place on L01A platform facing congregation, with ivory stone, restrained gold open-ring emblem and shallow basin. Keep surface and position fixed across opening, refusal, restoration and transfer. Recovery chamber has only a practical wash basin, never a second ritual altar.
+
+## Current review coverage — 16 December 2026
+
+[hall-v3-02-review](../../locations/L01-elevated-sanctum/hall-v3-02-review.png)
+
+See the [visual review board](../../review-board.md) and adjacent take notes for input roles, exact prompts and QA. Generated proposals are not approvals or selected shot takes. C05/C06 full-body images supply design only; their animated proofs supply rendering proposals. Required final-shot states and geometry tests remain separate.
+
+## Prepared production brief — 16 December 2026
+
+Use the mandatory [V3 prefix](../../style.md) with the request below. [Preparation decisions D01–D08](../../preparation.md#proposed-selections-d01d08) are concrete review proposals, not approved designs. Existing status remains in force.
+
+**Inputs:** Selected L01A master; P01 source for scale. Crop/derive within L01, no independent hero design.
+
+**Copy-ready request:** Same public-platform ivory-stone rectangular altar, softened corners, restrained gold open-ring front accent, one shallow inset basin and dry resting area for single P01. Match selected master's exact scale, basin side, front/orientation and evening light, V3 controlled painted stone. No runes, extra basin, machinery, graphic injury or duplicate relic. Shape/accent details are D08 proposals until selected.
+
+**Acceptance / next action:** Compare with master, refusal, restoration and transfer. Single public altar for all successful offerings. L01B practical wash basin is visibly distinct; substitute produces no magical activity or second ritual station. Relic already rests here before final cloth handoff. Record master lineage.

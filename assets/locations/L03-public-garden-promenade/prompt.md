@@ -1,6 +1,6 @@
 # L03 — Public garden / promenade
 
-Status: TODO — required production design or shot variant not yet delivered.
+Status: REVIEW — generated reference coverage is linked below; human approval and any shot-specific states remain pending.
 
 Use the mandatory [shared V3 style prefix](../../style.md) before this prompt. Approved references lock geometry, design and palette; V3 governs rendering.
 
@@ -12,3 +12,21 @@ Variants: bench two-shot background for shared food, cloth apology and embrace; 
 Reference record: record actual selected image paths, provenance and human review status in the [reference register](../../references.md). Do not treat proposed designs as approved.
 
 Shot-integrated dressing only: use simple food and a shared wrapping or small serving surface on the existing bench in S03-B01; no cafe furniture. For S04-B02, include one clear visual cue of underpayment at the existing counter, such as a small countable payment and a gesture showing the discrepancy. Choose the simplest cue that reads in the allotted seven seconds; avoid dense written accounts, a new office set or a separate prop sheet. These dressing choices are proposals, not new narrative beats.
+
+## Current review coverage — 16 December 2026
+
+[garden-v3-02-review](garden-v3-02-review.png)
+
+See the [visual review board](../../review-board.md) and adjacent take notes for input roles, exact prompts and QA. Generated proposals are not approvals or selected shot takes. C05/C06 full-body images supply design only; their animated proofs supply rendering proposals. Required final-shot states and geometry tests remain separate.
+
+## Prepared production brief — 16 December 2026
+
+Use the mandatory [V3 prefix](../../style.md) with the request below. [Preparation decisions D01–D08](../../preparation.md#proposed-selections-d01d08) are concrete review proposals, not approved designs. Existing status remains in force.
+
+**Inputs:** City panorama material vocabulary; V3 colors; selected C06 and P04 for later dressing.
+
+**Copy-ready request:** Empty 16:9 garden master: foreground bench under flowering tree, walking path behind, quiet memorial nook to one side, modest open public service counter in adjacent colonnade, all one promenade. Luminous emerald foliage, golden/rose daylight, teal shadows, designed dimensional stone/wood and controlled paint. Quiet backgrounds behind face-height staging. No cafe, enclosed office, separate cemetery, new landmark or grim funeral grading. Arrangement is a review proposal.
+
+**Derived views:** Bench food/apology/comfort two-shot, path montage, P06/parent-child memorial crop, worker/official counter crop. Plain food wrapping is distinct from P04. Propose two offered payment tokens and worker indicating three owed with fingers; no dense text.
+
+**Acceptance / next action:** Four views share landmarks/light, hands and cloth fit framing. Payment cue must read within seven seconds. Funeral has affection/respect without grief. Generate dressing within shots.

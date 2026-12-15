@@ -32,6 +32,8 @@ The board's screen directions are provisional until this passes. If actual maste
 
 ## Selections still required
 
+The [asset preparation packet](../assets/preparation.md#proposed-selections-d01d08) now supplies concrete D01–D08 review proposals for these open selections, including anatomical sides, costume extensions and temple layout. They are not approved locks. Use one consistent proposal set for reference tests; record actual selected images and human scope in the reference register before final shot production. Existing open dependencies below remain in force.
+
 | Selection | Evidence to record | Affected work |
 |---|---|---|
 | C01 base age/identity and exact late/final pair | Selected image versions plus human review scope in reference register | Lead performances; transfer/ending |

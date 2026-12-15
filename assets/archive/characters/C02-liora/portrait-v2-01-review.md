@@ -1,10 +1,12 @@
 # C02 Liora — V2 proof portrait 01
 
-- Status: REVIEW; historical design input. V2 rendering is superseded by [V3 proof 01](portrait-v3-01-review.md); neither image is approved.
+Archived 16 December 2026: superseded/revised take, preserved for lineage; see [archive index](../../README.md). Original review status and exact prompt are retained.
+
+- Status: REVIEW; historical design input. V2 rendering is superseded by [V3 proof 01](../../../characters/C02-liora/portrait-v3-01-review.md); neither image is approved.
 - Date: 2026-12-15.
 - Image: [portrait-v2-01-review.png](portrait-v2-01-review.png).
 - Tool: built-in image_gen; model and seed not exposed.
-- Inputs: [C02 prompt](prompt.md), [shared visual style](../../style.md) (V2 at generation time; current direction is V3), [reference register](../../references.md), and [Mara design reference](../C01-mara-vale/sheet.png), used only for family resemblance.
+- Inputs: [C02 prompt](../../../characters/C02-liora/prompt.md), [shared visual style](../../../style.md) (V2 at generation time; current direction is V3), [reference register](../../../references.md), and [Mara design reference](../../../characters/C01-mara-vale/sheet.png), used only for family resemblance.
 - Current dependencies (corrected 15 December 2026): no original C02 identity/costume sheet or P03 wrist-mark reference exists. Hair and civilian garments are proposed original design choices, not established approvals; P03 is a new design to establish. Wrists are cropped out to avoid inventing mark geometry. The exact historical generation prompt below is preserved unchanged.
 - Duration: still image; no timeline assignment.
 - Visual review: adult face, restrained warm expression, civilian natural fabrics, directional dimensional lighting and visible painted texture. Exact identity match remains unverified; no reviewed C01 V2 rendering anchor was available.
