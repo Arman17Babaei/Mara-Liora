@@ -1,9 +1,17 @@
-# L01 — Elevated sanctum (B)
+# L01 — Public ritual hall and connected recovery chamber (B)
 
-Use the [shared style prefix](../../style.md) before this prompt. Existing approved images take precedence.
+Use [shared style](../../style.md). References: user-supplied temple exterior, city panorama, Mara and Mercy Thorn sheets; revised hall and recovery chamber concepts (REVIEW, not approved).
 
-Beats S01, S03, S05–08. References approved temple exterior/interior, P05, L02.
-Prompt: Wide 16:9 interior of the elevated temple sanctum overlooking the public square, matching the approved temple architecture. A dignified intimate ceremonial chamber with a single altar and basin, a clear city-facing opening and sufficient uncluttered floor space for two women to embrace. Weathered crafted stone, subtle botanical details consistent with the city, warm evening light through the opening, deep but readable shadows. Establish fixed altar, entrance and city-view positions. No additional rooms, throne, sinister dungeon, oversized magical machinery or unexplained religious symbols.
-Variants: master wide, altar-side medium background, city-facing view, close altar insert. Edit same master reference for late evening and deterioration sequences; preserve geometry. Acceptance: square visible from established opening, consistent screen direction, room for final embrace.
+## L01A — Public ritual hall
+Prompt: 16:9 cinematic painterly environment, inside the established ivory-stone temple with golden open-ring emblem, elegant arches, wood and restrained gold details, white blossoms and burgundy accents. Replace old central pond with an unobstructed congregation floor and a raised ceremonial platform with one stone altar and shallow basin. Citizens gather facing the altar and sincerely celebrate the successful nightly offering at 20:00. A side landing with short steps connects the platform to a discreet recovery-room door. A large city-facing opening overlooks the canals, terraces and square below; never show a duplicate temple outside its own window. Keep civilian clothing distinct from clergy. Produce an empty master plate first, then reuse it for crowds, evening lighting and close angles. No second altar, graphic injury, modern objects or sinister cult imagery.
 
-Reference images: place verified originals in this directory and record their provenance in the [reference register](../../references.md).
+Blocking: Mara at altar, attendant at service-side access, Liora initially among ordinary citizens near front off-axis from Mara's gaze; after reunion she occupies the side landing near the recovery door, never wearing priestess clothes. During Mara's offerings her glowing wrist is shielded from Mara by angle/body/railing, but visible to camera. During S07 she voluntarily crosses from landing to altar; Mara remains nearby and physically unchanged after transfer. Preserve final embrace near altar, with crowd out of focus or offscreen.
+
+Variants: master wide from congregation, altar-side medium, reverse toward crowd, wrist/altar inserts; recurring evening state. Public sees the offering as honorable, not spectacle of injury.
+
+## L01B — Connected recovery chamber
+Prompt: Adapt former small sanctum into a modest private recovery room directly beside L01A. Same pale stone, wooden vaulted ceiling, arched city-facing window, restrained gold details and white blossoms. A closable door leads to the hall's side landing; daybed, chair for Liora, small cabinet, wash basin and folded linens. Clear floor for intimate two-shots. No ritual altar, second relic, separate house or bedroom set. Warm daylight reference and matching evening variant; maintain doorway and furniture positions.
+
+Use for S06-B02/B03 private mistreatment and failed substitute (no public audience; do not imply a second successful ritual site), S06-B05 care. Successful offerings and final transfer remain at L01A altar. Liora can wait and care here; no separate residence needed.
+
+Acceptance: geography readable, public altar visible to crowd, landing connected to retreat, no duplicated temple in view, civilian Liora visually distinct. Generated concepts require these corrections before approval. Keep both rooms under L01 asset ID.

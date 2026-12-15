@@ -2,11 +2,11 @@
 
 ## Asset scope
 
-Three reusable environments plus one flashback background. No separate cafe, cemetery, office, great hall, cave, home or orphanage. Use the approved city panorama as an establishing asset.
+Three reusable environment groups plus one flashback background. L01 includes a public ritual hall (L01A) and connected recovery chamber (L01B); no separate cafe, cemetery, office, cave, home or orphanage. Use the approved city panorama as an establishing asset.
 
 | ID | Asset | Owner | Required variants |
 |---|---|---|---|
-| L01 | Elevated sanctum with altar and view over square | B | Wide, altar side, city-facing view, close inserts; reuse for all rituals and final embrace |
+| L01 | Public ritual hall and connected recovery chamber | B | L01A wide, altar side, crowd reverse, inserts; L01B one master and crops for care/private failed substitute |
 | L02 | Temple square / entrance | B | Crowd wide, eye-level, elevated POV; celebration, catastrophe, aftermath |
 | L03 | Public garden / promenade | B | Bench, walking route, memorial corner, adjacent service counter |
 | L04 | Doorstep memory | B | Single close background, no full design |
@@ -23,7 +23,7 @@ Three reusable environments plus one flashback background. No separate cafe, cem
 | P05 | Altar / basin | B | Part of L01 |
 | P06 | Flowers and coffin | B | Generate as scene assets |
 
-Reference estimates: A 3h, B 3h, using existing approvals and minimal new views. Images and source files not verified or uploaded; collect approved references first.
+Reference estimates: A 3h, B 3h, using existing approvals and minimal new views. Original sheets supplied in chat; revised interiors generated for review. See assets/references.md for status; binaries not yet committed. Reuse the recovery master and public crowd plates within existing budget.
 
 ## Team ownership and estimates
 

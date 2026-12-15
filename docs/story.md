@@ -17,13 +17,17 @@ Mara Vale, revered founder of a genuinely happy garden city, renews the Promise 
 - Mercy Thorn is the established flowering relic; embroidered infant cloth confirms recognition. Use existing approved design references. No explicit mythological explanation.
 - Dialogue optional and minimal: "Mother?", "I'm sorry.", "I know." All provisional. Let performance carry meaning. Avoid graphic injury details; use reactions, sound and aftermath.
 
+## Temple staging (15 December revision)
+
+The nightly offering is public: Mara stands at the raised altar in L01A, citizens witness it and celebrate successful renewal sincerely. Liora begins among citizens, then moves to the side landing after reunion; her wrist glow remains outside Mara's sight during Mara's offerings. L01B is a connected private recovery chamber for care and the failed substitute attempt, not a second ritual altar. Liora voluntarily steps from the landing to the public altar in S07. The final embrace remains near the altar; no physical healing or additional residence. This is staging only; narrative and durations unchanged.
+
 ## Timed visual beats
 
 | ID | Time | Action and essential audience information | Location |
 |---|---|---|---|
 | S01-B01 | 00:00–00:06 | Beautiful garden city, crowd gathers at temple. | L02 / panorama |
-| S01-B02 | 00:06–00:11 | Beloved Mara above the crowd; clock approaches eight. | L01/L02 |
-| S01-B03 | 00:11–00:18 | Ritual, pain, both marks glow; Mara cannot see Liora's. | L01/L02 |
+| S01-B02 | 00:06–00:11 | Beloved Mara on public platform above congregation; clock approaches eight. | L01/L02 |
+| S01-B03 | 00:11–00:18 | Public ritual, pain, both marks glow; Mara cannot see Liora's; citizens celebrate. | L01/L02 |
 | S02-B01 | 00:18–00:23 | Mara notices Liora's matching birthmark. | L02 |
 | S02-B02 | 00:23–00:29 | Compare marks; childhood cloth confirms identity. | L02 |
 | S02-B03 | 00:29–00:35 | Memory of young Mara abandoning infant; present reunion. | L04/L02 |
@@ -39,13 +43,13 @@ Mara Vale, revered founder of a genuinely happy garden city, renews the Promise 
 | S05-B03 | 01:36–01:42 | Grief and violence in same square; Mara sees consequences. | L02/L01 |
 | S05-B04 | 01:42–01:47 | Mara restores Promise; casualty remains. | L01/L02 |
 | S06-B01 | 01:47–01:55 | Repeated offerings, escalating dread and deterioration. | L01 |
-| S06-B02 | 01:55–02:01 | Mara mistreats attendant; he protects himself without resentment. | L01 |
-| S06-B03 | 02:01–02:11 | Mara unwilling to risk Liora; injures attendant in failed substitute ritual; Liora helps. | L01 |
+| S06-B02 | 01:55–02:01 | Mara mistreats attendant privately; he protects himself without resentment. | L01B |
+| S06-B03 | 02:01–02:11 | Mara unwilling to risk Liora; injures attendant in failed substitute ritual; Liora helps in recovery chamber. | L01B |
 | S06-B04 | 02:11–02:16 | Clock at eight; Mara must perform her own offering. | L01 |
-| S06-B05 | 02:16–02:22 | More time passes; Liora cares for Mara, now unable to continue. | L01 |
+| S06-B05 | 02:16–02:22 | More time passes; Liora cares for Mara, now unable to continue in recovery chamber. | L01B |
 | S07-B01 | 02:22–02:28 | Eight strikes; crowd begins to unravel. | L01/L02 |
 | S07-B02 | 02:28–02:33 | Liora considers her mark, chooses uncertain offering; Mara weakly objects. | L01 |
-| S07-B03 | 02:33–02:39 | Liora makes offering; both marks glow. | L01 |
+| S07-B03 | 02:33–02:39 | Liora crosses to public altar and makes offering; both marks glow. | L01A |
 | S07-B04 | 02:39–02:43 | Crowd calms; Mara smiles despite unchanged physical condition; Liora weeps. | L01/L02 |
 | S08-B01 | 02:43–02:48 | Liora returns cloth to Mara, experiencing their history anew. | L01 |
 | S08-B02 | 02:48–02:56 | Mirrored embrace; Mara cannot share Liora's emotional pain. | L01 |

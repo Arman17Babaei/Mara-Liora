@@ -8,3 +8,5 @@ Variants: sincere warm affection; attentive concern without emotional suffering;
 Acceptance: same identity and mark throughout; her earlier concern is genuine, not robotic; final grief is readable without changing face or costume.
 
 Reference images: place verified originals in this directory and record their provenance in the [reference register](../../references.md).
+
+Temple blocking: S01 front-side congregation, wrist glow visible to camera but not Mara; S02 recognition at entrance; after reunion side landing near recovery-room door, then caregiver in L01B (S06). S07 crosses to public altar voluntarily. No separate home or priestess costume; the burgundy-clad figure in the hall concept is a blocking placeholder only, not an approved Liora design. Final embrace at altar; no costume change across transfer.
