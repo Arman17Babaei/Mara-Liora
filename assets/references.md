@@ -1,10 +1,12 @@
 # Visual reference register — temple revision
 
+**Style revision V2:** the supplied Founder sheet remains an active identity, costume and handedness reference, but its flat illustration rendering and parchment presentation are superseded for future generations. All legacy sheets retain design authority only; use [Visual Style V2](style.md) for rendering. No V2 proof portrait or shot has been generated or approved by this repository update. Review C01/C02 and one L01A frame before adopting a new rendering anchor.
+
 User supplied seven original images on 15 December 2026. Two revised temple concepts were generated afterward. Original and generated image binaries have not yet been committed; the following register describes their provenance and intended placement, not actual repository files.
 
 | Asset | Reference | Status |
 |---|---|---|
-| C01 | Founder multi-view model sheet, burgundy layered robe, ivory stole, braided bun, scarred left hand | User-supplied active reference |
+| C01 | Founder multi-view model sheet, burgundy layered robe, ivory stole, braided bun, scarred left hand | User-supplied active design reference; rendering superseded by V2 |
 | C01 | Single-figure burgundy buttoned coat and ivory stole | User-supplied costume variant; do not mix within a shot |
 | P01 | Mercy Thorn sheet, obsidian thorn, ivory branch, white flowers, right-hip mounting | User-supplied active reference |
 | L02 | Garden city panorama with canals, trams and ring-crowned temple | User-supplied active reference |
