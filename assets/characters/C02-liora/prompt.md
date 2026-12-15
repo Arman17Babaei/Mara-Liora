@@ -1,8 +1,8 @@
 # C02 — Liora (A)
 
-Use the mandatory [shared V3 style prefix](../../style.md) before this prompt. Approved references lock identity/design; V3 governs rendering.**Animation-style override:** This must look like a character from a high-end animated production, not a realistic painted portrait. Use designed geometry, graphic expression, controlled hand-painted finish and scene-specific vibrant color.
+Use the mandatory [shared V3 style prefix](../../style.md) before this prompt. Approved references lock identity/design; V3 governs rendering.
 
-
+**Animation-style override:** This must look like a character from a high-end animated production, not a realistic painted portrait. Use designed geometry, graphic expression, controlled hand-painted finish and scene-specific vibrant color.
 
 Beats: S01–03, S06–08. References: existing Liora sheet, C01 for family resemblance, P03 and P04.
 Prompt: Character reference of Liora, approximately 30, ordinary civilian woman of the garden city, recognizable subtle family resemblance to Mara but distinct face and silhouette. Match attached approved hair, face and civilian costume; practical layered natural fabrics, approachable warmth and intelligence. Full-body front and three-quarter view, close portrait, relaxed hands, neutral background. Her wrist bears exactly the shared mark from P03. No ceremonial priestess outfit, halo or vacant artificial smile.
