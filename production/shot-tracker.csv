@@ -1,30 +1,30 @@
 beat_id,start_sec,end_sec,budget_sec,owner,locations,description,method,status,actual_sec,media_path_or_link,reference_version,blocker
 S01-B01,0,6,6,B,L02,"City panorama and gathering",still/parallax,TODO,,,,
-S01-B02,6,11,5,A+B,L01/L02,"Mara on public platform above congregation; clock",mixed,TODO,,,,
-S01-B03,11,18,7,A+B,L01/L02,"Public offering; matching glow; congregation celebrates",motion + insert,TODO,,,,
-S02-B01,18,23,5,A,L02,"Notice birthmark",motion,TODO,,,,
-S02-B02,23,29,6,A,L02,"Matching mark and cloth",motion + insert,TODO,,,,
-S02-B03,29,35,6,A,L04/L02,"Abandonment memory and embrace",mixed,TODO,,,,
-S03-B01,35,43,8,A,L03,"Warm relationship montage",mixed,TODO,,,,
-S03-B02,43,50,7,A,L01,"Repeated rituals",match cuts,TODO,,,,
-S03-B03,50,57,7,A,L03,"Apology",motion,TODO,,,,
-S03-B04,57,63,6,A,L03,"Unanswered pain",motion,TODO,,,,
+S01-B02,6,11,5,A+B,L01/L02,"Mara on public platform above congregation; clock",mixed,TODO,,,,Review C01 age read 53-55 against C02; L01A master/clock geography pending
+S01-B03,11,18,7,A+B,L01/L02,"Public offering; matching glow; congregation celebrates",motion + insert,TODO,,,,P03 mark design/placement to establish; C02 proposed identity needs review; L01A sightlines need review
+S02-B01,18,23,5,A,L02,"Notice birthmark",motion,TODO,,,,C02 proposed identity needs review; P03 mark design/placement to establish
+S02-B02,23,29,6,A,L02,"Matching mark and cloth",motion + insert,TODO,,,,C02 proposed identity needs review; P03 mark and P04 cloth designs to establish
+S02-B03,29,35,6,A,L04/L02,"Abandonment memory and embrace",mixed,TODO,,,,P03/P04 designs to establish; derive C03/C04 together in L04 abandonment frame
+S03-B01,35,43,8,A,L03,"Warm relationship montage",mixed,TODO,,,,C02 full-body civilian proposal needs review; shared food stays L03 shot dressing
+S03-B02,43,50,7,A,L01,"Repeated rituals",match cuts,TODO,,,,P03 design/placement to establish; L01A must conceal Liora glow from Mara
+S03-B03,50,57,7,A,L03,"Apology",motion,TODO,,,,P04 cloth design to establish; C02 identity needs review
+S03-B04,57,63,6,A,L03,"Unanswered pain",motion,TODO,,,,P04 cloth design to establish; preserve preceding encounter state
 S04-B01,63,70,7,B,L03,"Funeral without grief",still/motion,TODO,,,,
-S04-B02,70,77,7,B,L03,"Worker challenges injustice",motion,TODO,,,,
+S04-B02,70,77,7,B,L03,"Worker challenges injustice",motion,TODO,,,,C06 worker/official identities and simple L03 payment-dispute cue need review
 S04-B03,77,82,5,A+B,L03/L02,"Mara reinterprets city",mixed,TODO,,,,
 S05-B01,82,89,7,A,L01,"Deliberate refusal",motion,TODO,,,,
 S05-B02,89,96,7,A+B,L01/L02,"Eight strikes; distress returns",mixed,TODO,,,,
-S05-B03,96,102,6,B,L02,"Catastrophe",motion,TODO,,,,
-S05-B04,102,107,5,A+B,L01/L02,"Restoration; irreversible harm",mixed,TODO,,,,
-S06-B01,107,115,8,A,L01,"Escalating repeated offerings",match cuts,TODO,,,,
+S05-B03,96,102,6,B,L02,"Catastrophe",motion,TODO,,,,Select established C06 adult extra as casualty; preserve identity/position into B04
+S05-B04,102,107,5,A+B,L01/L02,"Restoration; irreversible harm",mixed,TODO,,,,P03 design/placement to establish; preserve casualty and scattered flowers
+S06-B01,107,115,8,A,L01,"Escalating repeated offerings",match cuts,TODO,,,,P03 design/placement to establish; preserve progressive C01 states
 S06-B02,115,121,6,A,L01B,"Private cruelty toward attendant",motion,TODO,,,,
-S06-B03,121,131,10,A,L01B,"Private failed substitute; Liora helps",mixed,TODO,,,,
-S06-B04,131,136,5,A+B,L01,"Eight chimes; crowd violence confirms failure; Mara renews late",reused insert + crowd reaction,TODO,,,,
+S06-B03,121,131,10,A,L01B,"Private failed substitute; Liora helps",mixed,TODO,,,,L01B private staging needs review; select C05 injured hand and preserve through B04
+S06-B04,131,136,5,A+B,L01,"Eight chimes; crowd violence confirms failure; Mara renews late",reused insert + crowd reaction,TODO,,,,L01B doorway-to-congregation view needs review; P03 design/placement to establish
 S06-B05,136,142,6,A,L01B,"Care and incapacity in recovery chamber",mixed,TODO,,,,
-S07-B01,142,148,6,A+B,L01/L02,"Deadline and returning panic",mixed,TODO,,,,
-S07-B02,148,153,5,A,L01,"Liora chooses",motion,TODO,,,,
-S07-B03,153,159,6,A,L01A,"New public offering; both marks glow",mixed,TODO,,,,
-S07-B04,159,163,4,A+B,L01/L02,"Emotional exchange",mixed,TODO,,,,
-S08-B01,163,168,5,A,L01,"Childhood cloth",motion,TODO,,,,
-S08-B02,168,176,8,A,L01,"Mirrored embrace",motion,TODO,,,,
+S07-B01,142,148,6,A+B,L01/L02,"Deadline and returning panic",mixed,TODO,,,,L01B exit and L01A platform-edge seat need review
+S07-B02,148,153,5,A,L01,"Liora chooses",motion,TODO,,,,P03 design/placement to establish; C02 identity needs review
+S07-B03,153,159,6,A,L01A,"New public offering; both marks glow",mixed,TODO,,,,P03 design/placement and Liora offering-hand continuity to establish
+S07-B04,159,163,4,A+B,L01/L02,"Emotional exchange",mixed,TODO,,,,C01 late/final physical match and C02 emotional/injury states need review
+S08-B01,163,168,5,A,L01,"Childhood cloth",motion,TODO,,,,P04 cloth design to establish; preserve S07 injuries and costume
+S08-B02,168,176,8,A,L01,"Mirrored embrace",motion,TODO,,,,P04 cloth design to establish; preserve physical states and mirrored embrace
 S08-B03,176,180,4,A+B,L01/L02,"Paradise continues; fade",still/parallax,TODO,,,,

@@ -9,7 +9,7 @@
 - Direction: [Visual Style V3](../../style.md) and [C02 prompt](prompt.md). Three externally supplied style examples were unavailable as local files; this generation uses the written V3 direction.
 - Duration: still; no timeline assignment.
 - Review: stronger graphic eyes/lids and simplified facial planes, reduced coarse skin brushwork, warm coral/amber light with cyan rim and violet/teal separation. Original civilian costume, ponytail, warm expression and framing retained. Human review must establish whether animation stylization meets V3; this is not an approved rendering anchor.
-- Dependencies: original C02 sheet and exact P03 mark remain unavailable. Wrists remain outside frame. Proposed identity remains pending approval.
+- Current dependencies (corrected 15 December 2026): no original C02 sheet or P03 mark reference exists. This portrait is the proposed original identity, pending approval. P03 is a new design to establish; wrists remain outside frame. The exact generation prompt below is retained unchanged as provenance.
 - Next action: Person A reviews identity, adult age, animation geometry, controlled texture and color before expression variants.
 
 ## Exact generation prompt

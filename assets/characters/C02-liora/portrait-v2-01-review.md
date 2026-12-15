@@ -6,7 +6,7 @@
 - Image: [portrait-v2-01-review.png](portrait-v2-01-review.png).
 - Tool: built-in image_gen; model and seed not exposed.
 - Inputs: [C02 prompt](prompt.md), [shared visual style](../../style.md) (V2 at generation time; current direction is V3), [reference register](../../references.md), and [Mara design reference](../C01-mara-vale/sheet.png), used only for family resemblance.
-- Missing dependencies: verified original C02 identity/costume reference and P03 wrist-mark reference. Hair and civilian garments are proposed design choices, not established approvals. Wrists are cropped out to avoid inventing mark geometry.
+- Current dependencies (corrected 15 December 2026): no original C02 identity/costume sheet or P03 wrist-mark reference exists. Hair and civilian garments are proposed original design choices, not established approvals; P03 is a new design to establish. Wrists are cropped out to avoid inventing mark geometry. The exact historical generation prompt below is preserved unchanged.
 - Duration: still image; no timeline assignment.
 - Visual review: adult face, restrained warm expression, civilian natural fabrics, directional dimensional lighting and visible painted texture. Exact identity match remains unverified; no reviewed C01 V2 rendering anchor was available.
 - Next action: review the V3 proof before expression variants or shot use. Retain this file for generation provenance; wrist continuity still needs P03.

@@ -10,20 +10,22 @@ Three reusable environment groups plus one flashback background. L01 includes a 
 | L02 | Temple square / entrance | B | Crowd wide, eye-level, elevated POV; celebration, catastrophe, aftermath |
 | L03 | Public garden / promenade | B | Bench, walking route, memorial corner, adjacent service counter |
 | L04 | Doorstep memory | B | Single close background, no full design |
-| C01 | Mara | A | Age update, composed, frustrated, aggressive, deteriorated; final smile on same deteriorated face |
-| C02 | Liora | A | Warm, attentive, concerned, devastated; shared wrist mark |
+| C01 | Mara | A | Age read 53–55; reuse base; prioritize late/final pair with identical physical state; derive other acting in shots |
+| C02 | Liora | A | Review portrait; one full-body civilian proposal; protected/interruption/choice/final states; final injury persists through embrace |
 | C03 | Young Mara | A | Derived from C01, single flashback |
 | C04 | Infant Liora | A | Wrapped in cloth, mark visible; generate in shot |
 | C05 | Temple attendant | B | Recognizable civilian/ceremonial design; reuse for injury sequence |
-| C06 | Civilian ensemble | B | Worker, official, parent, child and a few extras; reuse across scenes |
+| C06 | Civilian ensemble | B | One worker/official/parent/child ensemble and extras; reuse one adult extra as S05 casualty with persistent aftermath |
 | P01 | Mercy Thorn | A | Existing approved design; no redesign |
 | P02 | Clock | B | 20:00, approaching 20:00; reusable chime/insert |
-| P03 | Wrist mark | A | Identical shape on both women; composited glow |
-| P04 | Embroidered infant cloth | A | Same in memory, recognition, apology and ending |
+| P03 | Wrist mark | A | New design to establish; select shape and anatomical placement; identical on Mara, adult/infant Liora; composited glow |
+| P04 | Embroidered infant cloth | A | New design to establish; select motif/colors; same wrapping cloth in memory, recognition, apology and ending |
 | P05 | Altar / basin | B | Part of L01 |
 | P06 | Flowers and coffin | B | Generate as scene assets |
 
-Reference estimates: A 3h, B 3h, using existing approvals and minimal new views. Selected original sheets and V3 review stills are stored in the asset library; revised interior concepts remain unavailable as repository files. See [the reference register](../assets/references.md) for file links, review status and missing dependencies. Reuse the recovery master and public crowd plates within existing budget.
+Reference estimates: A 3h, B 3h, using existing approvals and minimal new views. Selected original sheets and V3 review stills are stored in the asset library; revised interior concepts remain unavailable as repository files. See [the reference register](../assets/references.md) for file links, review status and missing dependencies. No original Liora, mark or cloth sheets exist: review the proposed C02 portrait and establish P03/P04, rather than waiting for originals. Reuse the recovery master and public crowd plates within existing budget.
+
+Use the [minimum reference set](../assets/README.md#minimum-production-reference-set) to avoid unnecessary sheets: C03/C04 share one flashback, P05 belongs to L01, P06 and small food/payment dressing are shot-integrated. No additional asset IDs or reference hours are allocated.
 
 ## Team ownership and estimates
 
