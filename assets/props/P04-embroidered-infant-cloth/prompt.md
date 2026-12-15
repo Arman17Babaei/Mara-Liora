@@ -1,6 +1,6 @@
 # P04 — Embroidered infant cloth (A)
 
-Use the mandatory [shared V2 style prefix](../../style.md) before this prompt. Approved references lock geometry, design and palette; V2 governs rendering.
+Use the mandatory [shared V3 style prefix](../../style.md) before this prompt. Approved references lock geometry, design and palette; V3 governs rendering.
 
 Beats S02-B02–03, S03-B03, S08-B01–02. References existing cloth design if available. Prompt: Small soft infant wrapping cloth, aged natural woven fabric, one distinctive readable embroidered motif, restrained period-appropriate stitching. Match existing motif and colors if supplied. Show laid-flat detail and folded appearance, neutral background, soft light. No letters, new symbols or ornate competing motifs. Acceptance: same embroidery and folds/material identity across memory and present; present cloth may show age but motif unchanged. If no approved design exists, choose one simple motif and get approval before generating recognition shots.
 
