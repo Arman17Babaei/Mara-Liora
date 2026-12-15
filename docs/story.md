@@ -1,6 +1,6 @@
 # Story baseline
 
-Operational adaptation of approved Treatment V1.3 and Scene Breakdown V1.0. Narrative locked; shot design and provisional timings may be revised for readability. No new lore or locations without production justification.
+Operational adaptation of approved [Treatment V1.3](treatment.md) and [Scene Breakdown V1.0](scene-breakdown.md). The linked documents preserve the full original drafts; the 15 December temple staging revision below takes precedence over their earlier sanctum staging. Narrative locked; shot design and provisional timings may be revised for readability. No new lore or locations without production justification.
 
 ## Premise
 
