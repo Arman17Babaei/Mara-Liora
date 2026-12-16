@@ -1,5 +1,11 @@
 # Story baseline
 
+## Later visual continuity decisions — 16 December 2026
+
+The temple retains its round two-story building: public ritual hall and directly connected recovery chamber upstairs, ground floor circulation only. Matching marks are on the palm-facing underside of anatomical RIGHT wrist below crease for Mara, adult Liora and infant Liora; never side/top. This does not move Mara's injured left hand or change who performs offerings.
+
+Abandonment memory: closed door, infant safely on back on sheltered threshold with fully supported wrapped body; naturally resting hand may hide mark. Young Mara's quieter, less saturated colors signal the sadder past; her shoulders/torso turn with her head to see infant. These are visual staging/color decisions, not new lore, voluntary handover or timing changes.
+
 Operational adaptation of approved [Treatment V1.3](archive/treatment-v1.3.md) and [Scene Breakdown V1.0](archive/scene-breakdown-v1.0.md). The linked archives preserve the full original drafts; the working [treatment](treatment.md) and [scene breakdown](scene-breakdown.md) contain editorial revisions for review, not new narrative approvals; the 15 December temple staging revision below takes precedence over their earlier sanctum staging. Narrative locked; shot design and provisional timings may be revised for readability. No new lore or locations without production justification.
 
 ## Premise

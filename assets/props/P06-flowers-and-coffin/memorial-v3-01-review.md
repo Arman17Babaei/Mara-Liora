@@ -1,5 +1,7 @@
 # P06 — memorial-v3-01-review
 
+**Current status: APPROVED for existing visual reference/design/rendering only.** Human evidence: project user, 16 December 2026 conversation, “the rest are fine.” This does not approve shot footage or every unstated implementation detail. Latest continuity overrides: round two-story temple; matching marks centered on palm-facing underside of anatomical RIGHT wrist. Creation status and exact prompt below are historical. See [current selections](../../references.md).
+
 - Status: REVIEW; human approval/evidence: not_provided.
 - Date: 2026-12-16 (client date). Image: [memorial-v3-01-review.png](memorial-v3-01-review.png).
 - Provider/tool: built-in image_gen; model/version, seed and request/job ID: not_provided.

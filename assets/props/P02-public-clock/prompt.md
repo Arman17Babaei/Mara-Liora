@@ -1,6 +1,8 @@
 # P02 — Public clock
 
-Status: REVIEW — generated reference coverage is linked below; human approval and any shot-specific states remain pending.
+**Current continuity control — 16 December:** Matching marks are centered just below the crease on the palm-facing UNDERSIDE of anatomical RIGHT wrist, never side/top; this does not change Mara's LEFT injury/offering hand. Use natural poses, no forced emblem display.  The [reference register](../../references.md) supplies actual selected versions and human scope. Prepared briefs below predate these selections; apply this control first.
+
+Status: APPROVED — existing visual reference scope only; new derivatives and shot takes require review.
 
 Use the mandatory [shared V3 style prefix](../../style.md) before this prompt. Approved references lock geometry, design and palette; V3 governs rendering.
 
@@ -14,11 +16,11 @@ Reference record: record actual selected image paths, provenance and human revie
 
 [clock-v3-02-review](clock-v3-02-review.png)
 
-See the [visual review board](../../review-board.md) and adjacent take notes for input roles, exact prompts and QA. Generated proposals are not approvals or selected shot takes. C05/C06 full-body images supply design only; their animated proofs supply rendering proposals. Required final-shot states and geometry tests remain separate.
+See the [visual review board](../../review-board.md) and adjacent take notes for input roles, exact prompts and QA. New derivatives remain REVIEW; accepted existing references are recorded in the register. No selected shot takes are implied. C05/C06 full-body images supply costume/body information only; their animated proofs are user-accepted design/rendering anchors. Required final-shot states and geometry tests remain separate.
 
 ## Prepared production brief — 16 December 2026
 
-Use the mandatory [V3 prefix](../../style.md) with the request below. [Preparation decisions D01–D08](../../preparation.md#proposed-selections-d01d08) are concrete review proposals, not approved designs. Existing status remains in force.
+Use the mandatory [V3 prefix](../../style.md) with the request below. [Preparation decisions D01–D08](../../preparation.md#proposed-selections-d01d08) contain the original working proposals. Use current selections in the reference register; the explicit RIGHT-wrist underside and round two-story temple instructions override earlier proposals.
 
 **Inputs:** Selected L01/L02 facade geometry, not an existing approved clock plate. D08 proposes outward face above entrance.
 

@@ -1,5 +1,7 @@
 # C02final — final-v3-01-review
 
+**Current status: APPROVED for existing visual reference/design/rendering only.** Human evidence: project user, 16 December 2026 conversation, “liora's current pictures look good.” This does not approve shot footage or every unstated implementation detail. Latest continuity overrides: round two-story temple; matching marks centered on palm-facing underside of anatomical RIGHT wrist. Creation status and exact prompt below are historical. See [current selections](../../references.md).
+
 - Status: REVIEW. Human approval/evidence: not_provided; no design/shot approval inferred.
 - Creation date: 2026-12-16 (client date).
 - Image: [final-v3-01-review.png](final-v3-01-review.png).

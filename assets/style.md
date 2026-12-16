@@ -1,5 +1,14 @@
 # The First Promise — shared visual style V3
-Status: mandatory visual direction for new generations; V3 visual proof pending human review. Supersedes V2.
+
+## Current anchor selections and infant/memory correction — 16 December 2026
+
+User selected C01 base-v3-01 as development direction; C02 current pictures and C05/C06 animation-v3-03 as good, with other unflagged references accepted in the register. New derivatives remain REVIEW. Do not keep treating all existing V3 anchors as unreviewed.
+
+Infant-specific correction: softer, flatter painted animation; no realistic/reborn doll, wax/plastic material, red cheek panels or harsh face segmentation. This local refinement does not replace V3 for the rest of the film. Keep natural newborn pose rather than deliberately presenting wrist. Matching marks are on underside of anatomical RIGHT wrist, never side/top; conceal naturally where framing allows.
+
+Memory color exception explicitly requested by user: young Mara loses some vibrant saturation in the sadder past. Use subdued clay-rose/brown/chestnut, dim gentle warm reflection and smoky blue-violet shadows; preserve face readability and animation design. Do not apply this lower saturation to the genuinely beautiful present-day city. Closed-door memory uses supported full swaddle and anatomically plausible shoulder-led turn.
+
+Status: mandatory visual direction for new generations; selected project anchors recorded in the reference register; new revisions pending review. Supersedes V2.
 
 ## Direction
 Original cinematic stylized 3D animation with a controlled hand-painted finish, graphic character design, and bold scene-specific color scripting. The First Promise has its own mature, dignified personality: sincere civic beauty, intimate human performances, composed ceremonial forms and restrained tragedy. The result must read as a finished animated production frame, not a realistic digital portrait, oil-painted photograph, generic fantasy illustration or flat cartoon. Earlier external comparisons are historical technique references, not an invitation to reproduce another series' world or personality.

@@ -1,5 +1,7 @@
 # P01 — V3 proof 01
 
+**Current status: APPROVED for existing visual reference/design/rendering only.** Human evidence: project user, 16 December 2026 conversation, “the rest are fine.” This does not approve shot footage or every unstated implementation detail. Latest continuity overrides: round two-story temple; matching marks centered on palm-facing underside of anatomical RIGHT wrist. Creation status and exact prompt below are historical. See [current selections](../../references.md).
+
 - Status: REVIEW; human approval pending.
 - Date: 2026-12-15.
 - Image: [relic-v3-01-review.png](relic-v3-01-review.png).

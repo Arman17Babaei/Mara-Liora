@@ -1,27 +1,15 @@
 # L04 — Doorstep memory
 
-Status: REVIEW — generated reference coverage is linked below; human approval and any shot-specific states remain pending.
+Status: REVIEW — [closed-door memory v08](abandonment-v3-08-review.png); shared C03/C04/L04 coverage, pending human acceptance.
 
-Use the mandatory [shared V3 style prefix](../../style.md) before this prompt. Approved references lock geometry, design and palette; V3 governs rendering.
+Use the current [reference register](../../references.md) and [V3 direction](../../style.md). Latest user decisions override older generation prompts; historical exact prompts remain in adjacent take notes. New images remain REVIEW until human acceptance. Still reference does not complete footage.
 
-**Environment style override:** Match V3 animated geometry and painted material treatment, with graphic doorway shapes, deliberate shadow shapes and selective colored memory light. Intimate and quiet need not mean brown or desaturated. Keep the doorstep simple, consistent with C03/C04, and avoid photoreal texture.
+Beat / shot: S02-B03 / S02-B03-SH01, 3 seconds. Dramatic purpose: show mother leaving infant behind, no lore or building reveal. Cast C03/C04; use one close background, not a new residence/orphanage set.
 
-Beat S02-B03. References city material palette and C03/C04. Prompt: Tight cinematic background of a modest sheltered premodern doorway and threshold, weathered natural materials, quiet subdued light, intimate shallow depth of field, a sheltered flat threshold large enough for a safely wrapped infant, with space beside it for young Mara withdrawing her hands and turning to leave. Frame the cloth motif and marked wrist clearly with C03/C04; abandonment must read without a separate building reveal. No identifiable orphanage, full house design, signage or additional people. Acceptance: one background only, compatible with flashback composite.
+## Copy-ready request
 
-Reference record: record actual selected image paths, provenance and human review status in the [reference register](../../references.md). Do not treat proposed designs as approved.
+Tight 16:9 modest sheltered premodern stone threshold outside a CLOSED dark-brown wooden door. No open corridor or interior reveal. Broad flat top surface and front edge readable. Full newborn in SAME ivory embroidered cloth lies safely on back, head/neck supported by its folded edge, body/feet coherently raised above stone with clear contour and contact shadow; no head emerging from flat blanket or melting into ground. Natural tiny hand rests near chest, no display gesture. Exact green hem and three ochre leaves remain recognition anchor. Mark, if visible naturally, belongs to palm-facing underside of anatomical RIGHT wrist below crease, never side/top; concealment is acceptable.
 
-## Current review coverage — 16 December 2026
+Young Mara at left is 23–25 with established identity, dusty clay-rose dress/brown shawl, hands withdrawn and concealed, hips directed to leave. Her left shoulder/ribcage turns back toward baby so moderate neck turn and down-right gaze reach infant face. No fixed back with broken neck. Quieter, less saturated chestnut/rose/brown, dim warm reflection and smoky blue-violet shadow show sadder past, not present-day paradise grading. Designed softly painted animation, no realistic portrait/doll gloss, red cheek patches, coarse impasto, extra people/signage/props or full house reveal.
 
-[abandonment-v3-01-review](abandonment-v3-01-review.png)
-
-See the [visual review board](../../review-board.md) and adjacent take notes for input roles, exact prompts and QA. Generated proposals are not approvals or selected shot takes. C05/C06 full-body images supply design only; their animated proofs supply rendering proposals. Required final-shot states and geometry tests remain separate.
-
-## Prepared production brief — 16 December 2026
-
-Use the mandatory [V3 prefix](../../style.md) with the request below. [Preparation decisions D01–D08](../../preparation.md#proposed-selections-d01d08) are concrete review proposals, not approved designs. Existing status remains in force.
-
-**Inputs:** Shared C03/C04 brief; city stone/wood vocabulary; selected P03/P04. No full building required.
-
-**Copy-ready request:** Tight 16:9 sheltered doorway/flat threshold, V3 animated stone/wood planes and selective painted edges. Infant safely supported in exact selected cloth, face and marked wrist near motif. Young Mara at side withdraws hands and turns away; enough threshold visible for safe support and abandonment. Soft rose side light/cool doorway shadow, quiet depth behind faces. No house reveal, orphanage sign, extra people/blanket, rescue staging or photographic texture.
-
-**Acceptance / next action:** Generate only shared C03/C04/L04 frame and crops. At S02-B03-SH01's three seconds, departure and same mark/motif must read. Keep unknown young-Mara hand history obscured. No independent environment sheet.
+Acceptance: CLOSED door, exterior sheltered support, coherent body/contact, believable shoulder/neck/eyeline, muted young-Mara color, infant stays behind. One shared frame plus crops, no separate location sheet. Check three-second abandonment comprehension; if wrist can't read naturally, retain relaxed pose and readable cloth rather than force emblem display.

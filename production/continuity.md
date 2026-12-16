@@ -1,5 +1,15 @@
 # Cross-shot continuity
 
+## Current visual decisions — 16 December 2026
+
+Use the [current reference register](../assets/references.md#current-selections-and-revisions--16-december-2026). Mark placement is locked on the palm-facing underside of anatomical RIGHT wrist, centered just below crease for Mara/adult Liora/infant Liora, never side/top. This supersedes earlier left-wrist proposals without changing left-hand offering/injury continuity. Re-test opening congregation and later landing concealment with the RIGHT wrist; old left-wrist poses are not validated.
+
+Temple remains ROUND and TWO STORIES. L01A ritual hall and directly connected L01B recovery are on upper floor; broad open upper arches overlook the square. Ground floor is circulation only, no second altar. Current square v04/panorama v02 match this massing; entrance-to-upper-floor route is not visible in masters and must be established through blocking or a sound-led cut, not invented as a new room.
+
+Memory: infant rests naturally on back, full wrapped body supported above flat sheltered threshold outside CLOSED door; clear contact shadow and supported head/neck. Do not force wrist presentation. Young Mara is less vibrant, muted dusty rose/brown/cool shadow, and turns shoulder girdle/ribcage back (left shoulder drawn back) so a moderate head turn and downward gaze can reach infant. Latest reference is memory v08; review of exact anatomy/eyeline and three-second departure comprehension remains pending. Baby's softer painted study is a local design correction, not global 2D conversion.
+
+The selections table below is the original checklist: C02, animated C05/C06, shown props and L01/L03 existing references now have user acceptance as recorded in the register. New C01/L02/memory outputs and shot-dependent tests remain open. No shot status is promoted by reference selection.
+
 Use [story rules](../docs/story.md) and the [asset prompts](../assets/README.md) as authority. This is their operational bridge to the [shot board](shot-board.md), not a replacement design bible. Physical marks use anatomical left/right; screen-left/right describe the image and must never substitute for anatomical side.
 
 ## Chronology and state

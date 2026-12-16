@@ -1,5 +1,11 @@
 # Production plan
 
+## Asset development revision — 16 December 2026
+
+Current selected reference scope and new deliverables are in the [reference register](../assets/references.md#current-selections-and-revisions--16-december-2026). Existing accepted designs are retained; revised Mara pair, round two-story exterior/panorama and closed-door memory remain REVIEW. All 16 IDs have actual reference coverage; no redundant character sheets are required. Latest anatomical RIGHT underside-wrist mark, natural infant pose, muted memory color and supported-body/shoulder-turn corrections override earlier preparation proposals.
+
+Remaining work before shot production is acceptance of the revised outputs, exact mark integration and sightline/access/animatic tests. Existing interior masters are available locally; older statements that revised interiors were unavailable are historical. Reference development does not establish a playable animatic or completed footage.
+
 ## Production records
 
 Use the [production workspace](../production/README.md) for record authority and media documentation. The [shot board](../production/shot-board.md) proposes 35 editorial shots and 17 new motion clips inside all 29 existing beat budgets. The [tracker](../production/shot-tracker.csv) now contains one row per shot rather than per beat; all rows remain TODO. Framing and method choices await animatic review and do not grant new narrative approvals.
@@ -31,7 +37,7 @@ Three reusable environment groups plus one flashback background. L01 includes a 
 | P05 | Altar / basin | Part of L01 |
 | P06 | Flowers and coffin | Generate as scene assets |
 
-Selected original sheets and V3 review stills are stored in the asset library; revised interior concepts remain unavailable as repository files. See [the reference register](../assets/references.md) for file links, review status and missing dependencies. No original Liora, mark or cloth sheets exist: review the proposed C02 portrait and establish P03/P04, rather than waiting for originals. Reuse the recovery master and public crowd plates.
+Selected original sheets, accepted V3 references and revised interior masters are stored in the asset library. See [the reference register](../assets/references.md) for file links, review status and missing dependencies. No original Liora, mark or cloth sheets exist: review the proposed C02 portrait and establish P03/P04, rather than waiting for originals. Reuse the recovery master and public crowd plates.
 
 Use the [minimum reference set](../assets/README.md#minimum-production-reference-set) to avoid unnecessary sheets: C03/C04 share one flashback, P05 belongs to L01, P06 and small food/payment dressing are shot-integrated. No additional asset IDs are needed.
 

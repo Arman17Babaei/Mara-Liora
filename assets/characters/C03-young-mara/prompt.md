@@ -1,31 +1,24 @@
 # C03 — Young Mara
 
-Status: REVIEW — generated reference coverage is linked below; human approval and any shot-specific states remain pending.
+Status: REVIEW — [shared memory v08](../../locations/L04-doorstep-memory/abandonment-v3-08-review.png); current age/color/pose refinement awaiting acceptance.
 
-Use the mandatory [shared V3 style prefix](../../style.md) before this prompt. Approved references lock identity/design; V3 governs rendering.
+Use the current [reference register](../../references.md) and [V3 direction](../../style.md). Latest user decisions override older generation prompts; historical exact prompts remain in adjacent take notes. New images remain REVIEW until human acceptance. Still reference does not complete footage.
 
-Beat S02-B03. Reference C01 and P04. Prompt: Single intimate flashback still of Mara aged 23–25, unmistakably the younger version of the attached mature Mara, preserving facial bone structure and characteristic eyes. Simple period-appropriate clothing, subdued anxious expression, at a sheltered doorstep having just placed her safely wrapped infant on the threshold. Show Mara withdrawing her hands, hesitating with her body turned to leave; the infant remains behind with cloth motif and marked wrist readable. The still must establish abandonment, not arrival or rescue. Soft subdued memory lighting, medium close framing. No elderly wrinkles, modern objects or additional characters. Do not invent a new hand-injury state if the reference does not establish it; keep hands partly obscured by cloth.
+Beat / shot: S02-B03 / S02-B03-SH01, 3 seconds. Purpose: Mara leaves her infant behind; same person as C01 at 23–25, no new lead identity. L04 sheltered threshold; cast C03 and C04.
 
-**Rendering correction:** Derive this younger version from reviewed C01 V3 animated geometry, preserving characteristic eyes, brows, facial landmarks and silhouette while changing age and story-defined clothes. Use simplified graphic facial shapes and controlled painted surface texture, not a realistic portrait. A selective warm or cool saturated memory light may accent the face; retain the same animation language as the present. No unrelated young face.
+## Reference roles
 
-Acceptance: recognizably Mara; one shot-ready image, no separate turnaround.
+- C01 [base-v3-01](../C01-mara-vale/base-v3-01-review.png): selected adult identity/animation direction; derive youthful volumes while retaining eyes/brows/nose/mouth and brown hair. Do not copy adult age or ceremonial clothes.
+- [Memory v08](../../locations/L04-doorstep-memory/abandonment-v3-08-review.png): latest scene, muted color and shoulder/neck staging proposal.
+- [Infant v04](../C04-infant-liora/infant-v3-04-review.png): softer painted infant/natural rest, not full-scene support geometry.
+- P03/P04: accepted mark/cloth designs; mark placement on right wrist underside is an explicit later user lock.
 
-Reference record: record actual selected image paths, provenance and human review status in the [reference register](../../references.md). Do not treat proposed designs as approved.
+## Copy-ready request
 
-Continuity economy: C03 is an age state of C01, not a third lead identity. Use Mara’s recognizable eye/brow, nose and smile structure at 23–25, with younger facial volumes and simpler clothing. One shared C03/C04/L04 flashback frame covers this asset; no separate portrait, full-body turnaround or extra flashback setting. Keep unknown early hand history obscured rather than inventing fresh scars or perfect unmarked wrists.
+One intimate 16:9 animated memory frame. Young Mara, 23–25, unmistakably the younger C01 with simpler civilian dusty clay-rose dress and brown shawl, has begun to leave toward frame-left, but pauses to look back at the sleeping infant on the sheltered doorstep. Turn shoulder girdle and ribcage back toward baby, drawing anatomical LEFT shoulder back; then only a moderate head turn, supported natural neck and downward gaze reaching infant face. Do not hold shoulders fixed and twist neck around. Hands concealed beneath shawl; unknown early injury history remains unshown. Muted chestnut hair, quieter natural skin, dusty rose/brown fabric, dim warm reflection and smoky blue-violet shadows: sadder, less vibrant past, still designed animation with readable face. No bright coral rim, portrait realism, wax/plastic material, heavy impasto, new jewelry or ceremonial stole.
 
-## Current review coverage — 16 December 2026
+Infant remains outside CLOSED timber door on flat sheltered threshold, safely on back with head/neck supported by a fold of the SAME cloth. Show coherent full swaddled body through wrapped feet, clear underside contour above stone and contact shadow, no melting into ground. Natural resting hand near chest; don't raise/twist arm to present mark. If visible, identical small unlit mark is centered on palm-facing UNDERSIDE of anatomical RIGHT wrist, below crease, never side/top. It may be naturally hidden. Same ivory cloth, green stitched hem and three ochre leaves on green stem must read. No full building/orphanage reveal or extra people.
 
-[abandonment-v3-01-review](../../locations/L04-doorstep-memory/abandonment-v3-01-review.png)
+## Acceptance and fallback
 
-See the [visual review board](../../review-board.md) and adjacent take notes for input roles, exact prompts and QA. Generated proposals are not approvals or selected shot takes. C05/C06 full-body images supply design only; their animated proofs supply rendering proposals. Required final-shot states and geometry tests remain separate.
-
-## Prepared production brief — 16 December 2026
-
-Use the mandatory [V3 prefix](../../style.md) with the request below. [Preparation decisions D01–D08](../../preparation.md#proposed-selections-d01d08) are concrete review proposals, not approved designs. Existing status remains in force.
-
-**Inputs:** C01 identity reference; selected P03/P04; shared C04/L04 composition. No original young-Mara source was supplied; the shared generated age-state proposal is linked above.
-
-**Copy-ready request:** One 16:9 frame for three-second S02-B03-SH01. Young Mara, 23–25, retains mature Mara's eye/brow/nose/smile structure with youthful volumes, proposed plain clay-rose dress and brown shawl. Medium close side view at sheltered stone threshold: infant rests safely in exact selected cloth, face and marked wrist readable near motif. Mara withdraws hands and turns shoulders away, reluctant anxious eyes. Infant stays behind. Obscure unknown early hand history with cloth/shawl. Soft rose key, cool blue doorway shadow, V3 animated geometry and controlled painted surfaces. No priestess clothes, other adult, rescue gesture, house reveal or new lore.
-
-**Acceptance / next action:** One shared C03/C04/L04 output and crops; abandonment and motif/mark must read within three seconds. No separate turnaround. Clothing is a review proposal.
+Mother's look reaches baby without neck strain; departing intent readable, infant supported above ground, closed door and muted memory palette. Recognition can rely on cloth when wrist is hidden. Test three-second comprehension in animatic; static pose alone does not establish movement. One shared C03/C04/L04 frame, no separate young-Mara turnaround. If motion is impractical, hold supported frame with subtle parallax; don't add a rescue/carry gesture.

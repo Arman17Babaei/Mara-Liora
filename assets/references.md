@@ -1,8 +1,41 @@
 # Visual reference register
 
+## Current selections and revisions — 16 December 2026
+
+This section is the current reference authority and overrides the historical creation/review statuses below. The user accepted Liora's current pictures, the animated attendant and ensemble, and said “the rest are fine,” with named exceptions. **APPROVED below means approval of the existing visual reference/design only**, not finished footage, all shot states, measured geometry or every numerical/text proposal in D01–D08. New images remain REVIEW.
+
+Later explicit locks: temple stays **round and two stories**; matching marks belong on the **palm-facing underside of the anatomical RIGHT wrist, centered just below the wrist crease**, never side/top. This supersedes earlier left-wrist proposals. Offering injuries retain their established sides. Recheck wrist concealment with the corrected anatomical side. The infant rests naturally rather than displaying a mark; partial/complete occlusion is acceptable in the memory. Young Mara's memory palette is quieter and less saturated; left shoulder/torso turns with her head so she can see the baby. Infant has a full supported swaddle outside a **closed** door. These instructions approve the requirements, not unseen outputs.
+
+| ID | Status and current references | Approved scope / remaining check |
+| --- | --- | --- |
+| C01 | REVIEW: [selected development base](characters/C01-mara-vale/base-v3-01-review.png), revised [late](characters/C01-mara-vale/late-v3-02-review.png) / [final](characters/C01-mara-vale/final-v3-02-review.png) | “go toward base-v3-01-review.png” selects direction; new pair needs acceptance. Same depleted body and injured left hand, expression alone changes. |
+| C02 | APPROVED reference: [portrait](characters/C02-liora/portrait-v3-01-review.png), [body](characters/C02-liora/body-v3-01-review.png), [final acting](characters/C02-liora/final-v3-01-review.png) | “liora's current pictures look good.” Preserve adult identity/civilian costume. Latest right-underside mark overrides any earlier proposal; final injury and cloth continuity still checked per shot. |
+| C03 | REVIEW: [shared memory v08](locations/L04-doorstep-memory/abandonment-v3-08-review.png) | Younger Mara, muted color, shoulder-led turn and gaze toward baby; departure comprehension at three seconds still untested. |
+| C04 | REVIEW: [natural separate study v04](characters/C04-infant-liora/infant-v3-04-review.png), [supported scene v08](locations/L04-doorstep-memory/abandonment-v3-08-review.png) | Softer painted infant, no doll gloss/red face patches; natural hand, no forced mark reveal. Separate [v03](archive/characters/C04-infant-liora/infant-v3-03-review.png) shows right-palm placement but its display pose is superseded. |
+| C05 | APPROVED reference: [animation-v3-03](characters/C05-temple-attendant/animation-v3-03-review.png) | “the animation one looks good.” [base-v3-02](characters/C05-temple-attendant/base-v3-02-review.png) rejected as too realistic for rendering; retain costume/body information only. No redundant sheet job. |
+| C06 | APPROVED reference: [animation-v3-03](characters/C06-civilian-ensemble/animation-v3-03-review.png) | “animation-v3-03-review.png looks good.” [ensemble-v3-02](characters/C06-civilian-ensemble/ensemble-v3-02-review.png) rejected for rendering; retain body/costume information only. Reuse five identities, derive performances in shots. |
+| L01 | APPROVED reference: [hall](locations/L01-elevated-sanctum/hall-v3-02-review.png), [recovery](locations/L01-elevated-sanctum/recovery-v3-02-review.png) | Included in “the rest are fine.” Hall/recovery are on upper floor of round two-story temple; exterior massing now locked, exact floor access/eyelines remain unverified. |
+| L02 | REVIEW: [round two-story square v04](locations/L02-temple-square-entrance/square-v3-04-review.png), [matching panorama v02](locations/city-view-v3-02-review.png) | Upper arches, banners and altar visible from square; no narrow glazed facade. New outputs need review. Clock face is untimed placeholder; internal route upstairs not shown. |
+| L03 | APPROVED reference: [garden v02](locations/L03-public-garden-promenade/garden-v3-02-review.png) | “the rest are fine”; performance/payment/food dressing remains shot work. |
+| L04 | REVIEW: [closed-door memory v08](locations/L04-doorstep-memory/abandonment-v3-08-review.png) | One sheltered threshold, supported infant, closed door, muted memory palette. No extra residence/orphanage. |
+| P01 | APPROVED reference: [relic v01](props/P01-mercy-thorn/relic-v3-01-review.png), original [sheet](props/P01-mercy-thorn/sheet.png) retained | “the rest are fine”; preserve exact geometry, one relic and right-hip custody. |
+| P02 | APPROVED reference: [clock v02](props/P02-public-clock/clock-v3-02-review.png) | “the rest are fine”; shot-specific hand layers/facade composite remain necessary. |
+| P03 | APPROVED design reference: [mark v02](props/P03-shared-wrist-mark/mark-v3-02-review.png) | “the rest are fine” accepts shown motif/color; later explicit right-volar placement is locked. Use one exact shared silhouette at shot integration; generated infant marks never redefine it. |
+| P04 | APPROVED design reference: [cloth v01](props/P04-embroidered-infant-cloth/cloth-v3-01-review.png) | “the rest are fine” accepts shown ivory cloth, green hem, three ochre leaves; preserve exact motif, aged state and custody in shot takes. |
+| P05 | APPROVED design reference: [altar/basin in hall](locations/L01-elevated-sanctum/hall-v3-02-review.png) | “the rest are fine”; one upstairs ritual altar; recovery wash basin is practical only. |
+| P06 | APPROVED design reference: [memorial v01](props/P06-flowers-and-coffin/memorial-v3-01-review.png) | “the rest are fine”; coffin confined to funeral. |
+
+### Revision QA and handoff
+
+Character/asset continuity, visual-style and generated-media QA skills were applied to identity/state separation, explicit reference roles, non-destructive lineage and human-selection scope. All outputs have adjacent exact-prompt/tool/source/checksum/QA notes. Built-in image_gen was used; underlying model/version/seed/provider job IDs remain not_provided. Originals are preserved. No shot media or actual duration was assigned by these reference revisions.
+
+Excluded history: rectangular [square v03](archive/locations/L02-temple-square-entrance/square-v3-03-review.png); realistic/doll infant in memory v01–03; red facial panels/display pose in [memory v04](archive/locations/L04-doorstep-memory/abandonment-v3-04-review.png); [memory v05](archive/locations/L04-doorstep-memory/abandonment-v3-05-review.png) flattened infant body; [v06](archive/locations/L04-doorstep-memory/abandonment-v3-06-review.png) faulty Mara turn; [v07](archive/locations/L04-doorstep-memory/abandonment-v3-07-review.png) open door. They are not current production anchors. Intermediate infant studies v01–03 are archived development/placement history; natural v04 is current. Do not copy their mark geometry or presentation gesture.
+
+Remaining production checks are specific: accept new C01/L02/memory versions; apply exact mark mask with right-volar placement where visible; test upper-floor access, public/landing wrist concealment and recovery eyelines; verify three-second abandonment comprehension; review actual shot takes/animatic. Reference acceptance does not complete footage. All 35 shot statuses remain TODO; 29 beat budgets still total 180 seconds.
+
 Archive routing: [superseded/revised visual takes](archive/README.md). Historical input paths in take notes are preserved; current links point to the archived files.
 
-## Complete reference preparation — 16 December 2026
+## Historical complete reference preparation — before current user selections
 
 The user authorized generation of review images for all characters, locations and props, then clarified that this is an original work with its own personality/dignity and remains clearly animation rather than fully realistic rendering. Active V3 direction and project instructions now record both clarifications. Historical executed prompts remain unchanged as provenance.
 
@@ -10,16 +43,16 @@ The [visual review board](review-board.md) is the viewing index; [preparation de
 
 | ID | Current reference coverage | Review scope / next action |
 | --- | --- | --- |
-| C01 | [Existing V3 base](characters/C01-mara-vale/base-v3-01-review.png); [late](characters/C01-mara-vale/late-v3-01-review.png) / [final](characters/C01-mara-vale/final-v3-01-review.png) | REVIEW: identity/age/animation and identical physical state across smile change; no healing. |
+| C01 | [Existing V3 base](characters/C01-mara-vale/base-v3-01-review.png); [late](archive/characters/C01-mara-vale/late-v3-01-review.png) / [final](archive/characters/C01-mara-vale/final-v3-01-review.png) | REVIEW: identity/age/animation and identical physical state across smile change; no healing. |
 | C02 | [Body](characters/C02-liora/body-v3-01-review.png); [final acting](characters/C02-liora/final-v3-01-review.png) | REVIEW: portrait identity, civilian body/clothes, guarded left injury and right-hand cloth; no priestess transformation. |
-| C03 | [Shared memory](locations/L04-doorstep-memory/abandonment-v3-01-review.png) | REVIEW: same Mara at 23–25, departure reads; no invented hand history. |
-| C04 | Same [memory frame](locations/L04-doorstep-memory/abandonment-v3-01-review.png) | REVIEW: age-appropriate infant, safe threshold, exact mark still needs selected mask. |
+| C03 | [Shared memory](archive/locations/L04-doorstep-memory/abandonment-v3-01-review.png) | REVIEW: same Mara at 23–25, departure reads; no invented hand history. |
+| C04 | Same [memory frame](archive/locations/L04-doorstep-memory/abandonment-v3-01-review.png) | REVIEW: age-appropriate infant, safe threshold, exact mark still needs selected mask. |
 | C05 | [Animated proof](characters/C05-temple-attendant/animation-v3-03-review.png); [body design only](characters/C05-temple-attendant/base-v3-02-review.png) | REVIEW: pair identity/costume with animated construction; derive injury states in shots. |
 | C06 | [Animated ensemble](characters/C06-civilian-ensemble/animation-v3-03-review.png); [body designs only](characters/C06-civilian-ensemble/ensemble-v3-02-review.png) | REVIEW: five recurring identities, actor-specific behaviors; turquoise-coat adult proposed for casualty. |
 | L01 | [Animated public hall](locations/L01-elevated-sanctum/hall-v3-02-review.png); [connected recovery](locations/L01-elevated-sanctum/recovery-v3-02-review.png) | REVIEW: paired architecture and rendering; stand-in sightlines and dimensions unverified. |
-| L02 | [Animated square](locations/L02-temple-square-entrance/square-v3-02-review.png); existing panorama preserved | REVIEW: source temple/entrance geography. Facade clock is untimed placeholder requiring P02 composite. |
+| L02 | [Animated square](archive/locations/L02-temple-square-entrance/square-v3-02-review.png); existing panorama preserved | REVIEW: source temple/entrance geography. Facade clock is untimed placeholder requiring P02 composite. |
 | L03 | [Animated promenade](locations/L03-public-garden-promenade/garden-v3-02-review.png) | REVIEW: bench/path/memorial/counter together; payment/food cues remain shot tests. |
-| L04 | [Shared memory frame](locations/L04-doorstep-memory/abandonment-v3-01-review.png) | REVIEW: one close threshold background; no full house/orphanage. |
+| L04 | [Shared memory frame](archive/locations/L04-doorstep-memory/abandonment-v3-01-review.png) | REVIEW: one close threshold background; no full house/orphanage. |
 | P01 | [Existing source](props/P01-mercy-thorn/sheet.png) and [existing V3 proposal](props/P01-mercy-thorn/relic-v3-01-review.png) | Reused design authority / REVIEW rendering. No new relic redesign. |
 | P02 | [Animated 20:00 plate](props/P02-public-clock/clock-v3-02-review.png) | REVIEW: manual two-hand/numeral check; before/after-eight layers still needed in shots. |
 | P03 | [Focused second study](props/P03-shared-wrist-mark/mark-v3-02-review.png) | REVIEW: shape/color/placement selection, reusable exact mask and glow composite still required. |
@@ -34,7 +67,7 @@ Every new PNG has an adjacent note with exact executed prompt, actual input vers
 Visual preparation is distinct from shot readiness: mark/cloth/identity selections, populated temple sightline checks, continuity in actual shot takes and the playable animatic remain pending. All 35 shot rows remain TODO and the 29 beat budgets still total 180 seconds.
 
 
-## Generated V3 review assets — 15 December 2026
+## Historical generated V3 review assets — 15 December 2026
 
 The user requested the Liora V3 rendering be applied to the city view, Mercy Thorn and Mara Vale. The following actual workspace files are generated proposals, all **REVIEW**; no human approval is inferred. Original design images remain preserved. Exact prompts, reference roles and QA limitations are recorded in the matching `.md` files beside each image.
 
@@ -43,7 +76,7 @@ The user requested the Liora V3 rendering be applied to the city view, Mercy Tho
 | C02 | [Liora V3 portrait](characters/C02-liora/portrait-v3-01-review.png) | Review proposed original identity and V3 rendering; establish P03 separately (no original Liora/mark reference exists) |
 | C01 | [Mara Vale V3 base](characters/C01-mara-vale/base-v3-01-review.png) | Check age, identity, left-hand injury, costume and rendering |
 | P01 | [Mercy Thorn V3 reference](props/P01-mercy-thorn/relic-v3-01-review.png) | Check exact silhouette, curvature, flower placement and proportions |
-| L02 | [City view V3](locations/city-view-v3-01-review.png) | Check source geography, temple silhouette and animated background style |
+| L02 | [City view V3](archive/locations/city-view-v3-01-review.png) | Check source geography, temple silhouette and animated background style |
 
 ## Source references and outstanding dependencies
 
@@ -95,7 +128,7 @@ Sources were supplied by the user; creator, license and public-delivery usage ev
 | [characters/C01-mara-vale/sheet.png](characters/C01-mara-vale/sheet.png) | User-supplied C01 identity/costume/handedness source; legacy rendering | 2720×1530 / 5235678 | `30088de4afd04b9889a19594700743665cc20d9b682b77fe2049aae516fb26a3` |
 | [characters/C02-liora/portrait-v2-01-review.png](archive/characters/C02-liora/portrait-v2-01-review.png) | Historical C02 REVIEW; [exact prompt/inputs](archive/characters/C02-liora/portrait-v2-01-review.md) | 1199×1312 / 2339229 | `b7afe4b50fff7f8253b92932ed455b5187c0e733dfada3ffe3983b0bd0455c84` |
 | [characters/C02-liora/portrait-v3-01-review.png](characters/C02-liora/portrait-v3-01-review.png) | C02 V3 REVIEW; [exact prompt/inputs](characters/C02-liora/portrait-v3-01-review.md) | 1199×1312 / 1956985 | `82601b45cb84966cffad0abdad199b45beac64344dce5ff1548564f7ebaf2f7d` |
-| [locations/city-view-v3-01-review.png](locations/city-view-v3-01-review.png) | L02 V3 REVIEW; [exact prompt/inputs](locations/city-view-v3-01-review.md) | 1673×940 / 3217250 | `fda83fa843a0b4cd16fb255752f8a669d13e4fb1b24f6bd07b217abb89a3eaa2` |
+| [locations/city-view-v3-01-review.png](archive/locations/city-view-v3-01-review.png) | L02 V3 REVIEW; [exact prompt/inputs](archive/locations/city-view-v3-01-review.md) | 1673×940 / 3217250 | `fda83fa843a0b4cd16fb255752f8a669d13e4fb1b24f6bd07b217abb89a3eaa2` |
 | [locations/city-view.png](locations/city-view.png) | User-supplied L02 geography/architecture source; legacy rendering | 2720×1530 / 7312298 | `bba7d4e9412187db3ffdbb042c2d1f3cba34a4de53c59948f1b846558e98c5c9` |
 | [props/P01-mercy-thorn/relic-v3-01-review.png](props/P01-mercy-thorn/relic-v3-01-review.png) | P01 V3 REVIEW; [exact prompt/inputs](props/P01-mercy-thorn/relic-v3-01-review.md) | 1024×1536 / 1629529 | `5265b9b124c0dcb76cb91b5211df6c56fda488d7ded113a1d0fd04147d6159c3` |
 | [props/P01-mercy-thorn/sheet.png](props/P01-mercy-thorn/sheet.png) | User-supplied P01 geometry/material source; legacy rendering | 2720×1530 / 3184798 | `aecbf376569bb3cf87f6304df1db1c23eb815a958cb3be50599889daaa9b86ff` |
@@ -108,8 +141,8 @@ All 25 new stills, including superseded/revised takes, are preserved. This inven
 
 | Image / take note | Dimensions / bytes | SHA-256 |
 | --- | --- | --- |
-| [characters/C01-mara-vale/final-v3-01-review.png](characters/C01-mara-vale/final-v3-01-review.png) / [note](characters/C01-mara-vale/final-v3-01-review.md) | 1536×1024 / 1762642 | `0a36c90739744c3ef46f3fbff2d50be0021cff32974f531e1e71e219903ca8fa` |
-| [characters/C01-mara-vale/late-v3-01-review.png](characters/C01-mara-vale/late-v3-01-review.png) / [note](characters/C01-mara-vale/late-v3-01-review.md) | 1536×1024 / 1907812 | `04dbc14818962b8cdc54e56ec8f3c784ebb2210ae3ed0ed863095a970b87d00c` |
+| [characters/C01-mara-vale/final-v3-01-review.png](archive/characters/C01-mara-vale/final-v3-01-review.png) / [note](archive/characters/C01-mara-vale/final-v3-01-review.md) | 1536×1024 / 1762642 | `0a36c90739744c3ef46f3fbff2d50be0021cff32974f531e1e71e219903ca8fa` |
+| [characters/C01-mara-vale/late-v3-01-review.png](archive/characters/C01-mara-vale/late-v3-01-review.png) / [note](archive/characters/C01-mara-vale/late-v3-01-review.md) | 1536×1024 / 1907812 | `04dbc14818962b8cdc54e56ec8f3c784ebb2210ae3ed0ed863095a970b87d00c` |
 | [characters/C02-liora/body-v3-01-review.png](characters/C02-liora/body-v3-01-review.png) / [note](characters/C02-liora/body-v3-01-review.md) | 1024×1536 / 2265033 | `04343a42de2f74dd8424bb4b1998142bd96c2c18aaff05cd6a3f4cf089e8e01d` |
 | [characters/C02-liora/final-v3-01-review.png](characters/C02-liora/final-v3-01-review.png) / [note](characters/C02-liora/final-v3-01-review.md) | 1199×1312 / 2017032 | `d58096f47945e6425f2d07e92e9cfcb00cae678ff62b075df488ba0b7355a75e` |
 | [characters/C05-temple-attendant/animation-v3-03-review.png](characters/C05-temple-attendant/animation-v3-03-review.png) / [note](characters/C05-temple-attendant/animation-v3-03-review.md) | 1199×1312 / 1744250 | `665169e5d17a13b56728022dbfa6321f805d46d5e6a2f9a761df17c052b3d6bd` |
@@ -123,10 +156,10 @@ All 25 new stills, including superseded/revised takes, are preserved. This inven
 | [locations/L01-elevated-sanctum/recovery-v3-01-review.png](archive/locations/L01-elevated-sanctum/recovery-v3-01-review.png) / [note](archive/locations/L01-elevated-sanctum/recovery-v3-01-review.md) | 1672×941 / 2418112 | `ab4565173b88c495303b2a57365bd3080d740fbe4b15b00492e02a3ed22cfa9e` |
 | [locations/L01-elevated-sanctum/recovery-v3-02-review.png](locations/L01-elevated-sanctum/recovery-v3-02-review.png) / [note](locations/L01-elevated-sanctum/recovery-v3-02-review.md) | 1672×941 / 1897076 | `9f56c79fe8813403e85a4c30c8b400f8bb02c1ef5a2fff1c54e7f5f33c50f296` |
 | [locations/L02-temple-square-entrance/square-v3-01-review.png](archive/locations/L02-temple-square-entrance/square-v3-01-review.png) / [note](archive/locations/L02-temple-square-entrance/square-v3-01-review.md) | 1672×941 / 2886329 | `20985759f45a41e609fa9575b87e3ba6f3cb3ff07526e780591078cadeda5dc2` |
-| [locations/L02-temple-square-entrance/square-v3-02-review.png](locations/L02-temple-square-entrance/square-v3-02-review.png) / [note](locations/L02-temple-square-entrance/square-v3-02-review.md) | 1672×941 / 2273187 | `484172741a90a74ecaa5c6f90426cbe1cc1e98da3c46c70a2426a8d88cf00baa` |
+| [locations/L02-temple-square-entrance/square-v3-02-review.png](archive/locations/L02-temple-square-entrance/square-v3-02-review.png) / [note](archive/locations/L02-temple-square-entrance/square-v3-02-review.md) | 1672×941 / 2273187 | `484172741a90a74ecaa5c6f90426cbe1cc1e98da3c46c70a2426a8d88cf00baa` |
 | [locations/L03-public-garden-promenade/garden-v3-01-review.png](archive/locations/L03-public-garden-promenade/garden-v3-01-review.png) / [note](archive/locations/L03-public-garden-promenade/garden-v3-01-review.md) | 1672×941 / 3173850 | `4f08fd87734a2bb51fcc53c1d15b6610bea51b2655bc620b3c9015a082e3062f` |
 | [locations/L03-public-garden-promenade/garden-v3-02-review.png](locations/L03-public-garden-promenade/garden-v3-02-review.png) / [note](locations/L03-public-garden-promenade/garden-v3-02-review.md) | 1672×941 / 2321227 | `4067019cdaa432361479c2cf466365f870fa2c9aa17b289f742487f014bd5cd6` |
-| [locations/L04-doorstep-memory/abandonment-v3-01-review.png](locations/L04-doorstep-memory/abandonment-v3-01-review.png) / [note](locations/L04-doorstep-memory/abandonment-v3-01-review.md) | 1672×941 / 2326301 | `13bdb47d80db3bce97211e032a83d218193a2cf32d18b8904d3e52cc39607051` |
+| [locations/L04-doorstep-memory/abandonment-v3-01-review.png](archive/locations/L04-doorstep-memory/abandonment-v3-01-review.png) / [note](archive/locations/L04-doorstep-memory/abandonment-v3-01-review.md) | 1672×941 / 2326301 | `13bdb47d80db3bce97211e032a83d218193a2cf32d18b8904d3e52cc39607051` |
 | [props/P02-public-clock/clock-v3-01-review.png](archive/props/P02-public-clock/clock-v3-01-review.png) / [note](archive/props/P02-public-clock/clock-v3-01-review.md) | 1254×1254 / 2332918 | `0ab22da7e471fdd39ec237471a80242125f0c6aabc5fca99756d17bb1da8ce2f` |
 | [props/P02-public-clock/clock-v3-02-review.png](props/P02-public-clock/clock-v3-02-review.png) / [note](props/P02-public-clock/clock-v3-02-review.md) | 1254×1254 / 1955916 | `b9fef967ce1a5c0376e6ac39992fe943dc3c53ee0636b8d242a61dc49f96299c` |
 | [props/P03-shared-wrist-mark/mark-v3-01-review.png](archive/props/P03-shared-wrist-mark/mark-v3-01-review.png) / [note](archive/props/P03-shared-wrist-mark/mark-v3-01-review.md) | 1672×941 / 2322509 | `3d016e263f028fd86507c2ef68457856fe58031a57c13ffb8745856c5a6209f6` |

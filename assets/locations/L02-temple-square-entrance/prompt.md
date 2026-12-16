@@ -1,6 +1,8 @@
 # L02 — Temple square / entrance
 
-Status: REVIEW — existing proof/concept pending human review; this prompt does not approve it.
+**Current continuity control — 16 December:** Matching marks are centered just below the crease on the palm-facing UNDERSIDE of anatomical RIGHT wrist, never side/top; this does not change Mara's LEFT injury/offering hand. Use natural poses, no forced emblem display. Temple is ROUND with TWO occupiable stories. L01A and connected L01B are upstairs; ground floor is circulation, not another ritual hall. Upper broad open arches match hall reference and overlook square. One altar and one exterior clock. See [square v04](square-v3-04-review.png) and [panorama v02](../city-view-v3-02-review.png); exact access/eyelines still need blocking tests. The [reference register](../../references.md) supplies actual selected versions and human scope. Prepared briefs below predate these selections; apply this control first.
+
+Status: REVIEW — revised deliverable/selected development direction; human acceptance of new versions pending.
 
 Use the mandatory [shared V3 style prefix](../../style.md) before this prompt. Approved references lock geometry, design and palette; V3 governs rendering.
 
@@ -14,15 +16,15 @@ Reference record: record actual selected image paths, provenance and human revie
 
 ## Current review coverage — 16 December 2026
 
-[square-v3-02-review](square-v3-02-review.png)
+[square-v3-04-review](square-v3-04-review.png)
 
-See the [visual review board](../../review-board.md) and adjacent take notes for input roles, exact prompts and QA. Generated proposals are not approvals or selected shot takes. C05/C06 full-body images supply design only; their animated proofs supply rendering proposals. Required final-shot states and geometry tests remain separate.
+See the [visual review board](../../review-board.md) and adjacent take notes for input roles, exact prompts and QA. New derivatives remain REVIEW; accepted existing references are recorded in the register. No selected shot takes are implied. C05/C06 full-body images supply costume/body information only; their animated proofs are user-accepted design/rendering anchors. Required final-shot states and geometry tests remain separate.
 
 ## Prepared production brief — 16 December 2026
 
-Use the mandatory [V3 prefix](../../style.md) with the request below. [Preparation decisions D01–D08](../../preparation.md#proposed-selections-d01d08) are concrete review proposals, not approved designs. Existing status remains in force.
+Use the mandatory [V3 prefix](../../style.md) with the request below. [Preparation decisions D01–D08](../../preparation.md#proposed-selections-d01d08) contain the original working proposals. Use current selections in the reference register; the explicit RIGHT-wrist underside and round two-story temple instructions override earlier proposals.
 
-**Inputs:** `../city-view.png` for geography; `../city-view-v3-01-review.png` for REVIEW rendering proposal; selected L01 when available.
+**Inputs:** `../city-view.png` for geography; `../city-view-v3-02-review.png` for REVIEW rendering proposal; selected L01 when available.
 
 **Copy-ready request:** One empty eye-level 16:9 entrance-square master derived from attached city, preserving ring-crowned temple outline, ivory/gold material language, luminous canals, emerald/teal planting, analog trams where natural. Clear stairs into L01A and open gathering zone; proposed fixed low flower planter and stair balustrade. Under D08 one outward-facing facade clock above entrance. Radiant amber/coral evening, jewel water, dimensional V3 painted materials, sincere civic beauty. No dystopian recolor, new monument or modern traffic. New local arrangements are review proposals.
 

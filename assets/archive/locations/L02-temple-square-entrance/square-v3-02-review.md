@@ -14,7 +14,7 @@
 - Next action: human review of architecture and animated rendering as separate scopes; test blocking before populated shot production. No automatic reroll or approval implied.
 
 
-Archived input locations (historical input paths above are preserved): [square-v3-01-review.png](../../archive/locations/L02-temple-square-entrance/square-v3-01-review.png).
+Archived input locations (historical input paths above are preserved): [square-v3-01-review.png](square-v3-01-review.png).
 
 ## Exact executed prompt
 

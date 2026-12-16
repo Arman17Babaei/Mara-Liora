@@ -1,5 +1,7 @@
 # P03 — Shared wrist mark
 
+**Current continuity control — 16 December:** Matching marks are centered just below the crease on the palm-facing UNDERSIDE of anatomical RIGHT wrist, never side/top; this does not change Mara's LEFT injury/offering hand. Use natural poses, no forced emblem display. Existing mark-v3-02 supplies accepted silhouette/color. Lock anatomical side/surface now; use one exact mask across women/infant and glow, never a new text-generated silhouette. The [reference register](../../references.md) supplies actual selected versions and human scope. Prepared briefs below predate these selections; apply this control first.
+
 Use the mandatory [shared V3 style prefix](../../style.md). Status: REVIEW — generated design proposals available; no original mark reference exists. Geometry, color and anatomical wrist placement are not yet approved.
 
 Beats: S01-B03; S02-B01–03; S03-B02; S05-B04; S06-B01/B03–04; S07-B02–03. The same unlit mark persists wherever exposed, including infancy and the ending.
@@ -18,14 +20,14 @@ Acceptance: human-selected design and placement recorded in the [reference regis
 
 [mark-v3-02-review](mark-v3-02-review.png)
 
-See the [visual review board](../../review-board.md) and adjacent take notes for input roles, exact prompts and QA. Generated proposals are not approvals or selected shot takes. C05/C06 full-body images supply design only; their animated proofs supply rendering proposals. Required final-shot states and geometry tests remain separate.
+See the [visual review board](../../review-board.md) and adjacent take notes for input roles, exact prompts and QA. New derivatives remain REVIEW; accepted existing references are recorded in the register. No selected shot takes are implied. C05/C06 full-body images supply costume/body information only; their animated proofs are user-accepted design/rendering anchors. Required final-shot states and geometry tests remain separate.
 
 ## Prepared production brief — 16 December 2026
 
-Use the mandatory [V3 prefix](../../style.md) with the request below. [Preparation decisions D01–D08](../../preparation.md#proposed-selections-d01d08) are concrete review proposals, not approved designs. Existing status remains in force.
+Use the mandatory [V3 prefix](../../style.md) with the request below. [Preparation decisions D01–D08](../../preparation.md#proposed-selections-d01d08) contain the original working proposals. Use current selections in the reference register; the explicit RIGHT-wrist underside and round two-story temple instructions override earlier proposals.
 
 **Inputs:** New original design, no user-supplied source image; generated proposal linked above. D01/D02 are review proposals.
 
-**Copy-ready request:** One asymmetrical filled curved-seed birthmark, one small rounded notch on outer edge, no internal line. Exactly same shape side by side: rose-brown unlit, pale amber-white core/restrained gold halo active. Neutral animated skin patch, even light, V3 controlled planes. Proposed location: inner anatomical left wrist, about 18 mm adult length just proximal to crease; long axis forearm, narrow tip toward elbow, notch toward thumb. Infant comparison scales proportionally, never a different motif. No lettering, rune, tattoo border, costume emblem or tendrils. Geometry/color/placement require human selection.
+**Copy-ready request:** One asymmetrical filled curved-seed birthmark, one small rounded notch on outer edge, no internal line. Exactly same shape side by side: rose-brown unlit, pale amber-white core/restrained gold halo active. Neutral animated skin patch, even light, V3 controlled planes. Locked location: palm-facing underside of anatomical RIGHT wrist, centered just below the wrist crease, about 18 mm adult length just proximal to crease; long axis forearm, narrow tip toward elbow, notch toward thumb. Infant comparison scales proportionally, never a different motif. No lettering, rune, tattoo border, costume emblem or tendrils. Existing motif/color and RIGHT-underside placement are selected; exact shared-mask integration remains a shot check.
 
 **Acceptance / next action:** After selection use one mask, perspective/skin adjusted without mirroring. Both women glow on success; none for missed/failed/C05 attempts or continuous emission/healing. Mara's hand wrap leaves wrist revealable. Liora's pose hides glow from Mara while audience sees it. Test actual insert size; record image/mask/placement selection.

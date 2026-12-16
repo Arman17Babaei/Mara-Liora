@@ -1,5 +1,7 @@
 # P04 — Embroidered infant cloth
 
+**Current continuity control — 16 December:** Matching marks are centered just below the crease on the palm-facing UNDERSIDE of anatomical RIGHT wrist, never side/top; this does not change Mara's LEFT injury/offering hand. Use natural poses, no forced emblem display.  The [reference register](../../references.md) supplies actual selected versions and human scope. Prepared briefs below predate these selections; apply this control first.
+
 Use the mandatory [shared V3 style prefix](../../style.md). Status: REVIEW — generated design proposal available; no original cloth reference exists. Motif and colors require human selection.
 
 Beats: S02-B02–03, S03-B03–04, S08-B01–02. One cloth connects abandonment, recognition, apology and the mirrored final embrace.
@@ -16,11 +18,11 @@ Acceptance: record the selected motif/colors and image in the [reference registe
 
 [cloth-v3-01-review](cloth-v3-01-review.png)
 
-See the [visual review board](../../review-board.md) and adjacent take notes for input roles, exact prompts and QA. Generated proposals are not approvals or selected shot takes. C05/C06 full-body images supply design only; their animated proofs supply rendering proposals. Required final-shot states and geometry tests remain separate.
+See the [visual review board](../../review-board.md) and adjacent take notes for input roles, exact prompts and QA. New derivatives remain REVIEW; accepted existing references are recorded in the register. No selected shot takes are implied. C05/C06 full-body images supply costume/body information only; their animated proofs are user-accepted design/rendering anchors. Required final-shot states and geometry tests remain separate.
 
 ## Prepared production brief — 16 December 2026
 
-Use the mandatory [V3 prefix](../../style.md) with the request below. [Preparation decisions D01–D08](../../preparation.md#proposed-selections-d01d08) are concrete review proposals, not approved designs. Existing status remains in force.
+Use the mandatory [V3 prefix](../../style.md) with the request below. [Preparation decisions D01–D08](../../preparation.md#proposed-selections-d01d08) contain the original working proposals. Use current selections in the reference register; the explicit RIGHT-wrist underside and round two-story temple instructions override earlier proposals.
 
 **Inputs:** New design; D03 is a proposal, not recovered reference.
 
