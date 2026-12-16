@@ -10,11 +10,15 @@
 - Source duration/fps/usable in-out/editorial duration: not_applicable; still reference, no selected shot footage.
 - Format: PNG; 1673×940; 3026243 bytes; SHA-256: `37375e22176b5148b898fb58b5ba4c4afbced57065312882da146059e4a16680`.
 - Post-processing: copied unchanged. Embedded metadata/content credentials/color profile: not_checked; no credentials stripped intentionally.
-- Origin/usage: generated in-project; source references and permitted-use limits remain in the [reference register](../references.md); no new rights clearance inferred.
+- Origin/usage: generated in-project; source references and permitted-use limits remain in the [reference register](../../references.md); no new rights clearance inferred.
 - QA: manual inspection of displayed output and listed references, a production heuristic. REVIEW: same city composition with round two-story temple, open upper arches/banners, same ring and site. Visual alignment checked, not measured architectural reconstruction; minor incidental image-edit drift possible.
 - Next action: Human review of this specific output; validate shot-dependent geometry/anatomy/props before integration.
 
-Archived input navigation (historical input paths and exact prompt remain unchanged): [city-view-v3-01-review.png](../archive/locations/city-view-v3-01-review.png).
+Archived input navigation (historical input paths and exact prompt remain unchanged): [city-view-v3-01-review.png](../../archive/locations/city-view-v3-01-review.png).
+
+## Archive event — 16 December 2026
+
+User identified this public sanctuary as wrong, or its “Temple: round and two stories” review-board group as superseded. Image and note archived together; no longer an active visual reference. Exact historical prompt and image bytes preserved. Selected temple maps and current city v03 govern current geometry; no replacement sanctuary generated or approved by this archive action.
 
 ## Exact executed prompt
 

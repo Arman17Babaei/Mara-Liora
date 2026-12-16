@@ -1,5 +1,7 @@
 # P06 — Flowers and coffin
 
+**Current human approval — 16 December 2026:** User: “remaining assets in review board are approved”. APPROVED exact board versions: [memorial-v3-01-review.png](memorial-v3-01-review.png). Earlier pending-review descriptions for these files are superseded; future derivatives remain REVIEW.
+
 **Current continuity control — 16 December:** Matching marks are centered just below the crease on the palm-facing UNDERSIDE of anatomical RIGHT wrist, never side/top; this does not change Mara's LEFT injury/offering hand. Use natural poses, no forced emblem display.  The [reference register](../../references.md) supplies actual selected versions and human scope. Prepared briefs below predate these selections; apply this control first.
 
 Status: APPROVED — existing visual reference scope only; new derivatives and shot takes require review.

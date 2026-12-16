@@ -1,5 +1,9 @@
 # C02final — final-v3-01-review
 
+## Human approval — 16 December 2026
+
+Status: APPROVED. User: “remaining assets in review board are approved”. Scope: this exact image as a visual/reference asset on the remaining review board, including its depicted design, rendering and still composition. Earlier pending-review statements below describe creation-time state and are superseded by this approval. Archived versions are excluded. Shot timing, unseen states, motion and measured production checks remain separate. Exact generation prompts and source lineage are preserved.
+
 **Current status: APPROVED for existing visual reference/design/rendering only.** Human evidence: project user, 16 December 2026 conversation, “liora's current pictures look good.” This does not approve shot footage or every unstated implementation detail. Latest continuity overrides: round two-story temple; matching marks centered on palm-facing underside of anatomical RIGHT wrist. Creation status and exact prompt below are historical. See [current selections](../../references.md).
 
 - Status: REVIEW. Human approval/evidence: not_provided; no design/shot approval inferred.
@@ -20,4 +24,3 @@
 ## Exact executed prompt
 
 ONE quiet final-state performance reference of LIORA for The First Promise, original mature psychological tragedy. Images 1 and 2 are SAME CHARACTER identity/hair/civilian costume; image 3 is exact aged embroidered cloth. Preserve this approximately-30 adult woman's brown eyes, expressive brow/eye geometry, jaw/nose/mouth, chestnut low ponytail, linen split-neck blouse, plain sage vest, narrow brown belt and dark-teal long skirt. Three-quarter knee-up view, kneeling beside an offscreen seated mother, looking up just past camera with painful love, one tear, restrained held trembling mouth, no theatrical sobbing or hero pose. She has inherited painful emotion: intelligent, exhausted by feeling, still compassionate, not a villain. Her newly injured anatomical LEFT hand is gently curled/guarded near torso with a small discreet non-graphic red mark at palm edge, no new bandage or invented healing. Her healthy RIGHT hand holds the same aged folded ivory cloth with three ochre-leaf/green-stem corner motif visible, ready to pass it to mother's healthy right. No relic in hands; it has already been set down offscreen. Plain quiet dark neutral background for this acting reference; soft warm temple-side key/cool subtle fill, composed color, original dimensional sculptural animation with controlled painted planes, believable adult proportions/eyes. No new jewelry, embroidery on clothing, priestess robe, copied franchise design, cute youth, neon spectacle, photorealism or labels. Costume and injury persist through final embrace. Review proposal, not a finished story shot.
-

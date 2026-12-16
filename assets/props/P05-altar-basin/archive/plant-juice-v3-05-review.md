@@ -1,0 +1,21 @@
+# P05 / P01 / C01 — Outer-curve contact v05
+
+Status: REVIEW. Created 16 December 2026. Parent: [v04](plant-juice-v3-04-review.md). [Image](plant-juice-v3-05-review.png). Framing study for existing S01-B03-SH01 only; no shot status, motion or timeline changes.
+
+## User direction
+
+“if she holds the relic the other way (so the outer curve of the stone touches her hand, you can make the touch look more natural”. Retain prior instruction: pressure against Mara's left palm makes the dark stone release red juice, not blood; ivory branches stay dry.
+
+## Provenance
+
+Built-in image_gen.imagegen, invoked 16 December 2026. Edit target: assets/props/P05-altar-basin/plant-juice-v3-04-review.png (composition/rendering). Geometry input: assets/props/P01-mercy-thorn/relic-v3-01-review.png. Model/version, seed/job ID: not_provided. Opaque background. Source: /home/arman-babaei/.codex/generated_images/01a27e08-b3dc-7300-b0bd-13387c093cf0/exec-05faba4b-2ad0-4157-8d06-f8e381f34989.png. Copied without processing. Still, no fps or motion duration; associated edit slot four seconds, not validated. Origin: generated project review media. Rights/content credentials: not_checked. Human artwork approval: none.
+
+## Exact executed prompt
+
+```text
+Edit reference 1, the animated ritual hand close-up, changing the way Mara holds the relic. TURN THE ENTIRE RELIC OVER so its rounded OUTER CONVEX CURVE faces DOWN into the center of her anatomical LEFT PALM. Currently its tip curves upward; after reversing its orientation, the tip and concave side curve downward toward frame right, while the smooth convex arc is the surface pressing comfortably into her palm. This is a rigid rotation of the same original relic, not a mirrored body or a reshaped stone. Reference 2 controls exact canonical prop shape, proportions and stone-to-ivory-handle length ratio. Do not lengthen, widen or redesign the stone. Adjust hands and framing to accommodate its original size. Her healthy anatomical RIGHT hand firmly but naturally grips the ivory handle and presses the rounded outer curve of the stone against her open left palm above the basin. Relax the left fingers with a gentle natural curl alongside the contact, not wrapped in an awkward claw around the pointed end. Left wrist straight and relaxed, palm tilted slightly down toward the basin. Keep the stone point away from fingers and skin. Clear contact and slight palm compression convey pressure. The magical stone itself exudes a SMALL ruby-red JUICE bead precisely where its outer convex arc meets the intact left palm; the juice travels a short distance across her palm, then two small drops fall vertically from her hand's lowest point into the shallow ivory basin directly below. This is a magical liquid secreted by the stone under pressure; not blood, no skin injury, wound or slicing action. Ivory handle, flowers and leaves stay completely dry. No spout, glow or added mechanism. Preserve original relic's ivory branching handle, red binding, cream flowers, green leaves and slim obsidian curved stone. Maintain reference 1's burgundy/ivory sleeves, gold embroidery, mature anatomically plausible hands with five digits, warm amber/teal evening public hall, ivory altar and single shallow bowl, authored stylized 3D mature animation and controlled painted material treatment. One 16:9 cinematic close-up. No photorealism, gore, extra digits, extra relics, text or watermark. Priority: visually reverse the RELIC orientation so its smooth OUTER convex curve naturally presses into her open palm, while preserving the original canonical geometry.
+```
+
+## Visual QA / next action
+
+Visible: stone tip now curves down; left palm open, fingers relaxed, contact beneath outer arc, right hand gripping handle. Red bead at contact with flow and vertical drops toward basin; dry ivory/flowers, intact skin. Costume, bowl and animated evening hall retained. Stone curvature appears more pronounced than the isolated canonical reference, so exact geometry preservation is NOT established. Pressure readability, handedness, flower layout, scale and old scar continuity still need review; old scars are not clearly visible. Next: review naturalness and original prop silhouette before any motion or approval. Do not use this take as a new canonical prop design.

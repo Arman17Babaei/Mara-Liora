@@ -1,0 +1,17 @@
+# P05 / P01 / C01 — Convex curve downward v06
+
+Status: REVIEW. Created 16 December 2026. Parent: [v05](plant-juice-v3-05-review.md). [Image](plant-juice-v3-06-review.png). Framing study only; no motion take selected, no shot status or runtime changes.
+
+User correction: “the outercurve should point downward”. Convex belly faces down into left palm; concave side faces up. Pressure releases red juice from stone, not blood from skin.
+
+Built-in image_gen.imagegen, invoked 16 December 2026. Model/version, seed/job ID: not_provided. Inputs: assets/props/P05-altar-basin/plant-juice-v3-05-review.png (edit target); assets/props/P01-mercy-thorn/relic-v3-01-review.png (canonical geometry). Original: /home/arman-babaei/.codex/generated_images/01a27e08-b3dc-7300-b0bd-13387c093cf0/exec-b04da56d-ab24-4e46-ab5c-f389fdd9642c.png. Copied unchanged. Still; no fps or motion duration. Opaque background. Rights/content credentials: not_checked. Human approval: none.
+
+## Exact executed prompt
+
+```text
+Edit reference 1. Correct the orientation of the entire Mercy Thorn: its OUTER CONVEX BELLY must face DOWNWARD toward the bowl and press onto Mara's open left palm from ABOVE. The INNER CONCAVE curve faces UPWARD toward the ceiling. In the current image this is reversed. Roll the entire rigid relic over 180 degrees around its handle axis while her right hand adjusts its grip; do not merely bend the tip. In screen silhouette, the stone must form a shallow U-shaped arc: the middle of the OUTER rounded belly hangs LOWER than its base and tip. The point rises to frame right, away from her hand. The bottommost convex belly is the contact point against her left palm underneath it. Canonical prop in reference 2 controls exact stone shape, slenderness, proportions, handle length, branching ivory handle, red binding, cream flowers and leaves. Rotate the whole prop, never change its curve or length. Reposition Mara's left open palm under the downward-facing convex belly, fingers relaxed and naturally cupped, wrist comfortable, her right hand gripping the ivory handle at screen left and applying gentle downward pressure. A tiny red JUICE bead is secreted by the dark stone itself at that lower convex-belly contact with intact palm, then two small drops fall from the lowest hand edge vertically into the shallow ivory basin directly below. Magical stone juice, no blood, no injury, no cutting. Keep the ivory handle and flowers dry. Preserve reference 1's burgundy/ivory sleeves, gold embroidery, mature anatomical hands, amber/teal evening temple background, ivory altar and single basin, original mature stylized 3D animated rendering with controlled painted textures. Five fingers each, no photorealism, no gore, no text or watermark. One 16:9 close-up. Essential orientation: CONCAVE OPEN SIDE UP, CONVEX ROUNDED BELLY DOWN, LEFT PALM BENEATH THE BELLY. Do not retain the current downward-hooking tip orientation.
+```
+
+## Visual QA
+
+Convex belly visibly down against open palm, inner concavity up, point away from skin. Right hand grips ivory handle; red liquid at stone/palm contact and falling toward bowl. Animated temple, costume and dry ivory/flowers retained. Geometry still deviates: stone is broader and more deeply curved than canonical isolated reference. This is a contact/orientation study, not approved prop geometry. Scar continuity and exact handedness require review. Next: human review of orientation, then constrain geometry before shot use; no further automatic generation.

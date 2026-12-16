@@ -1,5 +1,7 @@
 # C01 — Mara Vale
 
+**Current human approval — 16 December 2026:** User: “remaining assets in review board are approved”. APPROVED exact board versions: [base-v3-01-review.png](base-v3-01-review.png), [final-v3-02-review.png](final-v3-02-review.png), [late-v3-02-review.png](late-v3-02-review.png). Earlier pending-review descriptions for these files are superseded; future derivatives remain REVIEW.
+
 **Current continuity control — 16 December:** Matching marks are centered just below the crease on the palm-facing UNDERSIDE of anatomical RIGHT wrist, never side/top; this does not change Mara's LEFT injury/offering hand. Use natural poses, no forced emblem display. Use base-v3-01 as requested identity/rendering direction and revised late/final v02 for review. Match tired body, hair, clothes and left dressing across transfer; smile changes only. Do not copy older pair's realistic rendering. The [reference register](../../references.md) supplies actual selected versions and human scope. Prepared briefs below predate these selections; apply this control first.
 
 Status: REVIEW — revised deliverable/selected development direction; human acceptance of new versions pending.

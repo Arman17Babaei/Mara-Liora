@@ -1,10 +1,14 @@
 # Cross-shot continuity
 
+## Current reference approval — 16 December 2026
+
+User: “remaining assets in review board are approved”. All 26 active [board images](../assets/review-board.md) are APPROVED. The [exact-file register](../assets/references.md#board-wide-human-approval--16-december-2026) supersedes earlier reference-selection/pending-acceptance statements below. Keep approved late/final Mara physical state, memory anatomy/staging, bandage routing and map-positioned ritual composition. Motion, timed comprehension, reciprocal door/mark sightlines and unseen shot states remain production checks. Archived sanctuary, exteriors and earlier ritual takes remain excluded.
+
 ## Current visual decisions — 16 December 2026
 
 Use the [current reference register](../assets/references.md#current-selections-and-revisions--16-december-2026). Mark placement is locked on the palm-facing underside of anatomical RIGHT wrist, centered just below crease for Mara/adult Liora/infant Liora, never side/top. This supersedes earlier left-wrist proposals without changing left-hand offering/injury continuity. Re-test opening congregation and later landing concealment with the RIGHT wrist; old left-wrist poses are not validated.
 
-Temple remains ROUND and TWO STORIES. L01A ritual hall and directly connected L01B recovery are on upper floor; broad open upper arches overlook the square. Ground floor is circulation only, no second altar. Current square v04/panorama v02 match this massing; entrance-to-upper-floor route is not visible in masters and must be established through blocking or a sound-led cut, not invented as a new room.
+Temple remains ROUND and TWO STORIES. L01A ritual hall and directly connected L01B recovery are on upper floor; broad open upper arches overlook the square. Ground floor is circulation only, no second altar. Square v04/panorama v02 were later identified as superseded and archived; selected maps and city v03 are the current references; entrance-to-upper-floor route is not visible in masters and must be established through blocking or a sound-led cut, not invented as a new room.
 
 Memory: infant rests naturally on back, full wrapped body supported above flat sheltered threshold outside CLOSED door; clear contact shadow and supported head/neck. Do not force wrist presentation. Young Mara is less vibrant, muted dusty rose/brown/cool shadow, and turns shoulder girdle/ribcage back (left shoulder drawn back) so a moderate head turn and downward gaze can reach infant. Latest reference is memory v08; review of exact anatomy/eyeline and three-second departure comprehension remains pending. Baby's softer painted study is a local design correction, not global 2D conversion.
 
@@ -56,3 +60,19 @@ The [asset preparation packet](../assets/preparation.md#proposed-selections-d01d
 | L01 master sightlines and P02 position | Annotated layout and reviewed master | Public rituals, private substitute, final exit/embrace |
 
 These are open design/continuity selections, not permissions to invent approvals. Continue text placeholders while final-generation dependencies remain unresolved. Existing references and historical prompts remain preserved even when superseded for rendering.
+
+## Selected temple maps — 16 December 2026
+
+### Interior positional control — user correction, 16 December 2026
+
+User: “please use continuity skills. follow the map for positioning inside the temple”. The selected map governs positions ahead of older hall compositions. For an entrance view looking north: south entrance/processional aisle in foreground; ritual station at room center with walkable assembly space to its north; water gardens west/screen-left; attached private recovery/living wing east/screen-right; crescent gallery north. Do not place the ritual station against the far wall. The map's upper high-altar label does not add a second ritual site.
+
+Working blocking for the corrected distant study: Mara stands north of the central bowl facing south; southern congregation flanks the aisle, with some witnesses in the northern assembly area. Liora stands among the eastern congregation with her right underside wrist naturally concealed; the eastern landing-to-recovery-door route stays clear. The depicted v04 still blocking is now approved; a measured sightline or motion test remains separate. Preserve the selected human-scale offering bowl and relic; the map-derived empty master's oversized pool is a known prop-scale mismatch, not a new approved basin.
+
+The earlier [distant ritual v03](../assets/locations/L01-elevated-sanctum/archive/ritual-public-v3-03-review.md) followed the old far-wall staging and does not satisfy this positional control. Preserve it as review history, not an interior geography anchor. No timing or shot selection changes follow from this correction.
+
+The [user-selected maps and adaptation notes](../assets/locations/L01-elevated-sanctum/temple-map.md) now anchor temple site geometry. Keep the central stair between paired semicircular cascades, circular water ring/colonnade and uphill aqueduct feed. The city exterior assumes a landscaped lower approach below two occupied stories; exact sections and the single-altar L01A/L01B sightline tests above remain pending. The drawings alone do not demonstrate concealed wrist glow or the final route.
+
+## Rejected sanctuary and superseded exterior group — 16 December 2026
+
+The user identified public sanctuary v01 as wrong and the review-board “Temple: round and two stories” pictures (square v04/panorama v02) as superseded. All three image/note pairs are archived. Do not use them as current geometry anchors. Selected maps govern positions; city v03 and ritual v04 retain their existing acceptance/review scopes. No new floor-count interpretation follows from identifying that board section as superseded.

@@ -1,5 +1,7 @@
 # P04 — Embroidered infant cloth
 
+**Current human approval — 16 December 2026:** User: “remaining assets in review board are approved”. APPROVED exact board versions: [cloth-v3-01-review.png](cloth-v3-01-review.png). Earlier pending-review descriptions for these files are superseded; future derivatives remain REVIEW.
+
 **Current continuity control — 16 December:** Matching marks are centered just below the crease on the palm-facing UNDERSIDE of anatomical RIGHT wrist, never side/top; this does not change Mara's LEFT injury/offering hand. Use natural poses, no forced emblem display.  The [reference register](../../references.md) supplies actual selected versions and human scope. Prepared briefs below predate these selections; apply this control first.
 
 Use the mandatory [shared V3 style prefix](../../style.md). Status: REVIEW — generated design proposal available; no original cloth reference exists. Motif and colors require human selection.

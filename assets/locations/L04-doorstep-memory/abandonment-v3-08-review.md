@@ -1,5 +1,9 @@
 # C03 / C04 / L04 — abandonment-v3-08-review
 
+## Human approval — 16 December 2026
+
+Status: APPROVED. User: “remaining assets in review board are approved”. Scope: this exact image as a visual/reference asset on the remaining review board, including its depicted design, rendering and still composition. Earlier pending-review statements below describe creation-time state and are superseded by this approval. Archived versions are excluded. Shot timing, unseen states, motion and measured production checks remain separate. Exact generation prompts and source lineage are preserved.
+
 - Status: REVIEW; human approval of this version: pending.
 - Creation date: 2026-12-16 (client date).
 - Image: [abandonment-v3-08-review.png](abandonment-v3-08-review.png).

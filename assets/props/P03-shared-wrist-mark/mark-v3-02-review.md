@@ -1,5 +1,9 @@
 # P03b — mark-v3-02-review
 
+## Human approval — 16 December 2026
+
+Status: APPROVED. User: “remaining assets in review board are approved”. Scope: this exact image as a visual/reference asset on the remaining review board, including its depicted design, rendering and still composition. Earlier pending-review statements below describe creation-time state and are superseded by this approval. Archived versions are excluded. Shot timing, unseen states, motion and measured production checks remain separate. Exact generation prompts and source lineage are preserved.
+
 **Current status: APPROVED for existing visual reference/design/rendering only.** Human evidence: project user, 16 December 2026 conversation, “the rest are fine.” This does not approve shot footage or every unstated implementation detail. Latest continuity overrides: round two-story temple; matching marks centered on palm-facing underside of anatomical RIGHT wrist. Creation status and exact prompt below are historical. See [current selections](../../references.md).
 
 - Status: REVIEW. Human approval/evidence: not_provided; no design/shot approval inferred.
@@ -20,4 +24,3 @@
 ## Exact executed prompt
 
 Create ONLY a quiet production prop study for an original mature animated short. Landscape image with two equal close-up skin patches side by side on neutral gray, nothing else. No characters, faces, clothing, scenery, flowers, gold borders or narrative scene. Same one simple filled rose-brown birthmark on both patches: asymmetrical curved seed shape, small rounded notch on its right outer edge, pointed narrow end UP toward elbow. Left patch unlit. Right patch EXACT same shape emitting a restrained amber-white glow with a very small gold halo, no lens flare. Render neutral warm skin as smooth designed painterly color planes, softly dimensional, restrained material detail, no photographic pores, no cute cartoon. Identical geometry and equal scale across both patches. No writing. This is an unapproved mark-design proposal; composition must contain ONLY these two patches.
-

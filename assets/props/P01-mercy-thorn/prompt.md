@@ -1,5 +1,21 @@
 # P01 — Mercy Thorn
 
+**Current human approval — 16 December 2026:** User: “remaining assets in review board are approved”. APPROVED exact board versions: [relic-v3-01-review.png](relic-v3-01-review.png). Earlier pending-review descriptions for these files are superseded; future derivatives remain REVIEW.
+
+**Selected ritual still — 16 December:** [v12](../P05-altar-basin/plant-juice-v3-12-review.png) · [take/selection](../P05-altar-basin/plant-juice-v3-12-review.md). User selected this still and requested archiving all earlier ritual pictures. Current staging uses a horizontal relic in a palm-down whole RIGHT fist, naturally sized open LEFT palm, red tint on stone without large beads, and juice dripping from beneath the palm into the basin. This supersedes earlier conflicting grip/alignment study directions below. Earlier takes and notes are in the adjacent P05 archive; no motion approval implied.
+
+**Latest placement direction — 16 December:** Mara uses RIGHT hand to place the relic on her LEFT hand; relic goes along her body and onto the existing crack in her left palm. [v09](../P05-altar-basin/archive/plant-juice-v3-09-review.md) interprets body alignment as lengthwise along torso and crack as old closed scar/crease; these staging interpretations await review. Preserve stone-origin red juice and original geometry.
+
+**Corrected hand — 16 December, latest user instruction:** Relic crosses the anatomical LEFT palm orthogonally to its wrist-to-finger axis. This supersedes the earlier right-hand-specific interpretation below. Retain the original short/slim stone curve; right hand holds the handle naturally. [v08 REVIEW study](../P05-altar-basin/archive/plant-juice-v3-08-review.md).
+
+**Latest scale/grip correction — 16 December:** Stone curve is much shorter: compare original sheet and isolated reference, do not use enlarged crescent studies as geometry. Relic axis crosses Mara's right hand orthogonally to the wrist-to-finger axis, with a natural closed-fist transverse grip. [v07 study](../P05-altar-basin/archive/plant-juice-v3-07-review.md) remains REVIEW.
+
+**Orientation clarification — 16 December:** Outer convex curve faces DOWN into the palm; inner concavity faces UP. [v06](../P05-altar-basin/archive/plant-juice-v3-06-review.md) demonstrates orientation only; preserve the canonical stone's original proportions and curvature in production.
+
+**Later grip direction — 16 December:** Turn the relic the other way so the stone's outer convex curve contacts Mara's left palm naturally. Preserve canonical stone curvature, silhouette and proportions; adapt the hands to the prop. [v05 contact study](../P05-altar-basin/archive/plant-juice-v3-05-review.md) remains REVIEW and does not approve its generated geometry.
+
+**Later user clarification — 16 December:** Pressing the dark stone side against Mara's anatomical LEFT palm makes the stone itself release red juice. The liquid is not blood and does not originate from the ivory handle or flowers. Show pressure/contact and liquid origin clearly, without changing the existing stone silhouette or proportions. This clarification does not erase existing pain/scar continuity. [Latest REVIEW insert and exact prompt](../P05-altar-basin/archive/plant-juice-v3-04-review.md).
+
 **Current continuity control — 16 December:** Matching marks are centered just below the crease on the palm-facing UNDERSIDE of anatomical RIGHT wrist, never side/top; this does not change Mara's LEFT injury/offering hand. Use natural poses, no forced emblem display.  The [reference register](../../references.md) supplies actual selected versions and human scope. Prepared briefs below predate these selections; apply this control first.
 
 Status: APPROVED — existing visual reference scope only; new derivatives and shot takes require review.

@@ -2,13 +2,13 @@
 
 ## Asset development revision — 16 December 2026
 
-Current selected reference scope and new deliverables are in the [reference register](../assets/references.md#current-selections-and-revisions--16-december-2026). Existing accepted designs are retained; revised Mara pair, round two-story exterior/panorama and closed-door memory remain REVIEW. All 16 IDs have actual reference coverage; no redundant character sheets are required. Latest anatomical RIGHT underside-wrist mark, natural infant pose, muted memory color and supported-body/shoulder-turn corrections override earlier preparation proposals.
+Current selected reference scope and new deliverables are in the [reference register](../assets/references.md#current-selections-and-revisions--16-december-2026). All 26 active board images are APPROVED as visual/reference assets by the user’s “remaining assets in review board are approved” on 16 December 2026. Superseded temple exterior/panorama and rejected sanctuary remain archived. All 16 IDs have actual reference coverage; no redundant character sheets are required. Latest anatomical RIGHT underside-wrist mark, natural infant pose, muted memory color and supported-body/shoulder-turn corrections override earlier preparation proposals.
 
 Remaining work before shot production is acceptance of the revised outputs, exact mark integration and sightline/access/animatic tests. Existing interior masters are available locally; older statements that revised interiors were unavailable are historical. Reference development does not establish a playable animatic or completed footage.
 
 ## Production records
 
-Use the [production workspace](../production/README.md) for record authority and media documentation. The [shot board](../production/shot-board.md) proposes 35 editorial shots and 17 new motion clips inside all 29 existing beat budgets. The [tracker](../production/shot-tracker.csv) now contains one row per shot rather than per beat; all rows remain TODO. Framing and method choices await animatic review and do not grant new narrative approvals.
+Use the [production workspace](../production/README.md) for record authority and media documentation. The [shot board](../production/shot-board.md) proposes 35 editorial shots and 17 new motion clips inside all 29 existing beat budgets. The [tracker](../production/shot-tracker.csv) now contains one row per shot rather than per beat; S01-B03-SH02 now has a REVIEW still candidate; the other 34 rows remain TODO. Framing and method choices await animatic review and do not grant new narrative approvals.
 
 [Continuity](../production/continuity.md) links character states, props and temple sightlines. [Sound spotting](../production/sound-plan.md) starts with the placeholder edit. [QA gates](../production/qa.md) distinguish document checks, human reference selection, animatic comprehension, take review and measured final export.
 
@@ -59,3 +59,19 @@ Acceptance: all essential beats intelligible; no wrong-hand cuts, mark mismatch,
 ## Emergency cuts
 
 Simplify extra city shots, crowd animation, secondary costume changes and camera movement first. Condense public examples if necessary without losing Mara's civilizational realization. Preserve ritual deadline, recognition, failed reconciliation, first catastrophic interruption, failed substitute, Liora's choice and final reversal. No new locations or story threads.
+
+## Temple map and city overview — 16 December 2026
+
+Both [user-selected temple maps](../assets/locations/L01-elevated-sanctum/temple-map.md) are stored unchanged as architectural references. The [map-derived city overview v03](../assets/locations/city-view-v3-03-review.md) is accepted for environment reference use following the user’s “good”; exact prompt and QA are recorded. Lower cascade terraces are interpreted as landscape beneath the two occupied stories; section geometry and interior continuity remain pending. Shot tracker, 29 beat budgets and runtime are unchanged.
+
+## Public ritual shot study — 16 December 2026
+
+Earlier [wide ritual v01](../assets/locations/L01-elevated-sanctum/archive/ritual-public-v3-01-review.md) and corrected v02 are now archived with v03 at the user's request. The tracker retains v02 as a historical REVIEW candidate for S01-B03-SH02’s existing 3-second slot. Current distant composition is [map-positioned v04](../assets/locations/L01-elevated-sanctum/ritual-public-v3-04-review.md); matching-glow reveal and exact hand/mark coverage remain unresolved. No motion or measured edit duration is recorded; all beat budgets remain unchanged.
+
+## Map-derived temple and living-wing coverage — 16 December 2026
+
+The approved temple approach and Mara’s attached bedchamber/recovery living wing are stored in the [reference register](../assets/references.md#map-derived-temple-and-living-wing-views--16-december-2026); the incorrect public sanctuary is archived. These respond to the request to show the temple and where Mara lives using the selected maps. Bedroom/hall/terrace adjacency is proposed visually; basin scale, exterior entrance fountain and matched door/section geometry remain unresolved. Empty interiors are not narrative performances or new editorial shots. The existing shot tracker, 29 beat budgets and 180-second limit are unchanged.
+
+## Reference approvals — 16 December 2026
+
+All remaining [board images](../assets/review-board.md) are approved; exact files, checksums and user evidence are in the [reference register](../assets/references.md#board-wide-human-approval--16-december-2026). This includes the approach, attached bedchamber, ritual v04, revised Mara pair, infant/memory, dressing v05 and existing character/location/prop references. These are approved assets, not measured footage or a timed animatic. Historical REVIEW shot assignments are unchanged.

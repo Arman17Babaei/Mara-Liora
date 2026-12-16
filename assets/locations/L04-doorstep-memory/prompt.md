@@ -1,5 +1,7 @@
 # L04 — Doorstep memory
 
+**Current human approval — 16 December 2026:** User: “remaining assets in review board are approved”. APPROVED exact board versions: [abandonment-v3-08-review.png](abandonment-v3-08-review.png). Earlier pending-review descriptions for these files are superseded; future derivatives remain REVIEW.
+
 Status: REVIEW — [closed-door memory v08](abandonment-v3-08-review.png); shared C03/C04/L04 coverage, pending human acceptance.
 
 Use the current [reference register](../../references.md) and [V3 direction](../../style.md). Latest user decisions override older generation prompts; historical exact prompts remain in adjacent take notes. New images remain REVIEW until human acceptance. Still reference does not complete footage.

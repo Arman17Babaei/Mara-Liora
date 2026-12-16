@@ -1,5 +1,7 @@
 # The First Promise — shared visual style V3
 
+**Approval update — 16 December 2026:** All remaining review-board references are APPROVED by the user’s “remaining assets in review board are approved”. This includes the revised Mara pair, natural infant/memory and current environment/ritual stills. Earlier pending-reference wording below is historical; new derivatives remain REVIEW.
+
 ## Current anchor selections and infant/memory correction — 16 December 2026
 
 User selected C01 base-v3-01 as development direction; C02 current pictures and C05/C06 animation-v3-03 as good, with other unflagged references accepted in the register. New derivatives remain REVIEW. Do not keep treating all existing V3 anchors as unreviewed.

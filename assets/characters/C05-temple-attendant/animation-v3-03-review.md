@@ -1,5 +1,9 @@
 # C05 — animation-v3-03-review
 
+## Human approval — 16 December 2026
+
+Status: APPROVED. User: “remaining assets in review board are approved”. Scope: this exact image as a visual/reference asset on the remaining review board, including its depicted design, rendering and still composition. Earlier pending-review statements below describe creation-time state and are superseded by this approval. Archived versions are excluded. Shot timing, unseen states, motion and measured production checks remain separate. Exact generation prompts and source lineage are preserved.
+
 **Current status: APPROVED for existing visual reference/design/rendering only.** Human evidence: project user, 16 December 2026 conversation, “the animation one looks good.” This does not approve shot footage or every unstated implementation detail. Latest continuity overrides: round two-story temple; matching marks centered on palm-facing underside of anatomical RIGHT wrist. Creation status and exact prompt below are historical. See [current selections](../../references.md).
 
 - Status: REVIEW; human approval/evidence: not_provided.
@@ -18,4 +22,3 @@
 ## Exact executed prompt
 
 Make ONE simplified waist-up ANIMATED CHARACTER rendering proof. Image 1: preserve this exact mature 40–45 attendant's identity, dark forelock, nose, adult age, teal plain service tunic, ivory undershirt and ochre sash, no added ornament. Image 2: RENDERING ONLY — match its clearly designed stylized 3D animation, graphic eye/brow/lid shapes, authored cheek/jaw planes, simplified expressive mouth and sculpted hair masses. Do NOT copy woman/face/clothes from image 2. Transform man in image 1 away from realistic casting portrait: intentionally designed slightly heightened animated eyes, simplified nose/ears, broad clean skin color planes, selective painted age lines not realistic wrinkles/pores, clear angular soft-edged shape hierarchy. Hair in graphic clumps, fabric in large authored folds without micro-weave. Warm intelligent restrained expression and dignified adult proportions; not cute, not caricature, not heroic. Plain teal-violet gradient background, warm coral/amber key and cooler cyan bounce, saturation controlled to keep face/materials legible. No scene, flowers, royal trim, badges, jewelry, text, photorealism, plastic CGI, heavy oil brushwork, flat outlines or copied franchise character. Hands partly visible naturally at lower edge; one clear waist-up proof simplifies the failed full-body rendering attempts.
-

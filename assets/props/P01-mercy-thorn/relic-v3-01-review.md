@@ -1,5 +1,9 @@
 # P01 — V3 proof 01
 
+## Human approval — 16 December 2026
+
+Status: APPROVED. User: “remaining assets in review board are approved”. Scope: this exact image as a visual/reference asset on the remaining review board, including its depicted design, rendering and still composition. Earlier pending-review statements below describe creation-time state and are superseded by this approval. Archived versions are excluded. Shot timing, unseen states, motion and measured production checks remain separate. Exact generation prompts and source lineage are preserved.
+
 **Current status: APPROVED for existing visual reference/design/rendering only.** Human evidence: project user, 16 December 2026 conversation, “the rest are fine.” This does not approve shot footage or every unstated implementation detail. Latest continuity overrides: round two-story temple; matching marks centered on palm-facing underside of anatomical RIGHT wrist. Creation status and exact prompt below are historical. See [current selections](../../references.md).
 
 - Status: REVIEW; human approval pending.

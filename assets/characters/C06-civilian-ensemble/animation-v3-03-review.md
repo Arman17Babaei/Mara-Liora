@@ -1,5 +1,9 @@
 # C06 — animation-v3-03-review
 
+## Human approval — 16 December 2026
+
+Status: APPROVED. User: “remaining assets in review board are approved”. Scope: this exact image as a visual/reference asset on the remaining review board, including its depicted design, rendering and still composition. Earlier pending-review statements below describe creation-time state and are superseded by this approval. Archived versions are excluded. Shot timing, unseen states, motion and measured production checks remain separate. Exact generation prompts and source lineage are preserved.
+
 **Current status: APPROVED for existing visual reference/design/rendering only.** Human evidence: project user, 16 December 2026 conversation, “animation-v3-03-review.png looks good.” This does not approve shot footage or every unstated implementation detail. Latest continuity overrides: round two-story temple; matching marks centered on palm-facing underside of anatomical RIGHT wrist. Creation status and exact prompt below are historical. See [current selections](../../references.md).
 
 - Status: REVIEW; human approval/evidence: not_provided.
@@ -18,4 +22,3 @@
 ## Exact executed prompt
 
 ONE simplified ANIMATED CHARACTER ensemble rendering proof: five chest-up busts in a clean two-row layout, first row worker/official/parent, second row child/adult-extra. Image 1 is IDENTITY / HAIR / PLAIN CLOTHING / ADULT AGE reference for these exact five people, preserve distinguishable face shapes and costume colors. Image 2 is RENDERING ONLY: clearly designed stylized 3D animated facial geometry, slightly heightened expressive eyes, graphic brows/lids/mouth shapes, simplified nose/ears, broad controlled painted color planes, sculpted hair clumps. Never copy image-2 woman. Push this from realistic casting portraits into designed animation with dimensional cinematic shading and readable individual expressions. Worker quiet attentive warmth, official thoughtful, parent affectionate, child curious, extra calm; no synchronized grin or concern, no exaggerated comedy. Adult believable maturity and child appropriate anatomy; dignity and real intelligence. Remove pores, realistic wrinkle microdetail, photographic fabric weave, plastic skin, heavy impasto. Plain teal-violet background, warm amber/coral key and subtle cool cyan bounce, composed rich color, clean separation. No scenery, ornament, jewelry, new characters, labels or text. Preserve plain garments and identity; bust proof is simpler rendering fallback while existing full-body stays design-only.
-

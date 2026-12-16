@@ -10,11 +10,15 @@
 - Source duration/fps/usable in-out/editorial duration: not_applicable; still reference, no selected shot footage.
 - Format: PNG; 1672×941; 2332321 bytes; SHA-256: `45701cebd5eb32f55947f20c081194188ddcf4632918b3b2f7eb86bd18039717`.
 - Post-processing: copied unchanged. Embedded metadata/content credentials/color profile: not_checked; no credentials stripped intentionally.
-- Origin/usage: generated in-project; source references and permitted-use limits remain in the [reference register](../../references.md); no new rights clearance inferred.
+- Origin/usage: generated in-project; source references and permitted-use limits remain in the [reference register](../../../references.md); no new rights clearance inferred.
 - QA: manual inspection of displayed output and listed references, a production heuristic. REVIEW: visibly round building with two full-height arcaded stories, upper hall/altar/banners and tripartite rear arch visible. Exterior stairs enter lower circulation; upper-floor access route is not shown and must be checked with blocking. Single exterior clock is untimed placeholder.
 - Next action: Human review of this specific output; validate shot-dependent geometry/anatomy/props before integration.
 
-Archived input navigation (historical input paths and exact prompt remain unchanged): [square-v3-02-review.png](../../archive/locations/L02-temple-square-entrance/square-v3-02-review.png).
+Archived input navigation (historical input paths and exact prompt remain unchanged): [square-v3-02-review.png](../../../archive/locations/L02-temple-square-entrance/square-v3-02-review.png).
+
+## Archive event — 16 December 2026
+
+User identified this public sanctuary as wrong, or its “Temple: round and two stories” review-board group as superseded. Image and note archived together; no longer an active visual reference. Exact historical prompt and image bytes preserved. Selected temple maps and current city v03 govern current geometry; no replacement sanctuary generated or approved by this archive action.
 
 ## Exact executed prompt
 

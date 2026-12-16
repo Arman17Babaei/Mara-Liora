@@ -1,5 +1,9 @@
 # P06 — memorial-v3-01-review
 
+## Human approval — 16 December 2026
+
+Status: APPROVED. User: “remaining assets in review board are approved”. Scope: this exact image as a visual/reference asset on the remaining review board, including its depicted design, rendering and still composition. Earlier pending-review statements below describe creation-time state and are superseded by this approval. Archived versions are excluded. Shot timing, unseen states, motion and measured production checks remain separate. Exact generation prompts and source lineage are preserved.
+
 **Current status: APPROVED for existing visual reference/design/rendering only.** Human evidence: project user, 16 December 2026 conversation, “the rest are fine.” This does not approve shot footage or every unstated implementation detail. Latest continuity overrides: round two-story temple; matching marks centered on palm-facing underside of anatomical RIGHT wrist. Creation status and exact prompt below are historical. See [current selections](../../references.md).
 
 - Status: REVIEW; human approval/evidence: not_provided.
@@ -21,4 +25,3 @@ Archived input locations (historical input paths above are preserved): [garden-v
 ## Exact executed prompt
 
 Create ONE simplified clearly ANIMATED 16:9 memorial dressing frame for The First Promise. Attached own-project garden image is GEOGRAPHY / ARCHITECTURE only; move camera closer to its quiet memorial alcove on same promenade. Inside alcove place one modest plain CLOSED warm-brown wooden coffin on low supports, fresh WHITE garden blossoms with green stems beside and on top. Empty background plate, no people, no body or open lid. Respectful civic memorial within same genuinely beautiful garden, not cemetery or horror. Transform rendering away from photoreal architectural visualization: bold designed stone/wood geometry, simple sculpted blossom masses, broad hand-painted color planes, selective details, clearly authored shadow shapes and edges, cinematic dimensional shading, rich emerald/teal planting and warm golden/rose light with cool shadow, clear animated-feature background. No photographic grain/microtexture, photoreal leaves, dense engraving, ornate royal coffin, new buildings, funeral text, labels or banners. Restrained emotionally dignified composition, not cute or generic fantasy adventure. One coffin only; flowers will be reusable design, no P01 relic.
-

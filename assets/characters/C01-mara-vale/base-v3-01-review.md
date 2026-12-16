@@ -1,5 +1,9 @@
 # C01 — V3 proof 01
 
+## Human approval — 16 December 2026
+
+Status: APPROVED. User: “remaining assets in review board are approved”. Scope: this exact image as a visual/reference asset on the remaining review board, including its depicted design, rendering and still composition. Earlier pending-review statements below describe creation-time state and are superseded by this approval. Archived versions are excluded. Shot timing, unseen states, motion and measured production checks remain separate. Exact generation prompts and source lineage are preserved.
+
 - Status: REVIEW; human approval pending.
 - Date: 2026-12-15.
 - Image: [base-v3-01-review.png](base-v3-01-review.png).

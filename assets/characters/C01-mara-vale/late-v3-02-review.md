@@ -1,6 +1,10 @@
 # C01 — late-v3-02-review
 
-- Status: REVIEW; human approval of this output: pending.
+## Human approval — 16 December 2026
+
+Status: APPROVED. User: “remaining assets in review board are approved”. Scope: this exact image as a visual/reference asset on the remaining review board, including its depicted design, rendering and still composition. Earlier pending-review statements below describe creation-time state and are superseded by this approval. Archived versions are excluded. Shot timing, unseen states, motion and measured production checks remain separate. Exact generation prompts and source lineage are preserved.
+
+- Status: REVIEW; human approval at creation: pending; superseded by the approval above.
 - Creation date: 2026-12-16 (client date).
 - Image: [late-v3-02-review.png](late-v3-02-review.png).
 - Actual source tool path: `/home/arman-babaei/.codex/generated_images/01a27d33-7161-7082-b822-43f71685632f/exec-cce10aae-387e-4f52-81d4-86ea4567e58c.png`; original preserved, workspace copy unchanged.

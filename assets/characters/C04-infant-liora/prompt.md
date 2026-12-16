@@ -1,5 +1,7 @@
 # C04 — Infant Liora
 
+**Current human approval — 16 December 2026:** User: “remaining assets in review board are approved”. APPROVED exact board versions: [infant-v3-04-review.png](infant-v3-04-review.png). Earlier pending-review descriptions for these files are superseded; future derivatives remain REVIEW.
+
 Status: REVIEW — [separate natural study v04](infant-v3-04-review.png) and [shared memory v08](../../locations/L04-doorstep-memory/abandonment-v3-08-review.png); new versions require human acceptance.
 
 Use the current [reference register](../../references.md) and [V3 direction](../../style.md). Latest user decisions override older generation prompts; historical exact prompts remain in adjacent take notes. New images remain REVIEW until human acceptance. Still reference does not complete footage.

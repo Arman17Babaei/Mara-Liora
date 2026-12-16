@@ -1,5 +1,9 @@
 # C02 — body-v3-01-review
 
+## Human approval — 16 December 2026
+
+Status: APPROVED. User: “remaining assets in review board are approved”. Scope: this exact image as a visual/reference asset on the remaining review board, including its depicted design, rendering and still composition. Earlier pending-review statements below describe creation-time state and are superseded by this approval. Archived versions are excluded. Shot timing, unseen states, motion and measured production checks remain separate. Exact generation prompts and source lineage are preserved.
+
 **Current status: APPROVED for existing visual reference/design/rendering only.** Human evidence: project user, 16 December 2026 conversation, “liora's current pictures look good.” This does not approve shot footage or every unstated implementation detail. Latest continuity overrides: round two-story temple; matching marks centered on palm-facing underside of anatomical RIGHT wrist. Creation status and exact prompt below are historical. See [current selections](../../references.md).
 
 - Status: REVIEW. Human approval/evidence: not_provided; no design/shot approval inferred.
@@ -37,4 +41,3 @@ Use the mandatory [V3 prefix](../../style.md) with the request below. [Preparati
 
 OUTPUT NOW: Exactly one clean full-body reference of this character, including feet, with face and hands legible. Do not generate a separate final/injury state or multi-panel scene.
 Attached image is IDENTITY / HAIR / UPPER COSTUME and V3 rendering proposal. Preserve this woman's face. All outputs are REVIEW.
-

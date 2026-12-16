@@ -58,7 +58,7 @@ Use `not_provided`, `not_checked` or `not_applicable` honestly; a filename or ve
 
 ## Status and media records
 
-Allowed tracker statuses: `TODO`, `IN_PROGRESS`, `REVIEW`, `APPROVED`, `BLOCKED`. TODO means planned; IN_PROGRESS means work actually started; REVIEW requires an actual deliverable link; APPROVED requires human evidence and approved scope; BLOCKED names the missing dependency. Pending generation dependencies remain in `blocker`; placeholders can proceed without changing them to fabricated completed work. All shot rows remain TODO after this documentation pass.
+Allowed tracker statuses: `TODO`, `IN_PROGRESS`, `REVIEW`, `APPROVED`, `BLOCKED`. TODO means planned; IN_PROGRESS means work actually started; REVIEW requires an actual deliverable link; APPROVED requires human evidence and approved scope; BLOCKED names the missing dependency. Pending generation dependencies remain in `blocker`; placeholders can proceed without changing them to fabricated completed work. S01-B03-SH02 now has a REVIEW still candidate; the other 34 rows remain TODO. No shot is approved.
 
 Record selected media, exact prompt/take note, actual usable duration, source reference versions, QA note and next action. Fill `approval_evidence` only with actual human review. `reference_version` records the versions actually used, not planned dependencies. Blank actual-duration/media cells mean no recorded output. Reference design readiness stays in the reference register; it does not promote shot status.
 

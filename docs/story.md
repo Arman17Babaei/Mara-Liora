@@ -70,3 +70,7 @@ The [working shot board](../production/shot-board.md) and [shot tracker](../prod
 ## Comprehension checks
 
 A viewer unfamiliar with lore should be able to identify the relationship, repeated deadline, emotional cost, why stopping fails, why Mara keeps going, why the substitute fails, why Liora attempts it and what the final smile means. Moral interpretations may differ. Test a rough edit before polishing if time permits.
+
+## Later temple map selection — 16 December 2026
+
+The user selected the [separate-level and combined temple maps](../assets/locations/L01-elevated-sanctum/temple-map.md) for architectural reference. They establish the round temple’s cascade approach, ring colonnade/water channel and rear reservoir/aqueduct. City overview adaptation treats the lower approach as landscape beneath the two occupied stories and the upper crescent as a gallery/crown; this section interpretation remains reviewable. Preserve ONE public L01A ritual altar and directly connected L01B recovery chamber. Source labels “Marie” and “high altar” do not rename Mara or add another ritual site. Narrative and beat durations are unchanged.
