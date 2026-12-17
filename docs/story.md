@@ -74,3 +74,7 @@ A viewer unfamiliar with lore should be able to identify the relationship, repea
 ## Later temple map selection — 16 December 2026
 
 The user selected the [separate-level and combined temple maps](../assets/locations/L01-elevated-sanctum/temple-map.md) for architectural reference. They establish the round temple’s cascade approach, ring colonnade/water channel and rear reservoir/aqueduct. City overview adaptation treats the lower approach as landscape beneath the two occupied stories and the upper crescent as a gallery/crown; this section interpretation remains reviewable. Preserve ONE public L01A ritual altar and directly connected L01B recovery chamber. Source labels “Marie” and “high altar” do not rename Mara or add another ritual site. Narrative and beat durations are unchanged.
+
+## Opening blocking clarification — 17 December 2026
+
+Liora stands beside the eastern edge of the central processional aisle, behind the first two witness ranks, so Mara can notice her on the way back from the offering. This supersedes front-row placement in earlier stills. The offering close shot follows the same map and north-facing camera axis as the hall wide. Beat budgets and narrative are unchanged.

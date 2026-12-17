@@ -76,3 +76,23 @@ The [user-selected maps and adaptation notes](../assets/locations/L01-elevated-s
 ## Rejected sanctuary and superseded exterior group — 16 December 2026
 
 The user identified public sanctuary v01 as wrong and the review-board “Temple: round and two stories” pictures (square v04/panorama v02) as superseded. All three image/note pairs are archived. Do not use them as current geometry anchors. Selected maps govern positions; city v03 and ritual v04 retain their existing acceptance/review scopes. No new floor-count interpretation follows from identifying that board section as superseded.
+
+## Opening staging review — 17 December 2026
+
+The [four opening shot specifications](shot-board.md#s01-b01-sh01) now use approved city v03 and ritual v04 as reference anchors, within unchanged 000–018s. This is proposed shot direction; no new shot, derivative or motion approval follows.
+
+- S01-B02 uses a pre-offering state: central ritual station, Mara north facing south, Liora in eastern congregation, water gardens west and clock east. Correct clock hands in the derivative to just before 20:00; the approved success still is not an earlier-time plate without changes.
+- S01-B03-SH01 holds face and both hands together: right grip, left-palm offering, right underside mark, unchanged short relic and approved plant-juice mechanism. Pain continues after successful renewal. First clock strike is proposed at 011s; response/glow follow within the shot.
+- S01-B03-SH02 needs new face/wrist coverage at Liora's existing eastern position. The approved wide's hidden wrist cannot fulfill the reveal. Test camera visibility and physical occlusion from Mara using the SAME pose/layout; keeping Mara outside the image is insufficient. Keep glow already active across the cut, then unlit for S02 recognition.
+- Opening picture and sound require real-time playback. Exact success offsets, glow duration and chime tail are still provisional; no measured edit or sightline pass is claimed.
+
+## Opening rapid mark comparison — 17 December 2026
+
+User-approved rapid Mara/Liora RIGHT underside-wrist alternation, approximately three cuts per second, then settle on Liora. The [opening edit decision](shot-board.md#opening-mark-edit--user-decision-17-december-2026) supersedes earlier uninterrupted S01-B03 coverage notes. Keep one activation, steady matching glow and continuous renewal sound; no sound retrigger per cut. Liora remains unaware and physically conceals her mark from Mara. Preserve Mara pain and sincere celebration. Exact timing, sightlines and comprehension await playback; no new media or shot approval.
+
+## User staging and hand corrections — 17 December 2026
+
+- Liora is NOT in the first row: use the east edge of the central processional aisle, behind two ranks (third row from station toward entrance). Mara can notice her on the return south along that aisle. Keep the aisle clear and maintain this position for S01-B03-SH02; do not revert to the old front-row ritual reference. Current wide: S01-B02-SH01 v03.
+- Offering camera follows the SAME south-to-north map axis as the wide. Mara remains north of the central bowl, with rear central arches, two flanking banners and northern witness groups behind. Old oblique portrait background was rejected as positionally wrong.
+- Offering v02 left-hand digits rejected; v03 hand scale rejected as too big/unlike right; v04 reduces the left hand and received positive user feedback. Superseded images and exact prompts are archived in their existing shot folders. Tracker retains REVIEW because mark/motion remain unresolved.
+- Right mark stays on palm-facing underside below crease. It is hidden in v04; a visible success reveal must be designed without moving it to side/back or breaking the map/accepted contact. User subsequently approved the rapid wrist-comparison edit direction recorded above; new reveal media and sightline validation remain pending.

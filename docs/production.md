@@ -8,7 +8,7 @@ Remaining work before shot production is acceptance of the revised outputs, exac
 
 ## Production records
 
-Use the [production workspace](../production/README.md) for record authority and media documentation. The [shot board](../production/shot-board.md) proposes 35 editorial shots and 17 new motion clips inside all 29 existing beat budgets. The [tracker](../production/shot-tracker.csv) now contains one row per shot rather than per beat; S01-B03-SH02 now has a REVIEW still candidate; the other 34 rows remain TODO. Framing and method choices await animatic review and do not grant new narrative approvals.
+Use the [production workspace](../production/README.md) for record authority and media documentation. The [shot board](../production/shot-board.md) retains 35 parent production slots and 17 proposed new motion clips; the approved opening wrist-comparison direction expands coverage to 39 proposed editorial segments inside all 29 existing beat budgets. The [tracker](../production/shot-tracker.csv) now contains one row per shot rather than per beat; all four opening shots have REVIEW still candidates; the other 31 rows remain TODO. Three new opening stills/keyframes are linked from the tracker (the offering motion is not produced); S01-B03-SH02 retains an archived historical candidate. Framing and method choices await animatic review and do not grant new narrative approvals.
 
 [Continuity](../production/continuity.md) links character states, props and temple sightlines. [Sound spotting](../production/sound-plan.md) starts with the placeholder edit. [QA gates](../production/qa.md) distinguish document checks, human reference selection, animatic comprehension, take review and measured final export.
 

@@ -14,7 +14,7 @@ This directory applies the [project filmmaking skills](../.agents/skills/README.
 | [Style](../assets/style.md), [asset library](../assets/README.md) | V3 rendering; canonical character/location/prop design specifications |
 | [Reference register](../assets/references.md) and adjacent generation notes | Actual source files, reference roles, provenance, review and design selections |
 | [Continuity](continuity.md) | Cross-shot chronology, physical/emotional state, blocking and unresolved selections |
-| [Shot board](shot-board.md) | 35 proposed editorial shots: framing, performance, lighting, sound, acceptance and fallback |
+| [Shot board](shot-board.md) | 35 parent production slots (39 proposed editorial segments with the opening wrist comparison): framing, performance, lighting, sound, acceptance and fallback |
 | [Shot tracker](shot-tracker.csv) | Sole shot-level status, planned/actual duration, media, prompt, reference and approval links |
 | [Sound plan](sound-plan.md) | Early spotting, motifs, perspective and stems |
 | [QA](qa.md) | Animatic, take, edit and export review gates; evidence and open decisions |
@@ -58,7 +58,7 @@ Use `not_provided`, `not_checked` or `not_applicable` honestly; a filename or ve
 
 ## Status and media records
 
-Allowed tracker statuses: `TODO`, `IN_PROGRESS`, `REVIEW`, `APPROVED`, `BLOCKED`. TODO means planned; IN_PROGRESS means work actually started; REVIEW requires an actual deliverable link; APPROVED requires human evidence and approved scope; BLOCKED names the missing dependency. Pending generation dependencies remain in `blocker`; placeholders can proceed without changing them to fabricated completed work. S01-B03-SH02 now has a REVIEW still candidate; the other 34 rows remain TODO. No shot is approved.
+Allowed tracker statuses: `TODO`, `IN_PROGRESS`, `REVIEW`, `APPROVED`, `BLOCKED`. TODO means planned; IN_PROGRESS means work actually started; REVIEW requires an actual deliverable link; APPROVED requires human evidence and approved scope; BLOCKED names the missing dependency. Pending generation dependencies remain in `blocker`; placeholders can proceed without changing them to fabricated completed work. All four opening shots have REVIEW still candidates; the other 31 rows remain TODO. Three new opening stills/keyframes are linked from the tracker (the offering motion is not produced); S01-B03-SH02 retains an archived historical candidate. No shot is approved.
 
 Record selected media, exact prompt/take note, actual usable duration, source reference versions, QA note and next action. Fill `approval_evidence` only with actual human review. `reference_version` records the versions actually used, not planned dependencies. Blank actual-duration/media cells mean no recorded output. Reference design readiness stays in the reference register; it does not promote shot status.
 

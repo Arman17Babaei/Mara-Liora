@@ -35,3 +35,7 @@ Record actual source/link, creator, permitted usage/attribution, processing and 
 Deliver synchronized stems with the same origin and full edit length: optional dialogue/breath, Foley, designed clock/renewal effects, ambience and music; keep a full mix and clean source masters. Record actual sample rate/channel layout and mix target once delivery requirements are known. Do not impose a broadcast loudness number on an unspecified festival submission.
 
 Review picture+sound for cause/effect, audio-only for hierarchy/intelligibility and sound-off for visual comprehension. Check headphones and small speakers; meter clipping/true peak and loudness against the chosen delivery spec, listen across every join, verify mono compatibility and caption meaningful chimes/response/voice where captions are required. Record actual measurements and listening coverage in QA; none is asserted by this plan.
+
+## Opening rapid mark comparison — 17 December 2026
+
+User-approved rapid Mara/Liora RIGHT underside-wrist alternation, approximately three cuts per second, then settle on Liora. The [opening edit decision](shot-board.md#opening-mark-edit--user-decision-17-december-2026) supersedes earlier uninterrupted S01-B03 coverage notes. Keep one activation, steady matching glow and continuous renewal sound; no sound retrigger per cut. Liora remains unaware and physically conceals her mark from Mara. Preserve Mara pain and sincere celebration. Exact timing, sightlines and comprehension await playback; no new media or shot approval.

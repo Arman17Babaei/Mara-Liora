@@ -1,18 +1,30 @@
 # Shot board — working previs V1
 
-Prepared 16 December 2026 from [the operational story](../docs/story.md), existing asset prompts and project filmmaking skills. This is a text shot board for a timed placeholder edit, not an approved animatic or generated footage. All framing, screen directions, splits and methods below are production proposals. Locked narrative, beat IDs and beat budgets are preserved. Human review remains pending.
+**Opening finalization pass — 17 December 2026:** The four S01 specifications below are a concrete staging proposal for review, retaining 000–018s and existing shot IDs/methods. Approved city v03 and ritual v04 are reference anchors; no new image, motion, animatic or shot approval is claimed. Remaining sequences retain their existing proposals.
+
+Prepared 16 December 2026 from [the operational story](../docs/story.md), existing asset prompts and project filmmaking skills. This is a text shot board for a timed placeholder edit, not an approved animatic or generated footage. Framing, screen directions, splits and methods remain proposals except for explicit user decisions recorded below. Locked narrative, beat IDs and beat budgets are preserved. Animatic and footage review remain pending.
 
 **Edit promise:** Over 180 seconds, make the audience understand a mother's costly attempt to reconnect and a daughter's uncertain choice that reverses their emotional separation, while their love and the city's genuine beauty endure.
+
+## Opening mark edit — user decision, 17 December 2026
+
+The user approved brief rapid alternation between Mara and Liora at approximately three cuts per second, then settling on Liora: “yeah that's the plan.” This approves edit direction, not images or finished footage. It supersedes the uninterrupted framing/no-internal-cut instructions for S01-B03 below.
+
+Within the existing 011–018s beat, test: 011–014 Mara offering/pain; 014–014.700 hold Mara RIGHT underside-wrist mark; 014.700–015.033 Liora wrist; 015.033–015.366 Mara wrist; 015.366–015.700 Liora wrist; 015.700–018 settle on Liora with face/civilian clothing readable among celebrating citizens. Exact frame rounding and settle/reframe need playback.
+
+Match mark size, screen position and wrist angle; sleeves distinguish the women. Never mirror anatomy. Both marks share the same activation: steady glow and one continuous renewal sound, no retrigger on cuts. Liora remains unaware in the eastern congregation; test camera visibility and physical concealment from Mara with the same pose/layout. Glow ends before S02 recognition. Preserve Mara's pain before the burst and sincere applause through the settle.
+
+Retain the 35 stable parent production slots and all beat budgets. This explicitly proposes six editorial segments in place of the two ritual views, four additional segments (39 overall if other slots remain unchanged). Reuse/composite wrist crops; no additional motion job is assumed. The burst crosses the 015s parent boundary: assemble both slots as one seven-second edit. Historical REVIEW media do not depict this approved edit direction. New crops, sightline test and timed playback remain pending.
 
 ## Shared shot contract
 
 - [Tracker](shot-tracker.csv) is the sole shot status, timing and media record. Each heading below is a stable shot ID. Use existing environment, crowd and prop plates in lead composites and the master timeline.
-- 35 editorial slots; 17 proposed new motion clips. Still, composite and reuse rows request no new moving clip. Multi-day dissolves stay in one fixed composition; if the animatic needs additional discrete cuts or motion jobs, count and re-budget them explicitly. Usable durations exclude source handles; request short still handles only if the selected provider supports them. No video provider, queue time or capability is assumed.
+- 35 parent production slots; the opening mark edit proposes 39 editorial segments overall and retains 17 proposed new motion clips. Still, composite and reuse rows request no new moving clip. Multi-day dissolves stay in one fixed composition; if the animatic needs additional discrete cuts or motion jobs, count and re-budget them explicitly. Usable durations exclude source handles; request short still handles only if the selected provider supports them. No video provider, queue time or capability is assumed.
 - Provisional 16:9, normal field of view for people, moderate wide for geography, level eye-height cameras unless stated. Keep camera locked; any motion is composited parallax unless specified. Keep faces and essential marks clear of possible subtitle area. Export resolution/frame rate and caption requirements await submission specifications.
-- Proposed temple axis: altar upstage, congregation downstage, landing/door on one service side. Liora's path to altar reads left-to-right; keep cameras on the congregation side of that path. This is a screen plan to test against the L01 master, not approved architecture. Use [continuity checks](continuity.md) before generating interiors; never mirror approved asymmetric designs to fit this plan.
+- Temple positional authority: selected maps and approved ritual v04 supersede the older far-wall staging. From the south entrance looking north, the ritual station is CENTRAL, Mara stands north of it facing south, water gardens are west/screen-left, and recovery/living wing is east/screen-right. Congregation flanks the southern aisle and continues behind the station. Liora begins on the eastern edge of the central processional aisle, behind two witness rows (third row counted from the station toward the south entrance), so Mara can notice her on the return route; keep the aisle and eastern private-room access clear. Later left-to-right travel remains a camera-relative proposal to test against this geography. Never mirror approved asymmetric designs to fit screen direction.
 - Relationship two-shots use Mara frame-left / Liora frame-right and opposing eyelines. Bridge location/time changes with an establishing frame or explicit cut; preserve pose, hands, costume, prop possession, key direction and gaze on continuous cuts. The final composition echoes the earlier embraces without reversing anatomical handedness.
 - Lighting inherits [V3 sequence color direction](../assets/style.md#color-script-flexible-production-defaults-not-fixed-palettes). Temple evening: broad warm city-opening light plus cool sky bounce, source side fixed by reviewed master; no invented practicals. L03: open daylight, warm faces/cool foliage bounce. L01B: same city-facing window logic, softer falloff, hall light through door only when open. L04: simple subdued ambient doorway light. Keep scar/mark and eyes readable; renewal changes established mark glow, not the whole lighting rig.
-- References: each listed C/L/P ID resolves to its prompt through [asset library](../assets/README.md); use actual selected file/version from [reference register](../assets/references.md). C01/P01/L02 legacy sources lock design only; V3 proofs remain REVIEW. Missing P03/P04, C02 body, L01 geometry, C05 hand and Liora offering-hand selections block final generation of affected shots, while text placeholders can proceed.
+- References: each listed C/L/P ID resolves to its prompt through [asset library](../assets/README.md); use exact selected files from the [reference register](../assets/references.md#board-wide-human-approval--16-december-2026). Its 26 active images are approved reference assets, including C02 body, P03/P04 and the Mara pair. New derivatives remain REVIEW. Exact mark integration, unseen shot states, sightlines, C05 injury and timed action remain separate production checks. Older pending-reference wording in unchanged shot entries does not revoke these approvals.
 - Current locks: matching marks on palm-facing underside of anatomical RIGHT wrist below crease, never side/top; re-test concealment. Round two-story temple, hall/recovery upstairs. Memory: closed door, naturally resting infant with supported full swaddle, quieter young Mara color and shoulder-led backward look; mark may be hidden naturally.
 
 - Exclusions for every shot: identity/age/costume drift, mirrored left-hand injury or relic mount, mark redesign, continuous glow, second relic/altar/home, priestess Liora, physical healing, Mara seeing Liora glow during Mara offerings, added saint/cave lore, procedural injury, gore, copied franchise designs, realistic portrait rendering and blanket desaturation.
@@ -29,45 +41,56 @@ Replace every slot with a plain ID/action/state slug first. Add scratch chime, r
 
 000–006s · 6s usable · still/parallax · L02 · C06
 
-- **Purpose:** Establish a truly desirable city and temple destination.
-- **Frame / camera / gaze:** Extreme wide; elevated city panorama; slow composited approach toward the single temple.
-- **Action / performance:** Citizens gather naturally; keep individual gestures minimal.
-- **Sound / cut:** City water and conversation; opening melody; distant hall air.
-- **State / acceptance:** One temple; retain source canals, terraces and trams; sincere public happiness.
-- **Fallback after two failed attempts:** Hold approved panorama with layered crowd silhouettes; lose travel, retain beauty.
+- **Purpose:** Make the city desirable and identify the temple as the gathering destination.
+- **Reference dependencies:** Approved [city overview v03](../assets/locations/city-view-v3-03-review.png); retain its single temple, cascade approach, canals, terraces and trams. Rendering follows V3.
+- **Generated take:** [v01 still and exact prompt/QA](shots/S01-B01-SH01/S01-B01-SH01_v01.md), generated 17 December 2026 for review; no six-second motion or shot approval yet. Status/media remain in the tracker.
+- **Frame / camera / gaze:** Elevated extreme wide, same perspective as the reference. One gentle digital push toward the temple; no generated flight or orbit. Keep enough city around it to establish a lived-in paradise.
+- **Action / performance:** Hold ordinary, sincere public life. Existing small figures suggest gathering; no individually choreographed crowd animation.
+- **Timing proposal:** 000–002s let the city register; 002–006s the restrained push directs attention to the temple. These are editorial intentions, not measured footage.
+- **Sound / cut:** Water, ordinary conversation and warm opening melody. Bring hall ambience in before the straight cut at 006s; no sinister undertone.
+- **State / acceptance:** Present-day vibrant evening color. Temple silhouette and approach remain identical to source; push must not crop away the destination or introduce depth distortion.
+- **Fallback after two failed attempts:** Hold the approved panorama without travel; sound carries the gathering.
 
 ## S01-B02-SH01
 
-006–011s · 5s usable · still/composite · L01A · C01 C06 P02 P06
+006–011s · 5s usable · still/composite · L01A · C01 C02 C06 P02 P06
 
-- **Purpose:** Establish Mara as beloved and locate the nightly ritual.
-- **Frame / camera / gaze:** Congregation-side medium wide; Mara at altar, side landing and recovery door readable; clock only if geographically visible.
-- **Action / performance:** Mara acknowledges raised flowers with her characteristic gentle smile.
-- **Sound / cut:** Crowd warmth; clock mechanism rises beneath melody.
-- **State / acceptance:** Early C01; left-hand damage; clock approaches 20:00; no second clock.
-- **Fallback after two failed attempts:** Hold master and composite clock detail within frame; reuse the environment plate.
+- **Purpose:** Establish a beloved Mara and the public ritual before revealing its private cost.
+- **Generated take:** [v03 corrected still and exact prompt/QA](shots/S01-B02-SH01/S01-B02-SH01_v03.md), generated 17 December 2026: Liora at eastern aisle edge behind two rows. Superseded v01/v02 archived; five-second edit/sound and human shot approval pending.
+- **Reference dependencies:** Approved [ritual v04](../assets/locations/L01-elevated-sanctum/ritual-public-v3-04-review.png) for positions/composition, selected temple maps for geography, C01 base/C02 civilian body for identity, and P02 clock v02 for face corrections. This is a proposed pre-offering state derived from the approved ritual image, not a claim that the existing image depicts this earlier moment.
+- **Frame / camera / gaze:** Entrance-side wide, facing north; central station, flanking congregation, eastern Liora and clear access route. Retain clock on the east/right wall and gardens west/left. No extra recovery-door reveal or separate clock cut inside this slot.
+- **Action / performance:** Mara acknowledges the congregation with her characteristic gentle smile. A held welcoming pose is sufficient; keep citizens attentive and warm. Liora is an ordinary witness beside the east edge of the central aisle, behind two ranks nearer the dais; Mara can notice her while returning south. Do not isolate her at the front.
+- **Timing proposal:** 006–009s orient to Mara and her witnesses; 009–011s hold the welcome as clock mechanism becomes audible. Clock remains just before 20:00 until the next shot.
+- **Sound / cut:** Warm public murmur settles into attention; clock mechanism rises beneath melody. Cut closer on the same ritual axis at 011s.
+- **State / acceptance:** Early Mara, burgundy/ivory, scarred left hand and healthy right. No offering, glow or post-success applause yet. Correct the reference clock in a derivative/composite rather than moving or duplicating it. Confirm Mara's welcome reads at intended display size; do not add a competing detail insert.
+- **Fallback after two failed attempts:** Held pre-offering composite in the approved wide composition; clock and crowd sound supply anticipation.
 
 ## S01-B03-SH01
 
 011–015s · 4s usable · motion · L01A · C01 P01 P03 P05
 
-- **Purpose:** Show renewal costs Mara physical and emotional pain.
-- **Frame / camera / gaze:** Altar-side waist-up; right grip and scarred left hand readable without injury mechanics; congregation-side axis.
-- **Action / performance:** Mara contains a single recoil; finish on visible pain as her mark lights.
-- **Sound / cut:** Eight chimes begin at renewal; restrained breath; renewal response on success.
-- **State / acceptance:** Right hand holds relic; left supplies offering; active keeper remains distressed; frame out procedural contact.
-- **Fallback after two failed attempts:** Two approved poses with composited mark; no contact animation.
+- **Purpose:** Reveal that the city's renewal costs Mara pain, despite her public welcome.
+- **Generated take:** [v04 map-aligned keyframe and exact prompt/QA](shots/S01-B03-SH01/S01-B03-SH01_v04.md), with smaller five-digit left hand. User positive on this correction; right underside mark remains concealed and reveal is under discussion. Earlier takes archived; no four-second motion or complete shot approval.
+- **Reference dependencies:** Approved C01 base, P01 relic v01, P05 plant-juice v12 and P03 mark v02. Ritual v04 fixes station/character positions; its distant hands are not contact-detail evidence.
+- **Frame / camera / gaze:** Locked head-to-waist view along the SOUTH-to-NORTH processional axis, closer to the same station as the wide: Mara stays NORTH of the bowl facing south; rear central three-bay arch, flanking banners and northern witness groups remain behind her. Never reuse the oblique contact-study background. Frame face, scarred LEFT palm and healthy RIGHT grip together; revealing the RIGHT underside mark remains an unresolved coverage test. Bowl stays small and low; do not introduce a separate procedural insert.
+- **Action / performance:** Start already positioned for the offering. One contained recoil interrupts the public smile; end on held strain, not relief. Right hand grips the unchanged short curved relic; left palm receives it. Preserve the approved plant-juice mechanism and pose; no blood or newly opened wound.
+- **Timing proposal:** First clock strike at 011s marks 20:00; success follows the offering. Preserve Mara's pain through 014s, then enter the wrist comparison per the opening edit decision. The comparison continues across the 015s parent-slot boundary. Exact activation and cue offsets require playback; do not imply a missed-deadline catastrophe during successful opening renewal.
+- **Sound / cut:** Close restrained breath; established renewal response only on success. Carry the same chime phrase and response through the next cut; no second activation.
+- **State / acceptance:** Palm-facing RIGHT mark below crease; left injury stays left. Relic length/curve and dry ivory handle/flowers match approved references. Contact stays restrained. Match the successful mark state in the following shot; the four-second slot must read as one offering with a painful consequence.
+- **Fallback after two failed attempts:** Two held performance poses with composited mark/glow and breath; keep face and hands in the same composition.
 
 ## S01-B03-SH02
 
 015–018s · 3s usable · still/composite · L01A · C02 C06 P03
 
-- **Purpose:** Reveal matching glow to audience while public joy remains sincere.
-- **Frame / camera / gaze:** Close foreground Liora wrist with face and celebrating congregation behind; Mara outside this camera-facing sightline.
-- **Action / performance:** Liora watches with genuine warmth; keep wrist naturally occluded from Mara.
-- **Sound / cut:** Carry same chime/renewal tail and rising congregation response.
-- **State / acceptance:** Same successful instant as preceding shot; same P03 shape; Mara cannot see Liora glow.
-- **Fallback after two failed attempts:** Hold wrist/crowd plate and animate glow only; preserve eyeline.
+- **Purpose:** Reveal Liora's matching glow to the audience while the congregation celebrates and Mara remains unaware.
+- **Reference dependencies:** Approved C02 body/portrait and P03 mark v02; the map and corrected S01-B02-SH01 v03 fix Liora at the eastern central-aisle edge behind two rows; earlier ritual v04 does not override this later user correction. Archived ritual v02 remains historical tracker evidence only. No existing selected reference proves this new coverage.
+- **Frame / camera / gaze:** A new locked three-quarter composition at Liora's third-row eastern aisle-edge position, containing Liora's face and RIGHT underside wrist at readable scale. Keep her gaze toward the central offering. Choose camera height and relaxed forearm rotation in a blocking test so camera sees the mark while her body/forearm blocks Mara's north-to-southeast view. Mara being outside the frame alone is insufficient evidence of concealment. No wrist raised to display the mark to the altar.
+- **Action / performance:** Hold Liora's sincere warm attention, unaware of any special role. Her mark is already glowing on entry, matching the preceding successful instant; no second ignition or deliberate investigation of it. Background citizens celebrate; Liora need not clap or move her marked wrist.
+- **Timing proposal:** Continue the rapid wrist comparison through 015.700s, then settle on Liora with face/civilian clothing readable through 018s, per the opening edit decision. Glow ends with the established success tail before the unlit recognition scene.
+- **Sound / cut:** Continuous chime/renewal tail with sincere applause rising behind her. Bridge public ambience into S02 at 018s; no ominous reveal sting.
+- **State / acceptance:** Same civilian costume and exact RIGHT-volar mark as Mara. Before generation, test camera and Mara sightlines against the same pose/layout, then test mark recognition at shot size. A readable wrist-and-face frame and physically concealed glow are both required; neither is verified yet.
+- **Fallback after two failed attempts:** Held face/wrist composite with glow only. If concealment fails, change camera/forearm pose within the eastern congregation; never relocate the mark, move Liora to the later landing early, or substitute the approved wide with its hidden wrist.
 
 ## S02-B01-SH01
 
