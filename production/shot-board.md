@@ -6,13 +6,13 @@ Prepared 16 December 2026 from [the operational story](../docs/story.md), existi
 
 **Edit promise:** Over 180 seconds, make the audience understand a mother's costly attempt to reconnect and a daughter's uncertain choice that reverses their emotional separation, while their love and the city's genuine beauty endure.
 
-## S01-B03 audience-only reveal v02
+## S01-B03 audience-only reveal v03
 
 The director requested an imaginary space with drifting dust and only the two hands. This supersedes all temple staging, concealment tests and face coverage for the glow inserts below. Keep the physical offering through 014s. The women never see each other's marks here.
 
-Review timing at 24 fps from 014 to 018s uses Mara, Liora, Mara, Liora, Mara, Liora for 17, 8, 8, 8, 8 and 47 frames. Extra pair and final hand hold are proposed. Check that the sleeves identify both women at speed. No shot approval or audio.
+From 014–018s, begin in darkness. One highlight travels around the mark through five overlapping hand dissolves, settling on Liora. See [timing notes](shots/S01-B03-SH02/review-v03.md). Earlier cut timings below are superseded.
 
-[Preview](shots/S01-B03-SH02/shared-glow-v02.mp4)
+[Preview](shots/S01-B03-SH02/shared-glow-v03.mp4)
 
 ## Opening mark edit — user decision, 17 December 2026
 
