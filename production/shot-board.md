@@ -6,13 +6,13 @@ Prepared 16 December 2026 from [the operational story](../docs/story.md), existi
 
 **Edit promise:** Over 180 seconds, make the audience understand a mother's costly attempt to reconnect and a daughter's uncertain choice that reverses their emotional separation, while their love and the city's genuine beauty endure.
 
-## S01-B03 audience-only reveal v05
+## S01-B03 audience-only reveal v06
 
 The director requested an imaginary space with drifting dust and only the two hands. This supersedes all temple staging, concealment tests and face coverage for the glow inserts below. Keep the physical offering through 014s. The women never see each other's marks here.
 
-From 014–018s, begin in darkness. One highlight travels around the mark through five hand dissolves with a continuous one-way axial wrist roll and a brief pulse at each overlap, settling on Liora. See [timing notes](shots/S01-B03-SH02/review-v05.md). Earlier cut timings below are superseded.
+From 015–018s, begin in darkness. One highlight travels around the mark through five hand dissolves with a continuous one-way axial wrist roll and a brief pulse at each overlap, ending on Liora. See [timing notes](shots/S01-B03-SH02/review-v06.md). Earlier cut timings below are superseded.
 
-[Preview](shots/S01-B03-SH02/shared-glow-v05.mp4)
+[Preview](shots/S01-B03-SH02/shared-glow-v06.mp4)
 
 ## Opening mark edit — user decision, 17 December 2026
 
