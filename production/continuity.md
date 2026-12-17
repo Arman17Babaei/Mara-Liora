@@ -96,3 +96,13 @@ User-approved rapid Mara/Liora RIGHT underside-wrist alternation, approximately 
 - Offering camera follows the SAME south-to-north map axis as the wide. Mara remains north of the central bowl, with rear central arches, two flanking banners and northern witness groups behind. Old oblique portrait background was rejected as positionally wrong.
 - Offering v02 left-hand digits rejected; v03 hand scale rejected as too big/unlike right; v04 reduces the left hand and received positive user feedback. Superseded images and exact prompts are archived in their existing shot folders. Tracker retains REVIEW because mark/motion remain unresolved.
 - Right mark stays on palm-facing underside below crease. It is hidden in v04; a visible success reveal must be designed without moving it to side/back or breaking the map/accepted contact. User subsequently approved the rapid wrist-comparison edit direction recorded above; new reveal media and sightline validation remain pending.
+
+## Still review decisions · 17 December 2026
+
+See the [ordered frames](stills.md). These are working staging choices pending human review.
+
+- The third-row wrist is screened by a witness in the proposed sightline. On the later east landing, Liora holds her hands behind her. Match the mark inserts on the flame and exclude the vest edge for the teal costume. Test actual concealment at playback.
+- The garden visits change from olive and ceremonial stole to teal and shawl. Cut on bench position. The bridge shifts between takes. Mara holds the cloth during the apology. Its later return to Liora is inferred between visits.
+- The square casualty wears plum over cream, head left beside daisies. The attendant guards his right hand after the failed attempt. His wrap persists through the doorway match. Mara retains the relic on that exit.
+- On the final evening the bedside support is a proposed removable holder. Liora brings the relic to the station across the assisted seating cut. The exterior visible beyond the red runner is the south entrance. Mara protests from the chair. Liora chooses independently, right grip and left offering. Imply contact through the paired marks and recoil. Her closed left hand stays guarded. Mara keeps her left wrap and receives the cloth in her healthy right.
+- The earlier refusal has a simpler crescent brooch. Check pin detail, altar scale, distant extras, clock timing and mark alignment before final animation. The closing wide returns to the city after the embrace.

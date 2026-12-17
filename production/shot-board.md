@@ -1,6 +1,6 @@
 # Shot board — working previs V1
 
-**Opening finalization pass — 17 December 2026:** The four S01 specifications below are a concrete staging proposal for review, retaining 000–018s and existing shot IDs/methods. Approved city v03 and ritual v04 are reference anchors; no new image, motion, animatic or shot approval is claimed. Remaining sequences retain their existing proposals.
+**Still review pass · 17 December 2026** — [Current frames and camera directions](stills.md) cover every slot. The original staging proposals below document intent. For selected visual fallbacks and current review findings use the linked take notes. No footage or human shot approval is implied.
 
 Prepared 16 December 2026 from [the operational story](../docs/story.md), existing asset prompts and project filmmaking skills. This is a text shot board for a timed placeholder edit, not an approved animatic or generated footage. Framing, screen directions, splits and methods remain proposals except for explicit user decisions recorded below. Locked narrative, beat IDs and beat budgets are preserved. Animatic and footage review remain pending.
 

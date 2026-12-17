@@ -35,4 +35,4 @@ The [production workspace](../../production/README.md) maps each skill to the pr
 - Provenance and approvals: existing adjacent reference notes and the [take-note contract](../../production/README.md#record-a-generated-take); use the tracker for selected shot links.
 - Review: [QA gates and open decisions](../../production/qa.md). Document checks and mechanical report normalization never approve media.
 
-These are project adaptations; upstream SKILL.md files and helper sources remain unmodified. The board is proposed previs; current shot status/media are recorded only in the tracker. S01-B01-SH01, S01-B02-SH01 and S01-B03-SH01 have generated REVIEW stills/keyframes and S01-B03-SH02 retains a historical REVIEW candidate; the other 31 shots remain TODO. No playable animatic or motion footage is recorded.
+These are project adaptations; upstream SKILL.md files and helper sources remain unmodified. The board is proposed previs; current shot status/media are recorded only in the tracker. All 35 shots have REVIEW frames in the [still sequence](../../production/stills.md). No playable animatic or motion footage is recorded.
