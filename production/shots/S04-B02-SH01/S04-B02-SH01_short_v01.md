@@ -16,3 +16,5 @@ Single full bleed 16:9 widescreen cinematic still for The First Promise. Origina
 Project sources for this production. First input anchors composition or design, remaining inputs supply continuity as directed above. Built-in image_gen on date above, opaque PNG, unchanged. Model, seed, job ID and credentials unverified. Still only, no source timebase, audio or measured playback. Human approval pending. Check adjacent cuts in timed review.
 
 SHA256 5ed59df380596f535b8bbbb353e67420581699de256d2b2c95cbc5dc3ddf953f
+
+[Additional coverage · S04-B02-SH01_appeal_v01](S04-B02-SH01_appeal_v01.md) — [frame](S04-B02-SH01_appeal_v01.png)
