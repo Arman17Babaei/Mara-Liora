@@ -32,3 +32,5 @@ Three-minute painterly animated short about Mara, the founder of a happiness sys
 5. Keep the film below the runtime limit. Protect the ending; simplify expendable shots.
 
 [S01 Blender motion study](production/blender/S01_v01.md) covers the four opening slots through 00:18 for review. The remaining 31 shots are TODO. See the [reference register](assets/references.md) for asset selections. Keep bulky source media in shared storage.
+
+[Opening 3D asset library](production/blender/solids/README.md) includes the editable Blender build, angled geometry views, motion review and native-resolution SSIM tests for the city, hall, Mara and Liora. The tests cover the specified reference cameras. The study is awaiting review.
