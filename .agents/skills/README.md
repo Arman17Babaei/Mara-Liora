@@ -12,6 +12,7 @@ Project-local Agent Skills live in .agents/skills/. Read AGENTS.md, docs/story.m
 | Shot/asset IDs, provenance, review status | asset-continuity-management |
 | Pacing, visual rhymes, transitions and final cut | editing-montage |
 | Chime, ambience, Foley, emotional sound | sound-design-foley |
+| Suno music prompts, lyric edits and owned-source music workflows | suno-v6-songwriter |
 | Review before approval or export | generated-media-qa |
 
 ## Project application
@@ -25,6 +26,12 @@ Project-local Agent Skills live in .agents/skills/. Read AGENTS.md, docs/story.m
 - Source: https://github.com/calesthio/generative-media-skills/tree/8c85352d5d75d4dcbe58480bd138e37b9742bab1 (MIT; LICENSE.calesthio). SKILL.md files are unmodified. QA helper and its tests included; upstream EVAL.md files not vendored. The seven QA helper tests passed on 16 December 2026; no dependencies were installed or agent behavior tests performed.
 
 ## Applied production records
+
+### Suno skill source
+
+- `suno-v6-songwriter` is vendored unmodified from [MJorgin/suno-v6-cookbook](https://github.com/MJorgin/suno-v6-cookbook/tree/c8e40ff0b10636a7719cbc88bc5f58443ad19907/agents/skills/suno-v6-songwriter), commit `c8e40ff0b10636a7719cbc88bc5f58443ad19907`.
+- Attribution: MJorgin and the Suno v6 Cookbook contributors; [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), with the upstream license included at [suno-v6-songwriter/LICENSE](suno-v6-songwriter/LICENSE).
+- Markdown-only advisory instructions and five reference files; no runtime, account access, uploads or generation tools installed. Verify current Suno capabilities before using model-specific guidance. Project rules and existing sound records remain authoritative.
 
 The [production workspace](../../production/README.md) maps each skill to the project's existing records and the working shot board. Preserve this hierarchy rather than copying generic skill examples into competing manifests:
 
