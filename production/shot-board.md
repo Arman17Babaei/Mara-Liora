@@ -1,4 +1,6 @@
 # Shot board — working previs V1
+[Scene 1 animatic v02](previews/scene-01-v02.mp4) · REVIEW · 18 seconds with stepped character poses, moving city extras and temporary audio. [Pose notes](previews/poses/README.md)
+
 
 [Scene 1 preview v01](previews/scene-01-v01.mp4) · REVIEW · 18 seconds at 24 fps. Gentle pushes on the current city, hall and offering stills at 0, 6 and 11 seconds, then shared glow v06 at 15 seconds. Original synthesized temporary music, water, bell, breath, renewal and applause. [Build script](previews/scene01.py). Character motion and final sound remain pending.
 
