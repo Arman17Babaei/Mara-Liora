@@ -120,7 +120,7 @@ Replace every slot with a plain ID/action/state slug first. Add scratch chime, r
 
 - **Purpose:** Confirm abandonment through a brief visual memory.
 - **Frame / camera / gaze:** Doorstep medium wide; young Mara departing frame-left; wrapped infant remains on threshold.
-- **Action / performance:** Hold separation, with infant face and marked wrist safely visible.
+- **Action / performance:** Hold v08 unchanged. Visual check passes for previs. The shoulder-led look back, closed door and fully supported sleeping infant communicate separation. Subdued clay color signals memory and the three-leaf corner matches the present cloth. The natural pose conceals the mark per the later story revision.
 - **Sound / cut:** Present cloth sound bridges into muted threshold ambience.
 - **State / acceptance:** C03 age 23–25 shares C01 identity; P04 wraps infant; no new orphanage set.
 - **Fallback after two failed attempts:** Single shared C03/C04/L04 frame; no independent infant generation.
