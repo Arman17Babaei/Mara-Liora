@@ -1,5 +1,7 @@
 # Shot board — working previs V1
 
+[Scene 1 preview v01](previews/scene-01-v01.mp4) · REVIEW · 18 seconds at 24 fps. Gentle pushes on the current city, hall and offering stills at 0, 6 and 11 seconds, then shared glow v06 at 15 seconds. Original synthesized temporary music, water, bell, breath, renewal and applause. [Build script](previews/scene01.py). Character motion and final sound remain pending.
+
 **Opening finalization pass — 17 December 2026:** The four S01 specifications below are a concrete staging proposal for review, retaining 000–018s and existing shot IDs/methods. Approved city v03 and ritual v04 are reference anchors; no new image, motion, animatic or shot approval is claimed. Remaining sequences retain their existing proposals.
 
 Prepared 16 December 2026 from [the operational story](../docs/story.md), existing asset prompts and project filmmaking skills. This is a text shot board for a timed placeholder edit, not an approved animatic or generated footage. Framing, screen directions, splits and methods remain proposals except for explicit user decisions recorded below. Locked narrative, beat IDs and beat budgets are preserved. Animatic and footage review remain pending.
